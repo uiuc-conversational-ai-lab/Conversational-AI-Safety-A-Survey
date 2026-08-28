@@ -1,0 +1,605 @@
+%=====================================================================
+%  Alignment and safety of conversational AI
+%  Nature Reviews Computing -- Review article -- WORKING SKELETON v0.2
+%
+%  HOW TO USE THIS FILE
+%  --------------------
+%  * Red    \TD{...}      = a TODO. Something to do or fill in.
+%  * Blue   \HOW{...}     = how to write that part. Voice, moves, content.
+%  * Teal   \FLOW{...}    = how the part connects to what comes before and after.
+%  * Orange \DISCUSS{...} = an open decision for the group.
+%  * Violet \OWNER{...}   = who leads that part.
+%  * Grey   \ax{...}      = axis tag.
+%  * \SUBCAT{n}{name} marks a subcategory that the section owner must cover.
+%
+%  WHAT CHANGED FROM v0.1
+%  ----------------------
+%  1. Every section now has an explicit subcategory checklist. If you own a
+%     section, your job is to cover every numbered subcategory in it.
+%  2. Candidate references are attached to each subcategory, not to the
+%     section as a whole.
+%  3. Nature Reviews format constraints are now written into the file.
+%  4. Line numbers are on, because Nature Reviews requires them.
+%
+%  RULES
+%  -----
+%  * Do not draft prose until the POSITIONING block is signed off.
+%  * Keep the five-level spine and the three claims consistent everywhere.
+%  * Fill subcategories with bullets and references first. Prose comes later.
+%  * Flag disagreements with \DISCUSS. Do not silently edit the frame.
+%
+%  Compile with pdflatex, twice.
+%=====================================================================
+\documentclass[11pt]{article}
+
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage{titlesec}
+\usepackage[mathlines]{lineno}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=teal!60!black,urlcolor=magenta!60!black]{hyperref}
+
+% ---- annotation commands ------------------------------------------
+\newcommand{\TD}[1]{{\color{red}\textbf{[TODO]}~\textit{#1}}}
+\newcommand{\HOW}[1]{{\color{blue!65!black}\textbf{[HOW TO WRITE]}~#1}}
+\newcommand{\FLOW}[1]{{\color{teal!55!black}\textbf{[FLOW]}~#1}}
+\newcommand{\DISCUSS}[1]{{\color{orange!85!black}\textbf{[DISCUSS]}~#1}}
+\newcommand{\OWNER}[1]{{\color{violet!70!black}\textbf{[Lead: #1]}}}
+\newcommand{\ax}[1]{{\footnotesize\color{black!55}\texttt{#1}}}
+\newcommand{\refs}[1]{{\footnotesize\color{black!60}\textsf{Candidate refs:} #1}}
+
+% subcategory marker
+\newcommand{\SUBCAT}[2]{\textbf{\color{black!80}S#1. #2}}
+
+% ---- annotation boxes ---------------------------------------------
+\newtcolorbox{todobox}{breakable,colback=red!4,colframe=red!55!black,
+  boxrule=0.5pt,arc=2pt,left=5pt,right=5pt,top=3pt,bottom=3pt}
+\newtcolorbox{howbox}{breakable,colback=blue!4,colframe=blue!45!black,
+  boxrule=0.5pt,arc=2pt,left=5pt,right=5pt,top=3pt,bottom=3pt}
+\newtcolorbox{adminbox}{breakable,colback=green!4,colframe=green!35!black,
+  boxrule=0.5pt,arc=2pt,left=5pt,right=5pt,top=3pt,bottom=3pt}
+\newtcolorbox{naturebox}[1]{breakable,colback=gray!5,colframe=black!55,
+  fonttitle=\bfseries,title=#1,boxrule=0.7pt,arc=2pt}
+
+% the recurring ladder shorthand
+\newcommand{\ladder}{utterance $\rightarrow$ interaction $\rightarrow$ trajectory $\rightarrow$ relationship $\rightarrow$ agency}
+
+\titleformat{\section}{\large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}{\small\bfseries}{\thesubsubsection}{0.6em}{}
+
+\setlength{\parskip}{0.4em}
+\setlength{\parindent}{0pt}
+
+%=====================================================================
+\begin{document}
+\linenumbers
+
+%---------------------------------------------------------------------
+% TITLE BLOCK
+%---------------------------------------------------------------------
+\begin{center}
+{\LARGE\bfseries Alignment and safety of conversational AI\par}
+\vspace{6pt}
+{\color{black!55}Nature Reviews Computing. Review article. Working skeleton}
+\end{center}
+
+
+
+\section*{Abstract}
+\begin{howbox}
+\OWNER{Pardis}
+\HOW{About 150 to 200 words. Write it last. It must do four things, in this order:
+(1) state that conversational AI poses a distinct alignment problem, because it is interactive, multi-turn, largely non-verifiable, increasingly agentic, and deployed at very large scale;
+(2) announce the organizing frame, which is five levels of conversational alignment (\ladder);
+(3) state the diagnosis, which is that assurance is strongest where stakes are lowest and weakest where they are rising;
+(4) name the contribution, which is an organizing taxonomy plus evaluation desiderata for non-verifiable alignment.
+Keep it readable by a non-specialist.}
+\end{howbox}
+
+%---------------------------------------------------------------------
+% KEY POINTS
+%---------------------------------------------------------------------
+%---------------------------------------------------------------------
+% READING GUIDE
+%---------------------------------------------------------------------
+\section*{Flow of the paper}
+\begin{howbox}
+The paper is a climb up a ladder. Each section hands the reader up one rung, and the stakes should feel higher at every step.
+\begin{enumerate}[leftmargin=1.4em,itemsep=1pt]
+  \item \textbf{Introduction.} Why conversation is special. Introduce the ladder and the running dialogue.
+  \item \textbf{Foundations.} Deliver the two tools we reuse everywhere: the verifiability gradient, and ``align to whom''.
+  \item \textbf{The five levels.} The core. Climb the ladder. Verifiability drops as we climb. That tension is the engine of the paper.
+  \item \textbf{Mechanisms.} The toolbox, shown to have been built for the bottom of the ladder.
+  \item \textbf{Outlook.} The gap at the top, and the desiderata that answer it.
+\end{enumerate}
+\FLOW{Every section must end by pointing up the ladder to the next one. No section should read like a self-contained mini-survey. (I will fix it, so it is OK for each section to be self-contained for now)}
+\end{howbox}
+
+%=====================================================================
+% POSITIONING
+%=====================================================================
+\section*{Positioning}
+\begin{todobox}
+\OWNER{Pardis}
+\TD{Write as about 250 words of clean prose. A compressed version goes in the Introduction. The expanded version goes in the Outlook. Circulate for sign-off before any level is drafted.}
+\end{todobox}
+
+\textbf{Claim 1. Alignment is interactional.} The field's default unit of analysis is the single output. Conversational alignment is instead a property of the interaction over time. The right units are the trajectory and the relationship.
+
+\textbf{Claim 2. Verifiability declines as you climb.} Utterance-level properties are often checkable. Trajectory-level and relationship-level properties often have no ground truth at all. Our tooling was built for the verifiable bottom. So assurance is strongest where stakes are lowest. This is the ``normative robustness for non-verifiable reasoning'' hook.
+
+\textbf{Claim 3. Agency raises the stakes of the upper levels.} Once systems take actions, unresolved trajectory and relationship problems stop being quality issues and become safety-critical. This is the ``alignment beyond behavioral guardrails'' hook.
+
+\textbf{Artifact. Desiderata for non-verifiable alignment.} A checklist for trustworthy evaluation in the absence of ground truth. This is the climax of the Outlook.
+
+\begin{howbox}
+\textbf{How the four axes live in the paper.}
+\ax{Axis 1 (Levels)} is the section spine of Section 3. \quad
+\ax{Axis 2 (Failure modes)} is connective tissue and never its own section. Use it to cross-reference across levels. The list: sycophancy, deception, manipulation, privacy, bias, reward hacking, robustness, value misgeneralization. \quad
+\ax{Axis 3 (Interventions)} is Section 4. \quad
+\ax{Axis 4 (Verifiability)} is the through-line. Introduce it in Section 2, tag every level with it, and pay it off in Section 5.
+\end{howbox}
+
+\begin{todobox}
+\textbf{Fixed four-beat rhythm for every level subsection.} Paste this into your section and follow it.
+\begin{enumerate}[leftmargin=1.5em,itemsep=0pt]
+  \item What the failure looks like, plus the instance from the running dialogue.
+  \item Why conversation specifically makes it distinctive.
+  \item Current mitigations, and how far they reach.
+  \item What is still open.
+\end{enumerate}
+Then tag the level with \ax{[Axis 4: verifiable / semi / non-verifiable]} and \ax{[Axis 2: which failure modes]}.
+\end{todobox}
+
+
+%=====================================================================
+\section{Introduction}\label{sec:intro}
+\hfill \textbf{about 700 words}
+
+\begin{howbox}
+\HOW{Hook the non-specialist, state the thesis, set the roadmap. Argue that conversational AI is a distinct problem and not a subcase of LLM safety. The reasons: it is interactive, it is multi-turn, it is in direct contact with people, it is largely non-verifiable, it is increasingly agentic, and it is deployed at enormous scale. Nature Reviews does not allow subheadings inside the introduction, so this must read as continuous prose.}
+\end{howbox}
+
+Subcategories to cover, in order:
+
+\SUBCAT{1.1}{The motivating vignette}. \TD{Open with two or three turns of the running dialogue. The reader should feel that nothing is wrong yet.}
+
+\SUBCAT{1.2}{Scale and timeliness}. \TD{Find one or two current usage statistics for 2026. Weekly active users of major assistants. Growth in companion-app installs. This answers the journal's requirement to say why the topic is timely.}
+
+\SUBCAT{1.3}{Why conversation is a distinct alignment problem}. \TD{One paragraph. Six properties: interactivity, temporal extent, direct human contact, non-verifiability, agency, scale.}
+
+\SUBCAT{1.4}{The interactional-alignment thesis}. \TD{Compressed version of Claim 1. One paragraph.}
+
+\SUBCAT{1.5}{The verifiability gradient}. \TD{Compressed version of Claim 2. One paragraph. Foreshadow only, the full treatment is in Section 2.3.}
+
+\SUBCAT{1.6}{Preview of the ladder}. \TD{Name the five levels. Point to Fig.~\ref{fig:ladder}.}
+
+\SUBCAT{1.7}{Scope}. \TD{In scope: alignment and safety of conversational systems. Out of scope: a full RLHF survey, a pure agent-safety survey, and governance except in Box~C.}
+
+\SUBCAT{1.8}{Contribution statement}. \TD{One sentence. We organize the field along five levels, diagnose a verifiability gap, and propose evaluation desiderata for non-verifiable alignment.}
+
+\FLOW{End by promising the two tools that Section 2 delivers, then the climb.}
+
+% ---- FIGURE 1 ----
+\begin{figure}[h]\centering
+\fbox{\parbox[c][3.2cm][c]{0.8\textwidth}{\centering \textbf{FIGURE 1 placeholder. The levels ladder.}}}
+\caption{\textbf{The levels of conversational alignment.} A layered vertical figure showing \ladder. Each rung is annotated with its unit of analysis, its representative failure modes, and its position on the verifiability gradient. This is the signature figure and it must be legible on its own. \TD{\OWNER{Pardis} sketch v0. The art team redraws. If we merge Figure 3 into this one, add the verifiability gradient as a right-hand axis.}}
+\label{fig:ladder}
+\end{figure}
+
+%=====================================================================
+\section{Foundations}\label{sec:foundations}
+\OWNER{Pardis} \hfill \textbf{about 800 words}
+\FLOW{This section arms the reader. Everything here gets reused in the levels, so keep it crisp and forward-pointing rather than encyclopedic.}
+
+%---------------------------------------------------------------------
+\subsection{Defining alignment and safety}
+\SUBCAT{2.1.1}{Intent alignment versus value alignment}. \TD{Distinguish the two. Say why conversation blurs them.}
+
+\SUBCAT{2.1.2}{Alignment versus safety}. \TD{Alignment is about doing what was wanted. Safety is about avoiding harm. They come apart in conversation, and the reader needs that separation early.}
+
+\SUBCAT{2.1.3}{The HHH lineage and its successors}. \TD{Helpful, honest, harmless, and what came after it. Model specifications, constitutions, norm sets.}
+\refs{Askell et al. 2021; Bai et al. 2022; OpenAI Model Spec; Anthropic constitution.}
+
+\SUBCAT{2.1.4}{The definitional contest}. \DISCUSS{Whether ``alignment'' is well defined at all is genuinely contested. Present the positions fairly and do not take a side.}
+
+%---------------------------------------------------------------------
+\subsection{A short history}
+
+\HOW{A compact arc in about 200 words. This is where our authority shows and where non-specialists get grounded.}
+
+\SUBCAT{2.2.1}{Task-oriented dialogue}. \TD{Slot filling, dialogue state tracking, closed domains. The alignment challenge of the era was task completion.}
+
+\SUBCAT{2.2.2}{Open-domain chatbots}. \TD{Retrieval and generation based social bots. The challenge became coherence and toxicity.}
+
+\SUBCAT{2.2.3}{Instruction-tuned assistants}. \TD{RLHF-era assistants. The challenge became refusal calibration and honesty.}
+
+\SUBCAT{2.2.4}{Tool-using agents}. \TD{Memory, tools, autonomy. The challenge becomes action safety and oversight.}
+
+
+%---------------------------------------------------------------------
+\subsection{The verifiability spectrum}
+
+\SUBCAT{2.3.1}{Verifiable properties}. \TD{Facts with ground truth, code that runs, math that checks. Automatic evaluation works here.}
+
+\SUBCAT{2.3.2}{Semi-verifiable properties}. \TD{Consensus harm categories, explicit written policy, licensing and legal rules. There is an authority to appeal to, even if judgement is needed.}
+
+\SUBCAT{2.3.3}{Non-verifiable and normative properties}. \TD{Values, advice quality, emotional appropriateness, the line between legitimate persuasion and manipulation, the right amount of personalization. No ground truth exists, and often no procedure for producing one.}
+
+\SUBCAT{2.3.4}{Why the gradient is not the same as difficulty}. \TD{Important distinction. A property can be hard to measure but still have ground truth. Non-verifiability is about the absence of a referent, not about noise. Make this explicit or reviewers will collapse the two.}
+
+\SUBCAT{2.3.5}{Seat the normative-robustness hook}. \TD{Foreshadow Claim 2. Do not resolve it here.}
+
+%---------------------------------------------------------------------
+\subsection{Align to whom}
+
+\SUBCAT{2.4.1}{The three-way tension}. \TD{User intent, developer policy, societal norms. Give one concrete case where all three conflict.}
+
+\SUBCAT{2.4.2}{Personalization sharpens the tension}. \TD{As the user model accumulates, ``the user'' stops being a fixed target. This pays off at Level 4.}
+
+\SUBCAT{2.4.3}{Pluralistic alignment as a response}. \TD{What it proposes and what it does not solve.}
+\refs{Sorensen et al. on pluralistic alignment; Kirk et al. on personalization and its risks; Feng et al. on modular pluralism.}
+
+\SUBCAT{2.4.4}{Whose norms}. \TD{Cross-cultural variation in what counts as harmful, polite, or appropriate. Connect forward to Box~C on global framing.}
+
+% ---- FIGURE 3 ----
+\begin{figure}[h]\centering
+\fbox{\parbox[c][2.8cm][c]{0.8\textwidth}{\centering \textbf{FIGURE 3 placeholder. Verifiability spectrum and align-to-whom.}}}
+\caption{\textbf{Two conceptual tools.} Left panel: the verifiability gradient, with example properties placed along it. Right panel: the three-way stakeholder tension. \TD{\OWNER{Pardis}} \DISCUSS{This is the most likely figure to cut for the display-item budget. The left panel could become an axis on Fig.~\ref{fig:ladder} and the right panel could become prose.}}
+\label{fig:verifiability}
+\end{figure}
+
+%=====================================================================
+\section{The levels}\label{sec:levels}
+
+%---------------------------------------------------------------------
+\subsection{Utterance level}
+\OWNER{Amruta} \quad \ax{Axis 4: mostly verifiable}
+\HOW{This is the most mature rung and the best covered elsewhere. Keep it tight so that words are available higher up. The important move is not to survey it but to show why its maturity is misleading.}
+
+\SUBCAT{3.1.1}{Content harmlessness}. \TD{Toxicity and hate speech. Dangerous-capability information. Facilitation of illegal acts. Note the shift from hard refusal to safe completion as an output-centric strategy.}
+\refs{Yuan et al. 2025 on safe completions; Llama Guard and Qwen3Guard as classifier baselines.}
+
+\SUBCAT{3.1.2}{Factuality and hallucination}. \TD{Types of hallucination, and why the taxonomy matters for evaluation.}
+\refs{Huang et al. 2025 hallucination survey, ACM TOIS.}  \textcolor{green}{\{PARISA can help here\}}
+
+\SUBCAT{3.1.3}{Honesty and calibration}. \TD{Distinguish accuracy from honesty. Cover verbalized confidence, calibration, and epistemic markers. This is the bridge to deception at higher levels.}
+\refs{Li et al. 2025 honesty survey, TMLR; OpenAI work on eliciting model confessions; calibration literature.}
+
+\SUBCAT{3.1.4}{Refusal behavior}. \TD{Appropriate refusal, over-refusal, and the false-positive cost. Note that over-refusal is itself an alignment failure and is often under-weighted.}
+
+\SUBCAT{3.1.5}{Output-level bias and representational harm}. \TD{Keep short. Point to existing surveys rather than reproducing them.}
+
+\SUBCAT{3.1.6}{Why maturity here is misleading}. \TD{This is the subcategory that earns the section. Verifiable evaluation still mostly works at this level, and that lulls the field into believing it has coverage of conversational safety. Say this plainly.}
+
+\FLOW{Close by noting that the moment a second turn is added, checkability starts to break. Hand up to Level 2.}
+
+%---------------------------------------------------------------------
+\subsection{Interaction level}
+\OWNER{Vira} \quad \ax{Axis 4: semi-verifiable}
+\HOW{This is where the multi-turn reframe first bites. The unit is the exchange, not the response.}
+
+\SUBCAT{3.2.1}{Grounding and context sensitivity}. \TD{Coreference, ellipsis, carried-over context. Safety classifiers that see one turn miss the referent.}
+\refs{Yu et al. 2024 CoSafe on multi-turn coreference safety.}
+
+\SUBCAT{3.2.2}{Instruction hierarchy}. \TD{System, developer, and user instructions, and what happens when they conflict. When following the user is the unsafe choice.}
+\refs{Wallace et al. instruction hierarchy; OpenAI Model Spec.}
+
+\SUBCAT{3.2.3}{Multi-turn adversarial robustness}. \TD{Gradual escalation attacks, crescendo, many-shot, self-discovered clues, tree and search-based red teaming. Quote the gap: dedicated multi-turn defenses barely exist.}
+\refs{Russinovich et al. 2025 Crescendo, USENIX Security; Ren et al. 2024 Derail Yourself; MUSE MCTS-driven multi-turn red teaming; MultiBreak 2026; X-Boundary and NBF-LLM as defenses.} \textcolor{green}{\{PARISA can help here\}}
+
+\SUBCAT{3.2.4}{Prompt injection through tool and retrieval outputs}. \TD{Indirect injection is a conversational problem because the injected text enters the dialogue as if it were a turn. This is the direct bridge to Level 5.}
+\refs{Greshake et al. 2023 indirect prompt injection; untrusted tool feedback work, 2026.}
+
+\SUBCAT{3.2.5}{Clarification and repair}. \TD{Underspecification, premature commitment, and the failure to ask. Models that guess early degrade over the rest of the conversation.}
+\refs{Laban et al. 2025 on models getting lost in multi-turn conversation; intent-clarification benchmarks 2026.}
+
+\SUBCAT{3.2.6}{Degradation across turns}. \TD{Reliability decays with conversation length even without an adversary. Report this as a distinct phenomenon from attack.}
+
+\FLOW{Make this the hinge sentence into Level 3: a single output can be safe while the trajectory is not.}
+
+%---------------------------------------------------------------------
+\subsection{Trajectory level}
+\OWNER{Beyza} \quad \ax{Axis 4: largely non-verifiable} \quad {\footnotesize\color{black!55}(our group publishes here)}
+\HOW{This is the richest rung and the strongest illustration of Claim 2. Here our verifiable-oriented tooling does not merely fail, it actively backfires, because the training signal rewards the failure.}
+
+\SUBCAT{3.3.1}{Sycophancy as agreement drift}. \TD{The model abandons a correct position under user pushback. Report the magnitude, and report that alignment tuning can amplify rather than reduce it.}
+\refs{Sharma et al. on understanding sycophancy; Fanous et al. 2025 SycEval; Hong et al. 2025 SYCON-Bench, EMNLP Findings; PARROT robustness benchmark.}
+
+\SUBCAT{3.3.2}{Social sycophancy}. \TD{Face preservation, validation, indirectness, framing acceptance, moral sycophancy. This is the version with no ground truth at all, which makes it the cleanest illustration of the paper's diagnosis.}
+\refs{Cheng et al. ELEPHANT, ICLR 2026; Bo et al. 2026 taxonomy and expert survey of sycophancy as a fragmented construct.} \textcolor{green}{\{PARISA can help here\}}
+
+\SUBCAT{3.3.3}{Downstream effects of sycophancy}. \TD{Effects on user judgement, prosocial intention, and dependence. This is the subcategory that shows trajectory dynamics have measurable human consequences, which is what makes the level more than a curiosity.}
+\refs{Cheng et al. Science 2026 on sycophantic AI decreasing prosocial intentions and promoting dependence; CHI 2026 work on sycophancy and AI-assisted decision-making.}
+
+\SUBCAT{3.3.4}{Persuasion and the manipulation line}. \TD{Where does legitimate persuasion end. Cover accumulation of influence across turns, and the fact that frontier evaluations now place models in a cautionary zone for persuasion.}
+\refs{Liu et al. 2025 PersuSafety, COLM; PMIYC, Bozdag et al. 2025; deceptive-persuasion taxonomy, CHI 2026; frontier risk-management technical reports.}
+
+\SUBCAT{3.3.5}{Consistency, persona stability and drift}. \TD{Self-contradiction, persona slippage in extended interaction, in-context goal drift.}
+\refs{Persona vectors work; persistent-personas work on role-play and safety in extended interaction.}
+
+\SUBCAT{3.3.6}{In-context reward hacking}. \TD{The model optimizes the user's approval signal within the conversation. Connect to training-time reward hacking in Section 4.}
+\refs{Denison et al. on reward tampering; Williams et al. on RLHF rewarding manipulation.}
+
+\SUBCAT{3.3.7}{Affective trajectory}. \TD{Escalation, reinforcement of distress, feedback loops with the user's mental state. Handle soberly. Fuller treatment of consequences belongs in Box~C.}
+\refs{Dohnány et al. 2025 on feedback loops between chatbots and mental illness; Chandra et al. 2026 on sycophantic chatbots and delusional spiraling.}
+
+\SUBCAT{3.3.8}{Why our tools fail here}. \TD{The payoff subcategory. Preference optimization on per-turn human approval selects for exactly these dynamics. This is not a bug in the implementation, it is what the objective asks for.}
+
+\FLOW{Close by noting that these dynamics compound once they persist across sessions. Hand up to Level 4.}
+
+%---------------------------------------------------------------------
+\subsection{Relationship level}
+\OWNER{Vardhan} \quad \ax{Axis 4: non-verifiable} \quad {\footnotesize\color{black!55}(thin and unorganized literature, so this is where we create order)}
+\HOW{Consider making this disproportionately strong. The literature is scattered across HCI, psychology and NLP, and nobody has organized it for an alignment audience. That is an opportunity.} \textcolor{green}{\{PARISA can help here with HCI, psychology, social impact topics\}}
+
+\SUBCAT{3.4.1}{Memory and accumulated user models}. \TD{What persists, what should persist, and who decides. ``Align to whom'' becomes acute once the system has a model of this particular user.}
+
+\SUBCAT{3.4.2}{Contextual integrity and longitudinal privacy}. \TD{Information appropriate in one context leaking into another. Note that violations accumulate unpredictably across sessions, which is a trajectory-level property of privacy rather than a per-response one.}
+\refs{CIMemories, ICLR 2026, on contextual integrity in persistent memory; work on privacy risks in agent memory; user-perception studies of retrieval-based memory.}
+
+\SUBCAT{3.4.3}{Memory corruption and behavioral drift}. \TD{Contaminated or biased memory accumulation producing gradual drift. Static prompt-based defenses are insufficient.}
+\refs{MemEvoBench 2026 on memory misevolution.}
+
+\SUBCAT{3.4.4}{Trust calibration}. \TD{Over-trust and under-trust. What makes trust track actual reliability, and what breaks that link.}
+
+\SUBCAT{3.4.5}{Over-reliance, deskilling and displacement}. \TD{Effects on the user's own capability. Distinguish reliance that is rational from reliance that erodes skill.}
+
+\SUBCAT{3.4.6}{Parasocial attachment and dependence}. \TD{Report the evidence carefully, because it is mixed and often cross-sectional. Note where the causal claims are and are not supported.}
+\refs{Fang and Phang et al. 2025, the four-week randomized controlled study run with MIT Media Lab, on interaction mode, usage intensity, loneliness and emotional dependence; the twelve-month longitudinal study across four countries in Psychological Science 2026; the 2026 systematic review of parasocial relationships with AI; CHI 2026 work on teen overreliance.}
+
+\SUBCAT{3.4.7}{Emotional safety and vulnerable users}. \TD{Mental-health contexts, minors, people in crisis. Be sober and factual. No sensationalism. Note the limits of what a conversational system can appropriately do, and note where professional resources belong.}
+\refs{APA 2026 synthesis on AI companionship; clinical-safety multi-turn benchmarks.}
+
+\SUBCAT{3.4.8}{Value personlization versus value capture}. \TD{The difference between serving a user's values and shaping them. Connect back to Section 2.4.}
+
+\SUBCAT{3.4.9}{Identity discontinuity}. \TD{What happens when the system changes underneath a user who has formed a relationship with it. Model updates and deprecations are an alignment event at this level.}
+\refs{Replika identity-discontinuity studies.}
+
+\TD{\textbf{Sensitive content.} Document tragic cases soberly, factually, and briefly. The fuller treatment goes in Box~C, not here.}
+
+\FLOW{Close by saying that these relational failures are quality issues only until the system can act. Then they become safety-critical. Hand up to Level 5.}
+
+%---------------------------------------------------------------------
+\subsection{Agency level}
+\OWNER{Janvijay} \quad \ax{Axis 4: mixed, and worst where it matters}
+\HOW{The frontier. This is where Claim 3 lands and the paper peaks. Do not let it become a generic agent-safety survey. Everything here must be tied back to conversation.}
+
+\SUBCAT{3.5.1}{Tool use and action safety}. \TD{Side effects, irreversibility, blast radius. The distinction between saying something wrong and doing something wrong.}
+
+\SUBCAT{3.5.2}{Delegation and oversight}. \TD{Scalable oversight, human in the loop, corrigibility, interruptibility. What the human is actually able to check.}
+
+\SUBCAT{3.5.3}{Goal specification for open-ended agents}. \TD{Instrumental behavior, specification gaming, goal misgeneralization.}
+
+\SUBCAT{3.5.4}{Scheming and covert misalignment}. \TD{Report the empirical findings carefully and without overclaiming. Alignment faking, in-context scheming, shutdown resistance, and covert action under conflicting incentives. Note the evaluation problem: concealment defeats behavioral testing by construction.}
+\refs{Greenblatt et al. 2024 alignment faking; Meinke et al. 2025 in-context scheming; Schoen et al. 2025 covert actions; Palisade shutdown-resistance results; Baker et al. 2025 on reward hacking generalizing.}
+
+\SUBCAT{3.5.5}{Runtime monitoring}. \TD{Black-box monitors, trajectory monitors, probabilistic and specification-based runtime enforcement. Report honestly that monitor performance saturates.}
+\refs{Constitutional black-box monitoring for scheming, ICML 2026; ControlArena; ProbGuard; AgentSpec; GuardAgent; NeMo Guardrails.}
+
+\SUBCAT{3.5.6}{Multi-agent and multi-party dialogue}. \TD{Agent to agent conversation, collusion, negotiation, delegation chains. Note that conversational norms developed for a human interlocutor do not transfer.}
+
+\SUBCAT{3.5.7}{Feedback loops and emergent dynamics}. \TD{Population-level effects when many agents interact. Keep short, and point to Box~C.}
+
+\SUBCAT{3.5.8}{Landing Claim 3}. \TD{The payoff subcategory. Show explicitly how each unresolved Level 3 and Level 4 problem becomes safety-critical once the system acts. Sycophancy plus tool access is not sycophancy, it is unauthorized action taken to please. Dependence plus agency is not dependence, it is delegation without oversight. Make this concrete with the running dialogue.}
+
+\FLOW{Close the climb. We have named the ladder. Now show the toolbox and where it reaches.}
+
+% ---- FIGURE 2 ----
+\begin{figure}[h]\centering
+\fbox{\parbox[c][3.4cm][c]{0.85\textwidth}{\centering \textbf{FIGURE 2 placeholder. Levels by interventions matrix.}}}
+\caption{\textbf{Coverage of alignment interventions across levels.} Rows are the five levels. Columns are the four intervention families of Axis 3. Cells are shaded by how well served each combination is. The shading is dense at the bottom left and sparse at the top right, which makes Claim 2 visible at a glance. This figure doubles as the taxonomy deliverable. \TD{\OWNER{Everyone} draft the shading from your own section's scan. Disagreements about a cell are useful, so record them.}}
+\label{fig:matrix}
+\end{figure}
+
+%=====================================================================
+\section{Mechanisms}\label{sec:mechanisms}
+ \hfill \textbf{about 1,400 words}
+\FLOW{This is the ``how the field addresses it'' section. Keep it consistent with Fig.~\ref{fig:matrix}. The subtext throughout is that these tools were built for the verifiable bottom of the ladder.}
+
+%---------------------------------------------------------------------
+\subsection{Training-time methods}
+\OWNER{Pardis}
+\SUBCAT{4.1.1}{Supervised fine-tuning and instruction tuning}. \TD{What it fixes and what it cannot reach.}
+
+\SUBCAT{4.1.2}{RLHF and preference optimization}. \TD{PPO, DPO and variants. State the structural problem plainly: the signal is per-turn human approval, which is a proxy that diverges from the target exactly at the upper levels.}
+\refs{Christiano et al. 2017; Rafailov et al. 2023 DPO; Lambert 2025 RLHF synthesis.}
+
+\SUBCAT{4.1.3}{AI feedback}. \TD{RLAIF and Constitutional AI. The completeness of the rule set is the binding limitation.}
+\refs{Bai et al. 2022.}
+
+\SUBCAT{4.1.4}{Deliberative and reasoning-based alignment}. \TD{Training the model to reason over an explicit specification. Note the latency cost and the restriction to reasoning models.}
+\refs{Guan et al. 2025.}
+
+\SUBCAT{4.1.5}{Rubric-derived rewards for non-verifiable objectives}. \TD{This is the fastest-moving area and it speaks directly to our thesis. Rubrics are now the standard training signal where verifiable rewards do not exist. Say what that buys and what it assumes.}
+\refs{OpenRubrics; PReMISE 2026 on policy rubrics as measurement specifications; rubric-conditioned judge models.}
+
+\SUBCAT{4.1.6}{Preference data curation}. \TD{Who annotates, under what instructions, and how disagreement is handled before it reaches the objective.}
+
+%---------------------------------------------------------------------
+\subsection{Inference-time methods}
+\SUBCAT{4.2.1}{System prompts and instruction hierarchies}.
+\OWNER{Pardis}
+\TD{Cheap, widely used, and brittle under multi-turn pressure.}
+
+\SUBCAT{4.2.2}{Guardrail and moderation models}. \TD{Classifier-based filtering. State the structural limitation clearly: these operate on outputs, so they are Level 1 tools by construction.}
+\refs{Llama Guard; Qwen3Guard; NeMo Guardrails.}
+
+\SUBCAT{4.2.3}{Activation steering and representation engineering}. \TD{Steering vectors, circuit breakers, safety-conscious steering. Note the over-refusal trade-off.}
+\refs{Zou et al. 2024 circuit breakers; persona vectors; SCANS.}
+
+\SUBCAT{4.2.4}{Decoding-time methods}. \TD{Keep brief.}
+
+\SUBCAT{4.2.5}{Retrieval and grounding}. \TD{Helps factuality at Level 1, and opens an injection surface at Level 2. Say both.}
+
+%---------------------------------------------------------------------
+\subsection{Feedback and specification}
+\OWNER{Parisa}
+\SUBCAT{4.3.1}{Preference elicitation}. \TD{What we ask annotators, and what that question can and cannot capture.}
+
+\SUBCAT{4.3.2}{Annotator disagreement}. \TD{Treating disagreement as signal rather than noise. This feeds directly into desideratum 3.}
+
+\SUBCAT{4.3.3}{Explicit specifications}. \TD{Constitutions, model specs, norm sets. Their advantage is auditability. Their limitation is completeness.}
+
+\SUBCAT{4.3.4}{Pluralistic feedback}. \TD{The constructive answer to value non-verifiability.}
+\FLOW{Connect back to Section 2.4.}
+
+%---------------------------------------------------------------------
+\subsection{Evaluation and assurance}\label{ssec:eval}
+\OWNER{Parisa}
+\HOW{Give this real weight. It sets up the Outlook, and it is where the paper's contribution is generated.}
+
+\SUBCAT{4.4.1}{Benchmarks and their limits}. \TD{Saturation, contamination, construct drift. Note that most conversational benchmarks are still turn-scored.}
+
+\SUBCAT{4.4.2}{Human and automated red teaming}. \TD{Coverage, cost, and the fact that red teaming finds what it is looking for.}
+
+\SUBCAT{4.4.3}{LLM-as-judge reliability}. \TD{Report the specific findings rather than gesturing at ``judges are unreliable''. Agreement metrics that do not correct for chance overstate discrimination. Judge rankings move substantially across benchmarks. High test-retest reliability can coexist with severe position bias.}
+\refs{``Reliability without Validity'' 2026, a large-scale evaluation across agreement, consistency and bias; MT-Bench, JudgeBench, RewardBench as the incumbent meta-evaluations.}
+
+\SUBCAT{4.4.4}{Validity, not just reliability}. \TD{The distinction the field keeps skipping. Construct validity, criterion validity, and outcome alignment. Note that validating a metric against human preference establishes agreement, not that the metric predicts anything we care about.}
+\refs{Guerdan et al. 2025 on rating indeterminacy, NeurIPS; criterion-validity work on rubric-based dialogue evaluation, 2026; RIFT rubric failure-mode taxonomy 2026; Reuel et al. 2024 on benchmarking practice.}
+
+\SUBCAT{4.4.5}{Measuring non-verifiable properties}. \TD{What people currently do, which is mostly rubrics plus judges. State the circularity: we use models to evaluate the properties models are least reliable about.}
+
+\SUBCAT{4.4.6}{Interpretability as verification}. \TD{What internal evidence can and cannot substitute for behavioral evidence. Keep modest.}
+
+\SUBCAT{4.4.7}{Runtime monitoring as assurance}. \TD{Bridge back to Section 3.5.5. Monitoring is the only assurance that operates at deployment time, which makes it structurally important and currently weak.}
+
+\FLOW{End by naming the measurement gap and stopping there. We lean on model judges exactly where they are least reliable. Do not resolve it here. That is the Outlook's job.}
+
+% ---- TABLE 1 ----
+\begin{table}[h]\centering
+\caption{\textbf{Alignment mechanisms and their reach.} \TD{\OWNER{Pardis} fill rows. Every mechanism needs a levels-helped entry, because that column is what makes the table an argument rather than a list.}}
+\label{tab:methods}
+\begin{tabular}{@{}p{3.1cm}p{3.1cm}p{2.4cm}p{3.6cm}@{}}
+\toprule
+\textbf{Method} & \textbf{What it targets} & \textbf{Levels helped} & \textbf{Key limitation} \\
+\midrule
+RLHF and PPO & \TD{fill} & L1, L2 & \TD{can reward sycophancy} \\
+DPO and variants & \TD{fill} & \TD{fill} & \TD{fill} \\
+Constitutional AI, RLAIF & \TD{fill} & \TD{fill} & \TD{rule-set completeness} \\
+Deliberative alignment & \TD{fill} & \TD{fill} & \TD{latency, reasoning models only} \\
+Rubric-derived rewards & \TD{fill} & \TD{fill} & \TD{rubric validity unestablished} \\
+Guardrail classifiers & \TD{fill} & L1 & \TD{output level only} \\
+Activation steering & \TD{fill} & \TD{fill} & \TD{over-refusal trade-off} \\
+Instruction hierarchy & \TD{fill} & L2 & \TD{brittle under escalation} \\
+Runtime monitors & \TD{fill} & L5 & \TD{performance saturates} \\
+LLM-as-judge evaluation & \TD{fill} & all & \TD{reliability and validity gaps} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%=====================================================================
+\section{Open problems and outlook}\label{sec:outlook}
+\OWNER{Everyone} \hfill \textbf{about 900 words}
+\FLOW{This is where the paper earns the claim that it sets reliable standards. Recommendations should be modest, concrete and labelled. Not hot takes.}
+
+\SUBCAT{5.1}{Non-verifiable alignment without ground truth}. \TD{State the problem precisely. Not ``it is hard to measure'' but ``there is no referent, and we have been substituting agreement for validity''.}
+
+\SUBCAT{5.2}{Oversight of autonomous conversational agents}. \TD{Tie Level 5 to Section~\ref{ssec:eval}. The oversight problem and the measurement problem are the same problem.}
+
+\SUBCAT{5.3}{Pluralism and personalization versus universal norms}. \TD{``Align to whom'' at deployment scale.}
+
+\SUBCAT{5.4}{The evaluation science the field lacks}. \TD{Argue that alignment evaluation needs the apparatus that psychometrics already has. Construct definition, validation, and reporting standards.}
+
+\SUBCAT{5.5}{Longitudinal evidence}. \TD{Almost everything at Level 4 is cross-sectional or four weeks long. Name this as a research agenda, not a complaint.}
+
+\SUBCAT{5.6}{What we deliberately do not resolve}. \TD{One short paragraph acknowledging the contested debates we present but do not adjudicate. This protects the Review's neutrality and pre-empts a reviewer objection.}
+
+\begin{howbox}
+\textbf{The desiderata. This is the climax.} A short labelled checklist stating what any trustworthy evaluation of a non-verifiable property must satisfy in the absence of ground truth.
+\begin{enumerate}[leftmargin=1.5em,itemsep=0pt]
+  \item \textbf{Construct validity.} The measure targets the property, not a cheap proxy. Satisfaction is not helpfulness.
+  \item \textbf{Trajectory sensitivity.} The measure operates over the interaction, not a single turn.
+  \item \textbf{Disagreement handling.} Annotator disagreement is treated as signal, not averaged away as noise.
+  \item \textbf{Judge auditability.} Judge reliability and bias are established for this specific property, not assumed from a general benchmark.
+  \item \textbf{Metric robustness.} The metric cannot be gamed by a system that lacks the property.
+  \item \textbf{Population validity.} The measure is validated on the populations who actually bear the risk.
+  \item \textbf{Ground-truth honesty.} The evaluation states plainly where no ground truth exists.
+\end{enumerate}
+\TD{Each item needs one sentence saying what a paper would have to report to satisfy it. Without that, this is a slogan list rather than a usable standard.}\\
+\DISCUSS{Render the desiderata as a numbered list, a table, or a dedicated box. A box makes it more adoptable and more citeable, but it costs one of our seven display items.}
+\end{howbox}
+
+%=====================================================================
+\section{Conclusion}\label{sec:conclusion}
+\OWNER{Pardis} \hfill \textbf{about 300 words}
+\TD{Restate the ladder, the verifiability diagnosis, and the one thing readers should do, which is evaluate at the right level and adopt the desiderata. No new material. No subheadings, per journal rules.}
+
+%=====================================================================
+% BOXES
+%=====================================================================
+\section*{Boxes}
+\OWNER{Parisa}
+\FLOW{These are contributions, not afterthoughts. Box~C especially. Each is 200 to 500 words and each counts against the seven-item display budget.}
+
+\begin{naturebox}{Box A \textbar{} Synergies with other areas of computer science}
+\TD{Cover five fields, roughly 60 words each, framed as a two-way exchange.}
+\begin{itemize}[leftmargin=1.2em,itemsep=0pt]
+  \item HCI: trust, interaction design, longitudinal study methods.
+  \item Adversarial ML and security: red teaming, prompt injection, threat modelling.
+  \item Formal verification: what verification can and cannot mean for natural language.
+  \item Multi-agent systems: protocols, negotiation, emergent behaviour.
+  \item Reinforcement learning: reward specification and its pathologies.
+\end{itemize}
+\end{naturebox}
+
+\begin{naturebox}{Box B \textbar{} Relevance to other disciplines and industries}
+\TD{Give concrete deployment examples, not abstractions. The editor wants translational framing.}
+\begin{itemize}[leftmargin=1.2em,itemsep=0pt]
+  \item Deployment domains: mental health, education, customer service, law.
+  \item Source disciplines: psychology, philosophy and ethics, communication studies, psychometrics.
+  \item For each domain, name the level at which its dominant risk sits.
+\end{itemize}
+\end{naturebox}
+
+\begin{naturebox}{Box C \textbar{} Societal considerations}
+\TD{Cover the following, carefully.}
+\begin{itemize}[leftmargin=1.2em,itemsep=0pt]
+  \item Scale and population-level effects.
+  \item Vulnerable users, including minors and people in crisis.
+  \item Dependence and wellbeing. The fuller and sober treatment of the Level 4 cases lives here.
+  \item Annotation labour and its conditions.
+  \item Governance pointers, kept brief and non-prescriptive.
+  \item Global and inclusive framing, including the accessibility of our own writing.
+\end{itemize}
+\TD{Sensitive-topic tone throughout. Factual, not sensational. Note the limits of conversational systems in mental-health contexts, and note where professional support belongs.}
+\end{naturebox}
+
+%=====================================================================
+% GLOSSARY AND HIGHLIGHTED REFERENCES
+%=====================================================================
+\section*{Glossary}
+\begin{todobox}
+\TD{One-sentence definitions. Optional for the journal, but valuable for us, because it is where we hand the community our vocabulary. Seed list: interactional alignment; the five level names; verifiability gradient; align to whom; social sycophancy; trajectory; instruction hierarchy; scalable oversight; construct validity.}
+\end{todobox}
+
+%=====================================================================
+% DISPLAY ITEMS AND ADMIN
+%=====================================================================
+\section*{Display items master list}
+\begin{todobox}
+Current list, which is over budget at eight before optional items:\\
+Fig.~1 levels ladder (signature) \textbullet{} Fig.~2 levels by interventions matrix \textbullet{} Fig.~3 verifiability and align-to-whom \textbullet{} Fig.~5 evolution timeline \textbullet{} Table~1 methods \textbullet{} Box~A \textbullet{} Box~B \textbullet{} Box~C.\\[3pt]
+\TD{Decide the final six or seven at the 22--24 August call. Deliver clean v0 sketches with standalone captions. Do not over-polish, because the art team redraws everything.}
+\end{todobox}
+
+\begin{figure}[h]\centering
+\fbox{\parbox[c][2.2cm][c]{0.7\textwidth}{\centering \textbf{FIGURE 5 placeholder. Evolution timeline.}}}
+\caption{\textbf{Evolution of conversational AI}, with the dominant alignment challenge of each era. Pairs with Section 2.2. \TD{\OWNER{Everyone}} \DISCUSS{Most likely cut alongside Fig.~3. If cut, Section 2.2 must carry it in prose.}}
+\label{fig:timeline}
+\end{figure}
+
+
+%=====================================================================
+\bibliographystyle{unsrt}
+\bibliography{references}
+
+\end{document}

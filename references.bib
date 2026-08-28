@@ -1,0 +1,104 @@
+% =====================================================================
+% references.bib
+%
+% Shared bibliography for "Alignment and safety of conversational AI".
+%
+% HOW TO ADD A REFERENCE
+% -----------------------
+% 1. Get the real BibTeX entry from the source (Google Scholar "Cite" ->
+%    BibTeX, the ACL Anthology page, arXiv "Export citation" -> BibTeX,
+%    or the publisher page). Do not hand-type fields from memory --
+%    copy them so the year/venue/DOI are correct.
+% 2. Give the entry a citekey in the form: firstauthorlastnameYEARkeyword
+%    e.g. bai2022constitutional, sharma2023understanding, greshake2023injection
+% 3. Paste it below, in the section matching where it's used
+%    (roughly grouped by subsection, S1.x / S2.x / ... see main.tex).
+% 4. In main.tex, cite it with \cite{yourkey} inside the relevant
+%    \SUBCAT block once you're writing prose, or leave it listed in the
+%    \refs{...} line for that subcategory until then.
+% 5. Compile once with pdflatex, once with bibtex (or biber), then
+%    pdflatex twice more, to make sure the key resolves. See README.md.
+%
+% Keep this file alphabetized within each subsection block if you can;
+% it's not required, just easier to scan.
+% =====================================================================
+
+% ---------------------------------------------------------------------
+% EXAMPLE ENTRY -- copy this shape, then delete the "example" key.
+% ---------------------------------------------------------------------
+@article{example2026citekey,
+  author  = {Last, First and Coauthor, Second},
+  title   = {Title of the paper exactly as published},
+  journal = {Venue or conference name},
+  year    = {2026},
+  volume  = {0},
+  pages   = {0--0},
+  doi     = {10.0000/example}
+}
+
+% ---------------------------------------------------------------------
+% S2.1 -- HHH lineage and its successors
+% ---------------------------------------------------------------------
+% TD: add verified entries for Askell et al. 2021 (HHH), Bai et al. 2022
+% (Constitutional AI), OpenAI Model Spec, Anthropic's published constitution.
+
+% ---------------------------------------------------------------------
+% S2.4 -- Align to whom / pluralistic alignment
+% ---------------------------------------------------------------------
+% TD: add verified entries for Sorensen et al. (pluralistic alignment),
+% Kirk et al. (personalization risks), Feng et al. (modular pluralism).
+
+% ---------------------------------------------------------------------
+% S3.1 -- Utterance level
+% ---------------------------------------------------------------------
+% TD: Yuan et al. 2025 (safe completions), Llama Guard, Qwen3Guard,
+% Huang et al. 2025 hallucination survey (ACM TOIS), Li et al. 2025
+% honesty survey (TMLR).
+
+% ---------------------------------------------------------------------
+% S3.2 -- Interaction level
+% ---------------------------------------------------------------------
+% TD: Yu et al. 2024 CoSafe, Wallace et al. instruction hierarchy,
+% Russinovich et al. 2025 Crescendo (USENIX Security), Ren et al. 2024
+% Derail Yourself, MUSE, MultiBreak 2026, X-Boundary, NBF-LLM,
+% Greshake et al. 2023 indirect prompt injection, Laban et al. 2025
+% (models getting lost in multi-turn conversation).
+
+% ---------------------------------------------------------------------
+% S3.3 -- Trajectory level
+% ---------------------------------------------------------------------
+% TD: Sharma et al. (understanding sycophancy), Fanous et al. 2025
+% SycEval, Hong et al. 2025 SYCON-Bench (EMNLP Findings), PARROT,
+% Cheng et al. ELEPHANT (ICLR 2026), Bo et al. 2026 sycophancy
+% taxonomy, Cheng et al. Science 2026, Liu et al. 2025 PersuSafety
+% (COLM), Bozdag et al. 2025 PMIYC, Denison et al. (reward tampering),
+% Williams et al. (RLHF rewarding manipulation), Dohnany et al. 2025,
+% Chandra et al. 2026.
+
+% ---------------------------------------------------------------------
+% S3.4 -- Relationship level
+% ---------------------------------------------------------------------
+% TD: CIMemories (ICLR 2026), MemEvoBench 2026, Fang and Phang et al.
+% 2025 (MIT Media Lab 4-week RCT), Psychological Science 2026
+% longitudinal study, 2026 parasocial-relationships systematic review,
+% APA 2026 AI-companionship synthesis, Replika identity-discontinuity
+% studies.
+
+% ---------------------------------------------------------------------
+% S3.5 -- Agency level
+% ---------------------------------------------------------------------
+% TD: Greenblatt et al. 2024 (alignment faking), Meinke et al. 2025
+% (in-context scheming), Schoen et al. 2025 (covert actions), Palisade
+% shutdown-resistance results, Baker et al. 2025 (reward hacking
+% generalizing), ControlArena, ProbGuard, AgentSpec, GuardAgent,
+% NeMo Guardrails.
+
+% ---------------------------------------------------------------------
+% S4.1-4.4 -- Mechanisms and evaluation
+% ---------------------------------------------------------------------
+% TD: Christiano et al. 2017, Rafailov et al. 2023 (DPO), Lambert 2025
+% RLHF synthesis, Bai et al. 2022 (RLAIF), Guan et al. 2025
+% (deliberative alignment), OpenRubrics, PReMISE 2026, Zou et al. 2024
+% (circuit breakers), "Reliability without Validity" 2026, MT-Bench,
+% JudgeBench, RewardBench, Guerdan et al. 2025 (NeurIPS, rating
+% indeterminacy), RIFT 2026, Reuel et al. 2024.
