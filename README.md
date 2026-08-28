@@ -159,9 +159,6 @@ Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](ma
 ## 📧 Contact
 If you have questions, please send an email to zahraei2@illinois.edu.
 
-## ⭐ Star History
-[![Star History Chart](https://api.star-history.com/svg?repos=uiuc-conversational-ai-lab/Conversational-AI-Safety-A-Survey&type=Date)](https://www.star-history.com/#uiuc-conversational-ai-lab/Conversational-AI-Safety-A-Survey&Date)
-
 ---
 ## Repository contents
 
