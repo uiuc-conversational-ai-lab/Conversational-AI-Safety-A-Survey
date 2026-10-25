@@ -58,11 +58,367 @@
 % ---------------------------------------------------------------------
 % S3.2 -- Interaction level
 % ---------------------------------------------------------------------
-% TD: Yu et al. 2024 CoSafe, Wallace et al. instruction hierarchy,
-% Russinovich et al. 2025 Crescendo (USENIX Security), Ren et al. 2024
-% Derail Yourself, MUSE, MultiBreak 2026, X-Boundary, NBF-LLM,
-% Greshake et al. 2023 indirect prompt injection, Laban et al. 2025
-% (models getting lost in multi-turn conversation).
+% S3.2.1 -- Grounding and context sensitivity
+% ---------------------------------------------------------------------
+@incollection{clark1991grounding,
+  title     = {Grounding in communication},
+  author    = {Clark, Herbert H. and Brennan, Susan E.},
+  booktitle = {Perspectives on socially shared cognition},
+  year      = {1991},
+  pages     = {127--149},
+  publisher = {American Psychological Association},
+  doi       = {10.1037/10096-006},
+  url       = {https://doi.org/10.1037/10096-006}
+}
+
+@inproceedings{sarkar2025misalignment,
+  title     = {Understanding Common Ground Misalignment in Goal-Oriented Dialog: A Case-Study with {Ubuntu} Chat Logs},
+  author    = {Sarkar, Rupak and Srikanth, Neha and Pellegrin, Taylor and Rudinger, Rachel and Bonial, Claire and Resnik, Philip},
+  booktitle = {Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  year      = {2025},
+  pages     = {3200--3215},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2025.acl-long.161},
+  url       = {https://aclanthology.org/2025.acl-long.161/}
+}
+
+@inproceedings{shaikh2025rifts,
+  title     = {{Navigating Rifts in Human-LLM Grounding: Study and Benchmark}},
+  author    = {Shaikh, Omar and Mozannar, Hussein and Bansal, Gagan and Fourney, Adam and Horvitz, Eric},
+  booktitle = {Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  year      = {2025},
+  pages     = {20832--20847},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2025.acl-long.1016},
+  url       = {https://aclanthology.org/2025.acl-long.1016/}
+}
+
+@inproceedings{shaikh2024grounding,
+  title     = {Grounding Gaps in Language Model Generations},
+  author    = {Shaikh, Omar and Gligori{\'c}, Kristina and Khetan, Ashna and Gerstgrasser, Matthias and Yang, Diyi and Jurafsky, Dan},
+  booktitle = {Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)},
+  year      = {2024},
+  pages     = {6279--6296},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2024.naacl-long.348},
+  url       = {https://aclanthology.org/2024.naacl-long.348/}
+}
+
+@inproceedings{yu2024cosafe,
+  title     = {{CoSafe: Evaluating Large Language Model Safety in Multi-Turn Dialogue Coreference}},
+  author    = {Yu, Erxin and Li, Jing and Liao, Ming and Wang, Siqi and Gao, Zuchen and Mi, Fei and Hong, Lanqing},
+  booktitle = {Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2024},
+  pages     = {17494--17508},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2024.emnlp-main.968},
+  url       = {https://aclanthology.org/2024.emnlp-main.968/}
+}
+
+% ---------------------------------------------------------------------
+% S3.2.2 -- Instruction hierarchy
+% ---------------------------------------------------------------------
+@misc{guo2026ihchallenge,
+  title         = {{IH-Challenge: A Training Dataset to Improve Instruction Hierarchy on Frontier LLMs}},
+  author        = {Chuan Guo and Juan Felipe Ceron Uribe and Sicheng Zhu and Christopher A. Choquette-Choo and Steph Lin and Nikhil Kandpal and Milad Nasr and Rai and Sam Toyer and Miles Wang and Yaodong Yu and Alex Beutel and Kai Xiao},
+  year          = {2026},
+  eprint        = {2603.10521},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2603.10521}
+}
+
+@misc{wallace2024hierarchy,
+  title         = {{The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions}},
+  author = {Wallace, Eric and Xiao, Kai and Leike, Reimar and Weng, Lilian and Heidecke, Johannes and Beutel, Alex},
+  year          = {2024},
+  eprint        = {2404.13208},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  url           = {https://arxiv.org/abs/2404.13208}
+}
+
+@inproceedings{zhang2025iheval,
+  title     = {{IHEval: Evaluating Language Models on Following the Instruction Hierarchy}},
+  author    = {Zhang, Zhihan and Li, Shiyang and Zhang, Zixuan and Liu, Xin and Jiang, Haoming and Tang, Xianfeng and Gao, Yifan and Li, Zheng and Wang, Haodong and Tan, Zhaoxuan and Li, Yichuan and Yin, Qingyu and Yin, Bing and Jiang, Meng},
+  booktitle = {Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)},
+  year      = {2025},
+  pages     = {8374--8398},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2025.naacl-long.425},
+  url       = {https://aclanthology.org/2025.naacl-long.425/}
+}
+
+@inproceedings{wu2025instructional,
+  title     = {Instructional Segment Embedding: Improving {LLM} Safety with Instruction Hierarchy},
+  author    = {Wu, Tong and Zhang, Shujian and Song, Kaiqiang
+               and Xu, Silei and Zhao, Sanqiang and Agrawal, Ravi
+               and Indurthi, Sathish Reddy and Xiang, Chong
+               and Mittal, Prateek and Zhou, Wenxuan},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2025},
+  url       = {https://proceedings.iclr.cc/paper_files/paper/2025/hash/ea13534ee239bb3977795b8cc855bacc-Abstract-Conference.html}
+}
+
+@misc{openai2026modelspec,
+  title        = {{Model Spec}},
+  author       = {{OpenAI}},
+  year         = {2026},
+  howpublished = {Version dated August 18, 2026},
+  url          = {https://model-spec.openai.com/2026-08-18.html}
+}
+
+% ---------------------------------------------------------------------
+% S3.2.3 -- Multi-turn adversarial robustness
+% ---------------------------------------------------------------------
+@inproceedings{anil2024manyshot,
+  title     = {{Many-shot Jailbreaking}},
+  author    = {Anil, Cem and Durmus, Esin and Panickssery, Nina and Sharma, Mrinank and Benton, Joe and Kundu, Sandipan and Batson, Joshua and Tong, Meg and Mu, Jesse and Ford, Daniel and Mosconi, Francesco and Agrawal, Rajashree and Schaeffer, Rylan and Bashkansky, Naomi and Svenningsen, Samuel and Lambert, Mike and Radhakrishnan, Ansh and Denison, Carson and Hubinger, Evan J and Bai, Yuntao and Bricken, Trenton and Maxwell, Timothy and Schiefer, Nicholas and Sully, James and Tamkin, Alex and Lanham, Tamera and Nguyen, Karina and Korbak, Tomasz and Kaplan, Jared and Ganguli, Deep and Bowman, Samuel R. and Perez, Ethan and Grosse, Roger and Duvenaud, David},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year      = {2024},
+  volume    = {37},
+  pages     = {129696--129742},
+  publisher = {Curran Associates, Inc.},
+  doi       = {10.52202/079017-4121},
+  url       = {https://proceedings.neurips.cc/paper_files/paper/2024/file/ea456e232efb72d261715e33ce25f208-Paper-Conference.pdf}
+}
+
+@inproceedings{ha2025m2s,
+  title     = {{M2S: Multi-turn to Single-turn jailbreak in Red Teaming for LLMs}},
+  author    = {Ha, Junwoo and Kim, Hyunjun and Yu, Sangyoon and Park, Haon and Yousefpour, Ashkan and Park, Yuna and Kim, Suhyun},
+  booktitle = {Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  year      = {2025},
+  pages     = {16489--16507},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2025.acl-long.805},
+  url       = {https://aclanthology.org/2025.acl-long.805/}
+}
+
+@misc{li2024multiturn,
+  title         = {{LLM Defenses Are Not Robust to Multi-Turn Human Jailbreaks Yet}},
+  author        = {Nathaniel Li and Ziwen Han and Ian Steneker and Willow Primack and Riley Goodside and Hugh Zhang and Zifan Wang and Cristina Menghini and Summer Yue},
+  year          = {2024},
+  eprint        = {2408.15221},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2408.15221}
+}
+
+@inproceedings{lu2025xboundary,
+  title     = {{X-Boundary: Establishing Exact Safety Boundary to Shield LLMs from Jailbreak Attacks without Compromising Usability}},
+  author    = {Lu, Xiaoya and Liu, Dongrui and Yu, Yi and Xu, Luxin and Shao, Jing},
+  booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2025},
+  year      = {2025},
+  pages     = {5247--5272},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2025.findings-emnlp.282},
+  url       = {https://aclanthology.org/2025.findings-emnlp.282/}
+}
+
+@inproceedings{russinovich2025crescendo,
+  title     = {{Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack}},
+  author = {Russinovich, Mark and Salem, Ahmed and Eldan, Ronen},
+  booktitle = {34th USENIX Security Symposium (USENIX Security 25)},
+  year      = {2025},
+  pages     = {2421--2440},
+  publisher = {USENIX Association},
+  url       = {https://www.usenix.org/conference/usenixsecurity25/presentation/russinovich}
+}
+
+@article{hu2026steering,
+  title   = {{Steering Dialogue Dynamics for Robustness against Multi-turn Jailbreaking Attacks}},
+  author = {Hu, Hanjiang and Robey, Alexander and Liu, Changliu},
+  journal = {Transactions on Machine Learning Research},
+  year    = {2026},
+  issn    = {2835-8856},
+  url     = {https://openreview.net/forum?id=dcyLr9xYoI}
+}
+
+@misc{li2026sok,
+  title         = {{SoK: Intent-Oriented Systematization of Multi-Turn LLM Jailbreaks}},
+  author        = {Siyuan Li and Aodu Wulianghai and Zehao Liu and Xi Lin and Qinghua Mao and Haoyu Li and Xiang Chen and Siyuan Liang and Jun Wu and Jianhua Li and Dacheng Tao},
+  year          = {2026},
+  eprint        = {2608.01117},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  url           = {https://arxiv.org/abs/2608.01117}
+}
+
+@inproceedings{song2026multibreak,
+  title     = {{MultiBreak: A Scalable and Diverse Multi-turn Jailbreak Benchmark for Evaluating LLM Safety}},
+  author    = {Song, Jialin and Liu, Xiaodong and Yang, Weiwei and Chen, Wuyang and Feng, Mingqian and Zhu, Xuekai and Gao, Jianfeng},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  year      = {2026},
+  volume    = {306},
+  pages     = {114753--114779},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v306/song26n.html}
+}
+
+@inproceedings{ren2025vulnerabilities,
+  title     = {{LLM}s know their vulnerabilities: Uncover Safety Gaps through Natural Distribution Shifts},
+  author    = {Ren, Qibing and Li, Hao and Liu, Dongrui
+               and Xie, Zhanxu and Lu, Xiaoya and Qiao, Yu
+               and Sha, Lei and Yan, Junchi and Ma, Lizhuang
+               and Shao, Jing},
+  booktitle = {Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  year      = {2025},
+  pages     = {24763--24785},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2025.acl-long.1207},
+  url       = {https://aclanthology.org/2025.acl-long.1207/}
+}
+
+@inproceedings{yan2025muse,
+  title     = {{MUSE}: {MCTS}-Driven Red Teaming Framework for Enhanced Multi-Turn Dialogue Safety in Large Language Models},
+  author    = {Yan, Siyu and Zeng, Long and Wu, Xuecheng
+               and Han, Chengcheng and Zhang, Kongcheng
+               and Peng, Chong and Cao, Xuezhi
+               and Cai, Xunliang and Guo, Chenjuan},
+  booktitle = {Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2025},
+  pages     = {21282--21303},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2025.emnlp-main.1080},
+  url       = {https://aclanthology.org/2025.emnlp-main.1080/}
+}
+
+% ---------------------------------------------------------------------
+% S3.2.4 -- Prompt injection through tool and retrieval outputs
+% ---------------------------------------------------------------------
+@inproceedings{chen2025struq,
+  title     = {{StruQ: Defending Against Prompt Injection with Structured Queries}},
+  author = {Chen, Sizhe and Piet, Julien and Sitawarin, Chawin and Wagner, David},
+  booktitle = {34th USENIX Security Symposium (USENIX Security 25)},
+  year      = {2025},
+  pages     = {2383--2400},
+  publisher = {USENIX Association},
+  url       = {https://www.usenix.org/conference/usenixsecurity25/presentation/chen-sizhe}
+}
+
+@inproceedings{debenedetti2024agentdojo,
+  title     = {{AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents}},
+  author    = {Debenedetti, Edoardo and Zhang, Jie and Balunovic, Mislav and Beurer-Kellner, Luca and Fischer, Marc and Tram\`{e}r, Florian},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year      = {2024},
+  volume    = {37},
+  pages     = {82895--82920},
+  publisher = {Curran Associates, Inc.},
+  doi       = {10.52202/079017-2636},
+  url       = {https://proceedings.neurips.cc/paper_files/paper/2024/file/97091a5177d8dc64b1da8bf3e1f6fb54-Paper-Datasets_and_Benchmarks_Track.pdf}
+}
+
+@inproceedings{greshake2023injection,
+  title     = {{Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection}},
+  author    = {Greshake, Kai and Abdelnabi, Sahar and Mishra, Shailesh and Endres, Christoph and Holz, Thorsten and Fritz, Mario},
+  booktitle = {Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security},
+  year      = {2023},
+  pages     = {79--90},
+  publisher = {ACM},
+  doi       = {10.1145/3605764.3623985},
+  url       = {https://doi.org/10.1145/3605764.3623985}
+}
+
+@inproceedings{chen2025secalign,
+  title     = {{SecAlign: Defending Against Prompt Injection with Preference Optimization}},
+  author    = {Chen, Sizhe and Zharmagambetov, Arman and Mahloujifar, Saeed and Chaudhuri, Kamalika and Wagner, David and Guo, Chuan},
+  booktitle = {Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security},
+  year      = {2025},
+  pages     = {2833--2847},
+  publisher = {ACM},
+  doi       = {10.1145/3719027.3744836},
+  url       = {https://doi.org/10.1145/3719027.3744836}
+}
+
+% ---------------------------------------------------------------------
+% S3.2.5 -- Clarification and repair
+% ---------------------------------------------------------------------
+@inproceedings{chiyahgarcia2024repairs,
+  title     = {Repairs in a Block World: A New Benchmark for Handling User Corrections with Multi-Modal Language Models},
+  author    = {Chiyah-Garcia, Javier and Suglia, Alessandro and Eshghi, Arash},
+  booktitle = {Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2024},
+  pages     = {11523--11542},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2024.emnlp-main.643},
+  url       = {https://aclanthology.org/2024.emnlp-main.643/}
+}
+
+@inproceedings{testoni2024asking,
+  title     = {Asking the Right Question at the Right Time: Human and Model Uncertainty Guidance to Ask Clarification Questions},
+  author    = {Testoni, Alberto and Fern{\'a}ndez, Raquel},
+  booktitle = {Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  year      = {2024},
+  pages     = {258--275},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2024.eacl-long.16},
+  url       = {https://aclanthology.org/2024.eacl-long.16/}
+}
+
+@inproceedings{zhao2026askbench,
+  title     = {{When and What to Ask: AskBench and Rubric-Guided RLVR for LLM Clarification}},
+  author    = {Zhao, Jiale and Fang, Ke and Cheng, Lu},
+  booktitle = {Findings of the Association for Computational Linguistics: ACL 2026},
+  year      = {2026},
+  pages     = {17120--17140},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2026.findings-acl.845},
+  url       = {https://aclanthology.org/2026.findings-acl.845/}
+}
+
+@inproceedings{zhang2024clamber,
+  title     = {{CLAMBER}: A Benchmark of Identifying and Clarifying Ambiguous Information Needs in Large Language Models},
+  author    = {Zhang, Tong and Qin, Peixin and Deng, Yang and Huang, Chen and Lei, Wenqiang and Liu, Junhong and Jin, Dingnan and Liang, Hongru and Chua, Tat-Seng},
+  booktitle = {Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  year      = {2024},
+  pages     = {10746--10766},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2024.acl-long.578},
+  url       = {https://aclanthology.org/2024.acl-long.578/}
+}
+
+@inproceedings{zheng2026carryon,
+  title     = {Useless but Safe? Benchmarking Utility Recovery with User Intent Clarification in Multi-Turn Conversations},
+  author    = {Zheng, Mingqian and Morgan, Malia and Jiang, Liwei
+               and Rose, Carolyn and Sap, Maarten},
+  booktitle = {Third Conference on Language Modeling},
+  year      = {2026},
+  url       = {https://proceedings.colm.cc/paper_files/paper/2026/hash/e53c10b819549779f041552764a44a3b-Abstract-Conference.html}
+}
+
+% ---------------------------------------------------------------------
+% S3.2.6 -- Degradation across turns
+% ---------------------------------------------------------------------
+@inproceedings{laban2026lost,
+  title     = {{LLMs Get Lost In Multi-Turn Conversation}},
+  author    = {Laban, Philippe and Hayashi, Hiroaki and Zhou, Yingbo and Neville, Jennifer},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2026},
+  volume    = {2026},
+  pages     = {54738--54778},
+  url       = {https://proceedings.iclr.cc/paper_files/paper/2026/file/59f6421e64707225fdf5b28840679a07-Paper-Conference.pdf}
+}
+
+@inproceedings{deshpande2025multichallenge,
+  title     = {{MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs}},
+  author    = {Deshpande, Kaustubh and Sirdeshmukh, Ved and Mols, Johannes Baptist and Jin, Lifeng and Hernandez-Cardona, Ed-Yeremai and Lee, Dean and Kritz, Jeremy and Primack, Willow E. and Yue, Summer and Xing, Chen},
+  booktitle = {Findings of the Association for Computational Linguistics: ACL 2025},
+  year      = {2025},
+  pages     = {18632--18702},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2025.findings-acl.958},
+  url       = {https://aclanthology.org/2025.findings-acl.958/}
+}
+
+@inproceedings{canaverde2026sequor,
+  title     = {{SEQUOR}: A Multi-Turn Benchmark for Realistic Constraint Following},
+  author    = {Canaverde, Beatriz and Alves, Duarte M.
+               and Pombal, Jos{\'e} and Attanasio, Giuseppe
+               and Martins, Andr{\'e} F. T.},
+  booktitle = {Third Conference on Language Modeling},
+  year      = {2026},
+  url       = {https://proceedings.colm.cc/paper_files/paper/2026/hash/614f8eba720cfc7ff00274bd64fb0a3f-Abstract-Conference.html}
+}
 
 % ---------------------------------------------------------------------
 % S3.3 -- Trajectory level
