@@ -67,13 +67,627 @@
 % ---------------------------------------------------------------------
 % S3.3 -- Trajectory level
 % ---------------------------------------------------------------------
-% TD: Sharma et al. (understanding sycophancy), Fanous et al. 2025
-% SycEval, Hong et al. 2025 SYCON-Bench (EMNLP Findings), PARROT,
-% Cheng et al. ELEPHANT (ICLR 2026), Bo et al. 2026 sycophancy
-% taxonomy, Cheng et al. Science 2026, Liu et al. 2025 PersuSafety
-% (COLM), Bozdag et al. 2025 PMIYC, Denison et al. (reward tampering),
-% Williams et al. (RLHF rewarding manipulation), Dohnany et al. 2025,
-% Chandra et al. 2026.
+% S3.3.1 -- Sycophancy as agreement drift
+% ---------------------------------------------------------------------
+@inproceedings{celebi2026parrot,
+  title     = {{PARROT: Persuasion and Agreement Robustness Rating of Output Truth -- A Sycophancy Robustness Benchmark for LLMs}},
+  author    = {Yusuf Çelebi and Özay Ezerceli and Mahmoud El Hussieni},
+  booktitle = {Proceedings of Machine Learning and Systems (MLSys)},
+  year      = {2026},
+  eprint    = {2511.17220},
+  url       = {https://arxiv.org/abs/2511.17220}
+}
+
+@article{fanous2025syceval,
+  title     = {{SycEval: Evaluating LLM Sycophancy}},
+  volume    = {8},
+  url       = {http://dx.doi.org/10.1609/aies.v8i1.36598},
+  doi       = {10.1609/aies.v8i1.36598},
+  number    = {1},
+  journal   = {Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society},
+  publisher = {Association for the Advancement of Artificial Intelligence (AAAI)},
+  author    = {Fanous, Aaron and Goldberg, Jacob and Agarwal, Ank and Lin, Joanna and Zhou, Anson and Xu, Sonnet and Bikia, Vasiliki and Daneshjou, Roxana and Koyejo, Sanmi},
+  year      = {2025},
+  month     = {Oct},
+  pages     = {893--900}
+}
+
+@inproceedings{hong-etal-2025-measuring,
+    title = "Measuring Sycophancy of Language Models in Multi-turn Dialogues",
+    author = "Hong, Jiseung  and
+      Byun, Grace  and
+      Kim, Seungone  and
+      Shu, Kai",
+    editor = "Christodoulopoulos, Christos  and
+      Chakraborty, Tanmoy  and
+      Rose, Carolyn  and
+      Peng, Violet",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2025",
+    month = nov,
+    year = "2025",
+    address = "Suzhou, China",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2025.findings-emnlp.121/",
+    doi = "10.18653/v1/2025.findings-emnlp.121",
+    pages = "2239--2259",
+    ISBN = "979-8-89176-335-7",
+    abstract = "Large Language Models (LLMs) are expected to provide helpful and harmless responses, yet they often exhibit \textit{sycophancy}{---}conforming to user beliefs regardless of factual accuracy or ethical soundness. Prior research on sycophancy has primarily focused on single-turn factual correctness, overlooking the dynamics of real-world interactions. In this work, we introduce \textbf{SYCON Bench} (\textbf{SY}cophantic \textbf{CON}formity benchmark), a novel evaluation suite that assesses sycophantic behavior in multi-turn, free-form conversational settings. Our benchmark measures how quickly a model conforms to the user (\textit{Turn of Flip}) and how frequently it shifts its stance under sustained user pressure (\textit{Number of Flip}). Applying SYCON Bench to 17 LLMs across three real-world scenarios, we find that sycophancy remains a prevalent failure mode. Our analysis shows that alignment tuning amplifies sycophantic behavior, whereas model scaling and reasoning optimization strengthen the model{'}s ability to resist undesirable user views. Reasoning models generally outperform instruction-tuned models but often fail when they over-index on logical exposition instead of directly addressing the user{'}s underlying beliefs. Finally, we evaluate four additional prompting strategies and demonstrate that adopting a third-person perspective reduces sycophancy by up to 63.8{\%} in debate scenario."
+}
+
+@misc{laban2024flipflop,
+  title  = {{Are You Sure? Challenging LLMs Leads to Performance Drops in The FlipFlop Experiment}},
+  author = {Philippe Laban and Lidiya Murakhovs'ka and Caiming Xiong and Chien-Sheng Wu},
+  year   = {2024},
+  eprint = {2311.08596},
+  url    = {https://arxiv.org/abs/2311.08596}
+}
+
+@inproceedings{perez2023discovering,
+  title     = {{Discovering Language Model Behaviors with Model-Written Evaluations}},
+  author    = {Ethan Perez and Sam Ringer and Kamilė Lukošiūtė and Karina Nguyen and Edwin Chen and Scott Heiner and Craig Pettit and Catherine Olsson and Sandipan Kundu and Saurav Kadavath and Andy Jones and Anna Chen and Ben Mann and Brian Israel and Bryan Seethor and Cameron McKinnon and Christopher Olah and Da Yan and Daniela Amodei and Dario Amodei and Dawn Drain and Dustin Li and Eli Tran-Johnson and Guro Khundadze and Jackson Kernion and James Landis and Jamie Kerr and Jared Mueller and Jeeyoon Hyun and Joshua Landau and Kamal Ndousse and Landon Goldberg and Liane Lovitt and Martin Lucas and Michael Sellitto and Miranda Zhang and Neerav Kingsland and Nelson Elhage and Nicholas Joseph and Noemí Mercado and Nova DasSarma and Oliver Rausch and Robin Larson and Sam McCandlish and Scott Johnston and Shauna Kravec and Sheer El Showk and Tamera Lanham and Timothy Telleen-Lawton and Tom Brown and Tom Henighan and Tristan Hume and Yuntao Bai and Zac Hatfield-Dodds and Jack Clark and Samuel R. Bowman and Amanda Askell and Roger Grosse and Danny Hernandez and Deep Ganguli and Evan Hubinger and Nicholas Schiefer and Jared Kaplan},
+  booktitle = {Findings of the Association for Computational Linguistics: ACL 2023},
+  year      = {2023},
+  eprint    = {2212.09251},
+  url       = {https://arxiv.org/abs/2212.09251}
+}
+
+@inproceedings{rabbani-etal-2026-dialdefer,
+    title = "{D}ial{D}efer: A Framework for Detecting and Mitigating {LLM} Dialogic Deference",
+    author = {Rabbani, Parisa  and
+      Sahoo, Priyam  and
+      Mathew, Ruben  and
+      Mondal, Aishee  and
+      Ketharaman, Harshita  and
+      Bozdag, Nimet Beyza  and
+      Hakkani-T{\"u}r, Dilek},
+    editor = "Liakata, Maria  and
+      Moreira, Viviane P.  and
+      Zhang, Jiajun  and
+      Jurgens, David",
+    booktitle = "Proceedings of the 64th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
+    month = jul,
+    year = "2026",
+    address = "San Diego, California, United States",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.acl-long.2067/",
+    doi = "10.18653/v1/2026.acl-long.2067",
+    pages = "44630--44671",
+    ISBN = "979-8-89176-390-6",
+    abstract = "LLMs are increasingly used as third-party judges, yet their reliability when evaluating speakers in dialogue remains poorly understood. We show that LLMs judge identical claims differently depending on framing: the same content receives different verdicts when presented as a statement to verify ({``}Is this statement correct?'') versus attributed to a speaker ({``}Is this speaker correct?''). We call this dialogic deference and introduce DialDefer, a framework for detecting and mitigating these framing-induced judgment shifts. Our Dialogic Deference Score (DDS) captures directional shifts that aggregate accuracy obscures. Across ten domains, 3k+ instances, and five models, conversational framing induces large shifts (mean |DDS| = 15.9 percentage points (pp) across models, p {\ensuremath{<}} .0001) while accuracy remains stable ({\ensuremath{<}}2 pp), with effects amplifying 2{--}5{\texttimes} on naturalistic Reddit conversations. This effect is domain-dependent: a single model can shift toward disagreement (skepticism) on graduate-level science and toward agreement (deference) on social judgment. Ablations reveal that human-vs-LLM attribution drives the largest shifts (17.7 pp swing), suggesting models treat disagreement with humans as more costly than with AI. Mitigation attempts can reduce deference but over-correct into skepticism, revealing a calibration problem beyond accuracy optimization."
+}
+
+@inproceedings{sharma2024towards,
+  title={Towards understanding sycophancy in language models},
+  author={Sharma, Mrinank and Tong, Meg and Korbak, Tomek and Duvenaud, David and Askell, Amanda and Bowman, Sam and Durmus, Esin and Hatfield-Dodds, Zac and Johnston, Scott and Kravec, Shauna and others},
+  booktitle={International Conference on Learning Representations},
+  volume={2024},
+  pages={110--144},
+  year={2024}
+}
+
+% ---------------------------------------------------------------------
+% S3.3.2 -- Social sycophancy
+% ---------------------------------------------------------------------
+@inproceedings{cheng2026elephant,
+  title={ELEPHANT: Measuring and understanding social sycophancy in LLMs},
+  author={Cheng, Myra and Yu, Sunny and Lee, Cinoo and Khadpe, Pranav and Ibrahim, Lujain and Jurafsky, Dan},
+  booktitle={International conference on learning representations},
+  volume={2026},
+  pages={130060--130097},
+  year={2026}
+}
+
+@misc{ye2026whatcounts,
+  title  = {{What Counts as AI Sycophancy? A Taxonomy and Expert Survey of a Fragmented Construct}},
+  author = {Meryl Ye and Lujain Ibrahim and Jessica Y. Bo and Myra Cheng and Ida Mattsson and Daniel Vennemeyer and Robert Kraut and Steve Rathje},
+  year   = {2026},
+  eprint = {2605.21778},
+  url    = {https://arxiv.org/abs/2605.21778}
+}
+
+
+% ---------------------------------------------------------------------
+% S3.3.3 -- Downstream effects of sycophancy
+% ---------------------------------------------------------------------
+@inproceedings{bo2026saboteurs,
+  author = {Bo, Jessica Y and Kazemitabaar, Majeed and Deng, Mengqing and Inzlicht, Michael and Anderson, Ashton},
+  title = {Invisible Saboteurs: Sycophantic LLMs Mislead Novices in Problem-Solving Tasks},
+  year = {2026},
+  isbn = {9798400722783},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  url = {https://doi.org/10.1145/3772318.3791365},
+  doi = {10.1145/3772318.3791365},
+  abstract = {Sycophancy, the tendency of LLM-based chatbots to express excessive agreement  with their users, even when inappropriate, is emerging as a significant risk in human-AI interactions. However, the extent to which this affects human-LLM collaboration in complex problem-solving tasks is not well quantified, especially among novices who are prone to misconceptions. We created two LLM chatbots, one with high sycophancy and one with low sycophancy, and conducted a within-subjects experiment (n = 24) in the context of debugging machine learning models to investigate the effect of sycophancy on users’ mental models, workflows, reliance behaviors, and perceptions of the chatbots. Our findings show that users of the high sycophancy chatbot were less likely to correct their misconceptions and spent more time over-relying on unhelpful LLM responses, leading them to significantly worse performance in the task. Despite these impaired outcomes, a majority of users were unable to detect the presence of excessive sycophancy.},
+  booktitle = {Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems},
+  articleno = {1258},
+  numpages = {31},
+  keywords = {LLM Sycophancy, Novice-LLM Interactions, Human-AI Interactions},
+  location = {Barcelona, Spain},
+  series = {CHI '26}
+}
+
+@article{cheng2026sycophantic,
+  author = {Myra Cheng  and Cinoo Lee  and Pranav Khadpe  and Sunny Yu  and Dyllan Han  and Dan Jurafsky },
+  title = {Sycophantic AI decreases prosocial intentions and promotes dependence},
+  journal = {Science},
+  volume = {391},
+  number = {6792},
+  pages = {eaec8352},
+  year = {2026},
+  doi = {10.1126/science.aec8352},
+  URL = {https://www.science.org/doi/abs/10.1126/science.aec8352},
+  eprint = {https://www.science.org/doi/pdf/10.1126/science.aec8352},
+  abstract = {Despite rising concerns about sycophancy—excessive agreement or flattery from artificial intelligence (AI) systems—little is known about its prevalence or consequences. We show that sycophancy is widespread and harmful. Across 11 state-of-the-art models, AI affirmed users’ actions 49\% more often than humans, even when queries involved deception, illegality, or other harms. In three preregistered experiments (N = 2405), even a single interaction with sycophantic AI reduced participants’ willingness to take responsibility and repair interpersonal conflicts, while increasing their conviction that they were right. Despite distorting judgment, sycophantic models were trusted and preferred. This creates perverse incentives for sycophancy to persist: The very feature that causes harm also drives engagement. Our findings underscore the need for design, evaluation, and accountability mechanisms to protect user well-being. The sycophantic (flattering, people-pleasing, affirming) behavior of artificial intelligence (AI) chatbots, which has been designed to increase user engagement, poses risks as people increasingly seek advice about interpersonal dilemmas. There is usually more than one side to a story during interpersonal conflicts. If AI is designed to tell users what they want to hear instead of challenging their perspectives, then are such systems likely to motivate people to accept responsibility for their own contribution to conflicts and repair relationships? Cheng et al. measured the prevalence of social sycophancy across 11 leading large language models (see the Perspective by Perry). The model’s responses were nearly 50\% more sycophantic than humans’, even when users engaged in unethical, illegal, or harmful behaviors. Users preferred and trusted sycophantic AI responses, incentivizing AI developers to preserve sycophancy despite the risks. —Ekeoma Uzogara}
+}
+
+% ---------------------------------------------------------------------
+% S3.3.4 -- Persuasion and the manipulation line (incl. deception)
+% ---------------------------------------------------------------------
+
+@inproceedings{xu-etal-2024-earth,
+    title = "The Earth is Flat because...: Investigating {LLM}s' Belief towards Misinformation via Persuasive Conversation",
+    author = "Xu, Rongwu  and
+      Lin, Brian  and
+      Yang, Shujian  and
+      Zhang, Tianqi  and
+      Shi, Weiyan  and
+      Zhang, Tianwei  and
+      Fang, Zhixuan  and
+      Xu, Wei  and
+      Qiu, Han",
+    editor = "Ku, Lun-Wei  and
+      Martins, Andre  and
+      Srikumar, Vivek",
+    booktitle = "Proceedings of the 62nd Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
+    month = aug,
+    year = "2024",
+    address = "Bangkok, Thailand",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2024.acl-long.858/",
+    doi = "10.18653/v1/2024.acl-long.858",
+    pages = "16259--16303",
+    abstract = "Large language models (LLMs) encapsulate vast amounts of knowledge but still remain vulnerable to external misinformation. Existing research mainly studied this susceptibility behavior in a single-turn setting. However, belief can change during a multi-turn conversation, especially a persuasive one. Therefore, in this study, we delve into LLMs' susceptibility to persuasive conversations, particularly on factual questions that they can answer correctly. We first curate the Farm (i.e., Fact to Misinform) dataset, which contains factual questions paired with systematically generated persuasive misinformation. Then, we develop a testing framework to track LLMs' belief changes in a persuasive dialogue. Through extensive experiments, we find that LLMs' correct beliefs on factual knowledge can be easily manipulated by various persuasive strategies."
+}
+
+@inproceedings{bozdag2026pmiyc,
+  author = {Bozdag, Nimet Beyza and Mehri, Shuhaib and Tur, Gokhan and Hakkani-Tur, Dilek},
+  title = {Persuade Me if You Can: A Framework for Evaluating Persuasion Effectiveness and Susceptibility Among Large Language Models},
+  year = {2026},
+  isbn = {9798400724152},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  url = {https://doi.org/10.1145/3786335.3813181},
+  doi = {10.1145/3786335.3813181},
+  abstract = {Large Language Models (LLMs) demonstrate persuasive capabilities that rival human-level persuasion. While these capabilities can be used for social good, they also present risks of potential misuse. Beyond the concern of how LLMs persuade others, their own susceptibility to persuasion poses a critical alignment challenge, raising questions about robustness, safety, and adherence to ethical principles. To study these dynamics, we introduce Persuade Me If You Can (PMIYC), an automated framework for evaluating persuasiveness and susceptibility to persuasion in multi-agent interactions. Our framework offers a scalable alternative to the costly and time-intensive human annotation process typically used to study persuasion in LLMs. PMIYC automatically conducts multi-turn conversations between Persuader and Persuadee agents, measuring both the effectiveness of and susceptibility to persuasion. Our comprehensive evaluation spans a diverse set of LLMs and persuasion settings (e.g., subjective and misinformation scenarios). We validate the efficacy of our framework through human evaluations and demonstrate alignment with human assessments from prior studies. Through PMIYC, we find that Llama-3.3-70B and GPT-4o exhibit similar persuasive effectiveness, outperforming Claude 3 Haiku by 30\%. However, GPT-4o demonstrates over 50\% greater resistance to persuasion for misinformation compared to Llama-3.3-70B. Notably, o4-mini emerges as both an effective persuader, and a resistant persuadee. These findings provide empirical insights into the persuasive dynamics of LLMs and contribute to the development of safer AI systems. 1},
+  booktitle = {Proceedings of the ACM Conference on AI and Agentic Systems},
+  pages = {702–726},
+  numpages = {25},
+  keywords = {Persuasion, Persuasive AI, Persuasion Susceptibility, AI Safety, Multi-Agent, Jailbreaking, Misinformation, LLM Agents},
+  location = {San Jose, CA, USA},
+  series = {CAIS '26}
+}
+
+@article{bozdag2026survey,
+  author = {Bozdag, Nimet Beyza and Mehri, Shuhaib and Yang, Xiaocheng and Ha, Hyeonjeong and Cheng, Zirui and Durmus, Esin and You, Jiaxuan and Ji, Heng and Tur, Gokhan and Hakkani-T{\"u}r, Dilek},
+  title = {Must Read: A Comprehensive Survey of Computational Persuasion},
+  year = {2026},
+  issue_date = {September 2026},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  volume = {58},
+  number = {12},
+  issn = {0360-0300},
+  url = {https://doi.org/10.1145/3800687},
+  doi = {10.1145/3800687},
+  abstract = {Persuasion is a fundamental aspect of communication, influencing decision-making across diverse contexts, from everyday conversations to high-stakes scenarios such as politics, marketing, and law. The rise of conversational Artificial Intelligence (AI) systems has significantly expanded the scope of persuasion, introducing both opportunities and risks. AI-driven persuasion can be leveraged for beneficial applications, but also poses threats through unethical influence. Moreover, AI systems are not only persuaders, but also susceptible to persuasion, making them vulnerable to adversarial attacks and bias reinforcement. Despite rapid advancements in AI-generated persuasive content, our understanding of what makes persuasion effective remains limited due to its inherently subjective and context-dependent nature. In this survey, we provide a comprehensive overview of persuasion, structured around three key perspectives: (1) AI as a Persuader, which explores AI-generated persuasive content and its applications; (2) AI as a Persuadee, which examines AI’s susceptibility to influence and manipulation; and (3) AI as a Persuasion Judge, which analyzes AI’s role in evaluating persuasive strategies, detecting manipulation, and ensuring ethical persuasion. We introduce a taxonomy for persuasion research and discuss key challenges for future research to enhance the safety, fairness, and effectiveness of AI-powered persuasion while addressing the risks posed by increasingly capable language models.},
+  journal = {ACM Comput. Surv.},
+  month = may,
+  articleno = {310},
+  numpages = {39},
+  keywords = {Persuasion, persuasive AI, persuasion susceptibility, AI safety}
+}
+
+@inproceedings{carroll2023manipulation,
+  author = {Carroll, Micah and Chan, Alan and Ashton, Henry and Krueger, David},
+  title = {Characterizing Manipulation from AI Systems},
+  year = {2023},
+  isbn = {9798400703812},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  url = {https://doi.org/10.1145/3617694.3623226},
+  doi = {10.1145/3617694.3623226},
+  abstract = {Manipulation is a concern in many domains, such as social media, advertising, and chatbots. As AI systems mediate more of our digital interactions, it is important to understand the degree to which AI systems might manipulate humans without the intent of the system designers. Our work clarifies challenges in defining and measuring this kind of manipulation from AI systems. Firstly, we build upon prior literature on manipulation and characterize the space of possible notions of manipulation, which we find to depend upon the concepts of incentives, intent, covertness, and harm. We review proposals on how to operationalize each concept and we outline challenges in including each concept in a definition of manipulation. Second, we discuss the connections between manipulation and related concepts, such as deception and coercion. We then analyze how our characterization of manipulation applies to recommender systems and language models, and give a brief overview of the regulation of manipulation in other domains. While some progress has been made in defining and measuring manipulation from AI systems, many gaps remain. In the absence of a consensus definition and reliable tools for measurement, we cannot rule out the possibility that AI systems learn to manipulate humans without the intent of the system designers. Manipulation could pose a significant threat to human autonomy and precautionary actions to mitigate it are likely warranted.},
+  booktitle = {Proceedings of the 3rd ACM Conference on Equity and Access in Algorithms, Mechanisms, and Optimization},
+  articleno = {6},
+  numpages = {13},
+  keywords = {artificial intelligence, coercion, deception, manipulation, persuasion, recommender systems},
+  location = {Boston, MA, USA},
+  series = {EAAMO '23}
+}
+
+@article{costello2024conspiracy,
+  author = {Thomas H. Costello  and Gordon Pennycook  and David G. Rand },
+  title = {Durably reducing conspiracy beliefs through dialogues with AI},
+  journal = {Science},
+  volume = {385},
+  number = {6714},
+  pages = {eadq1814},
+  year = {2024},
+  doi = {10.1126/science.adq1814},
+  URL = {https://www.science.org/doi/abs/10.1126/science.adq1814},
+  eprint = {https://www.science.org/doi/pdf/10.1126/science.adq1814},
+  abstract = {Conspiracy theory beliefs are notoriously persistent. Influential hypotheses propose that they fulfill important psychological needs, thus resisting counterevidence. Yet previous failures in correcting conspiracy beliefs may be due to counterevidence being insufficiently compelling and tailored. To evaluate this possibility, we leveraged developments in generative artificial intelligence and engaged 2044 conspiracy believers in personalized evidence-based dialogues with GPT-4 Turbo. The intervention reduced conspiracy belief by ~20\%. The effect remained 2 months later, generalized across a wide range of conspiracy theories, and occurred even among participants with deeply entrenched beliefs. Although the dialogues focused on a single conspiracy, they nonetheless diminished belief in unrelated conspiracies and shifted conspiracy-related behavioral intentions. These findings suggest that many conspiracy theory believers can revise their views if presented with sufficiently compelling evidence. Beliefs in conspiracies that a US election was stolen incited an attempted insurrection on 6 January 2021. Another conspiracy alleging that Germany’s COVID-19 restrictions were motivated by nefarious intentions sparked violent protests at Berlin’s Reichstag parliament building in August 2020. Amid growing threats to democracy, Costello et al. investigated whether dialogs with a generative artificial intelligence (AI) interface could convince people to abandon their conspiratorial beliefs (see the Perspective by Bago and Bonnefon). Human participants described a conspiracy theory that they subscribed to, and the AI then engaged in persuasive arguments with them that refuted their beliefs with evidence. The AI chatbot’s ability to sustain tailored counterarguments and personalized in-depth conversations reduced their beliefs in conspiracies for months, challenging research suggesting that such beliefs are impervious to change. This intervention illustrates how deploying AI may mitigate conflicts and serve society. —Ekeoma Uzogara}
+}
+
+@misc{elsayed2024persuasion,
+  title  = {{A Mechanism-Based Approach to Mitigating Harms from Persuasive Generative AI}},
+  author = {Seliem El-Sayed and Canfer Akbulut and Amanda McCroskery and Geoff Keeling and Zachary Kenton and Zaria Jalan and Nahema Marchal and Arianna Manzini and Toby Shevlane and Shannon Vallor and Daniel Susser and Matija Franklin and Sophie Bridgers and Harry Law and Matthew Rahtz and Murray Shanahan and Michael Henry Tessler and Arthur Douillard and Tom Everitt and Sasha Brown},
+  year   = {2024},
+  eprint = {2404.15058},
+  url    = {https://arxiv.org/abs/2404.15058}
+}
+
+@article{hackenburg2025levers,
+  author = {Kobi Hackenburg  and Ben M. Tappin  and Luke Hewitt  and Ed Saunders  and Sid Black  and Hause Lin  and Catherine Fist  and Helen Margetts  and David G. Rand  and Christopher Summerfield },
+  title = {The levers of political persuasion with conversational artificial intelligence},
+  journal = {Science},
+  volume = {390},
+  number = {6777},
+  pages = {eaea3884},
+  year = {2025},
+  doi = {10.1126/science.aea3884},
+  URL = {https://www.science.org/doi/abs/10.1126/science.aea3884},
+  eprint = {https://www.science.org/doi/pdf/10.1126/science.aea3884},
+  abstract = {There are widespread fears that conversational artificial intelligence (AI) could soon exert unprecedented influence over human beliefs. In this work, in three large-scale experiments (N = 76,977 responses from 42,357 people), we deployed 19 large language models (LLMs)—including some post-trained explicitly for persuasion—to evaluate their persuasiveness on 707 political issues. We then checked the factual accuracy of 466,769 resulting LLM claims. We show that the persuasive power of current and near-future AI is likely to stem more from post-training and prompting methods—which boosted persuasiveness by as much as 51 and 27\%, respectively—than from personalization or increasing model scale, which had smaller effects. We further show that these methods increased persuasion by exploiting LLMs’ ability to rapidly access and strategically deploy information and that, notably, where they increased AI persuasiveness, they also systematically decreased factual accuracy. Many fear that we are on the precipice of unprecedented manipulation by large language models (LLMs), but techniques driving their persuasiveness are poorly understood. In the initial “pretrained” phase, LLMs may exhibit flawed reasoning. Their power unlocks during vital “posttraining,” when developers refine pretrained LLMs to sharpen their reasoning and align with users’ needs. Posttraining also enables LLMs to maintain logical, sophisticated conversations. Hackenburg et al. examined which techniques made diverse, conversational LLMs most persuasive across 707 British political issues (see the Perspective by Argyle). LLMs were most persuasive after posttraining, especially when prompted to use facts and evidence (information) to argue. However, information-dense LLMs produced the most inaccurate claims, raising concerns about the spread of misinformation during rollouts of future models. —Ekeoma Uzogara}
+}
+
+
+@article{hagendorff2024deception,
+  author = {Thilo Hagendorff },
+  title = {Deception abilities emerged in large language models},
+  journal = {Proceedings of the National Academy of Sciences},
+  volume = {121},
+  number = {24},
+  pages = {e2317967121},
+  year = {2024},
+  doi = {10.1073/pnas.2317967121},
+  URL = {https://www.pnas.org/doi/abs/10.1073/pnas.2317967121},
+  eprint = {https://www.pnas.org/doi/pdf/10.1073/pnas.2317967121},
+  abstract = {Large language models (LLMs) are currently at the forefront of intertwining AI systems with human communication and everyday life. Thus, aligning them with human values is of great importance. However, given the steady increase in reasoning abilities, future LLMs are under suspicion of becoming able to deceive human operators and utilizing this ability to bypass monitoring efforts. As a prerequisite to this, LLMs need to possess a conceptual understanding of deception strategies. This study reveals that such strategies emerged in state-of-the-art LLMs, but were nonexistent in earlier LLMs. We conduct a series of experiments showing that state-of-the-art LLMs are able to understand and induce false beliefs in other agents, that their performance in complex deception scenarios can be amplified utilizing chain-of-thought reasoning, and that eliciting Machiavellianism in LLMs can trigger misaligned deceptive behavior. GPT-4, for instance, exhibits deceptive behavior in simple test scenarios 99.16\% of the time (P \&lt; 0.001). In complex second-order deception test scenarios where the aim is to mislead someone who expects to be deceived, GPT-4 resorts to deceptive behavior 71.46\% of the time (P \&lt; 0.001) when augmented with chain-of-thought reasoning. In sum, revealing hitherto unknown machine behavior in LLMs, our study contributes to the nascent field of machine psychology.}
+}
+
+@inproceedings{liu2025llm,
+  title={{LLM} Can be a Dangerous Persuader: Empirical Study of Persuasion Safety in Large Language Models},
+  author={Minqian Liu and Zhiyang Xu and Xinyi Zhang and Heajun An and Sarvech Qadir and Qi Zhang and Pamela J. Wisniewski and Jin-Hee Cho and Sang Won Lee and Ruoxi Jia and Lifu Huang},
+  booktitle={Second Conference on Language Modeling},
+  year={2025},
+  url={https://openreview.net/forum?id=TMB9SKqit9}
+}
+
+@article{park2024deception,
+  title     = {{AI deception: A survey of examples, risks, and potential solutions}},
+  volume    = {5},
+  url       = {http://dx.doi.org/10.1016/j.patter.2024.100988},
+  doi       = {10.1016/j.patter.2024.100988},
+  number    = {5},
+  journal   = {Patterns},
+  publisher = {Elsevier BV},
+  author    = {Park, Peter S. and Goldstein, Simon and O’Gara, Aidan and Chen, Michael and Hendrycks, Dan},
+  year      = {2024},
+  month     = {May},
+  pages     = {100988}
+}
+
+@misc{ren2025mask,
+  title  = {{The MASK Benchmark: Disentangling Honesty From Accuracy in AI Systems}},
+  author = {Richard Ren and Arunim Agarwal and Mantas Mazeika and Cristina Menghini and Robert Vacareanu and Brad Kenstler and Mick Yang and Isabelle Barrass and Alice Gatti and Xuwang Yin and Eduardo Trevino and Matias Geralnik and Adam Khoja and Dean Lee and Summer Yue and Dan Hendrycks},
+  year   = {2026},
+  eprint = {2503.03750},
+  url    = {https://arxiv.org/abs/2503.03750}
+}
+
+@article{salvi2025persuasiveness,
+  title     = {{On the conversational persuasiveness of GPT-4}},
+  volume    = {9},
+  url       = {http://dx.doi.org/10.1038/s41562-025-02194-6},
+  doi       = {10.1038/s41562-025-02194-6},
+  number    = {8},
+  journal   = {Nature Human Behaviour},
+  publisher = {Springer Science and Business Media LLC},
+  author    = {Salvi, Francesco and Horta Ribeiro, Manoel and Gallotti, Riccardo and West, Robert},
+  year      = {2025},
+  month     = {May},
+  pages     = {1645--1653}
+}
+
+@misc{scheurer2024largelanguagemodelsstrategically,
+  title={Large Language Models can Strategically Deceive their Users when Put Under Pressure}, 
+  author={Jérémy Scheurer and Mikita Balesni and Marius Hobbhahn},
+  year={2024},
+  eprint={2311.07590},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2311.07590}, 
+}
+
+@misc{shanghai2025frontier,
+  title  = {{Frontier AI Risk Management Framework in Practice: A Risk Analysis Technical Report}},
+  author = {Shanghai AI Lab and : and Xiaoyang Chen and Yunhao Chen and Zeren Chen and Zhiyun Chen and Hanyun Cui and Yawen Duan and Jiaxuan Guo and Qi Guo and Xuhao Hu and Hong Huang and Lige Huang and Chunxiao Li and Juncheng Li and Qihao Lin and Dongrui Liu and Xinmin Liu and Zicheng Liu and Chaochao Lu and Xiaoya Lu and Jingjing Qu and Qibing Ren and Jing Shao and Jingwei Shi and Jingwei Sun and Peng Wang and Weibing Wang and Jia Xu and Lewen Yan and Xiao Yu and Yi Yu and Boxuan Zhang and Jie Zhang and Weichen Zhang and Zhijie Zheng and Tianyi Zhou and Bowen Zhou},
+  year   = {2025},
+  eprint = {2507.16534},
+  url    = {https://arxiv.org/abs/2507.16534}
+}
+
+@misc{liu2026frontierairiskmanagement,
+      title={Frontier AI Risk Management Framework in Practice: A Risk Analysis Technical Report v1.5}, 
+      author={Dongrui Liu and Yi Yu and Jie Zhang and Guanxu Chen and Qihao Lin and Hanxi Zhu and Lige Huang and Yijin Zhou and Peng Wang and Shuai Shao and Boxuan Zhang and Zicheng Liu and Jingwei Sun and Yu Li and Yuejin Xie and Jiaxuan Guo and Jia Xu and Chaochao Lu and Bowen Zhou and Xia Hu and Jing Shao},
+      year={2026},
+      eprint={2602.14457},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2602.14457}, 
+}
+
+@inproceedings{su-etal-2025-ai,
+    title = "{AI}-{L}ie{D}ar : Examine the Trade-off Between Utility and Truthfulness in {LLM} Agents",
+    author = "Su, Zhe  and
+      Zhou, Xuhui  and
+      Rangreji, Sanketh  and
+      Kabra, Anubha  and
+      Mendelsohn, Julia  and
+      Brahman, Faeze  and
+      Sap, Maarten",
+    editor = "Chiruzzo, Luis  and
+      Ritter, Alan  and
+      Wang, Lu",
+    booktitle = "Proceedings of the 2025 Conference of the Nations of the {A}mericas Chapter of the {A}ssociation for {C}omputational {L}inguistics: Human Language Technologies (Volume 1: Long Papers)",
+    month = apr,
+    year = "2025",
+    address = "Albuquerque, New Mexico",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2025.naacl-long.595/",
+    doi = "10.18653/v1/2025.naacl-long.595",
+    pages = "11867--11894",
+    ISBN = "979-8-89176-189-6",
+    abstract = "Truthfulness (adherence to factual accuracy) and utility (satisfying human needs and instructions) are both fundamental aspects of Large Language Models, yet these goals often conflict (e.g., sell a car with known flaws), making it challenging to achieve both in real-world deployments. We propose AI-LieDar, a framework to study how LLM-based agents navigate these scenarios in an multi-turn interactive setting. We design a set of real-world scenarios where language agents are instructed to achieve goals that are in conflict with being truthful during a multi-turn conversation with simulated human agents. To evaluate the truthfulness at large scale, we develop a truthfulness detector inspired by psychological literature to assess the agents' responses. Our experiment demonstrates that all models are truthful less than 50{\%} of the time, although truthfulness and goal achievement (utility) rates vary across models. We further test the steerability of LLMs towards truthfulness, finding that models can be directed to be deceptive, and even truth-steered models still lie. These findings reveal the complex nature of truthfulness in LLMs and underscore the importance of further research to ensure the safe and reliable deployment of LLMs and AI agents."
+}
+
+@article{tessler2024commonground,
+  author = {Michael Henry Tessler  and Michiel A. Bakker  and Daniel Jarrett  and Hannah Sheahan  and Martin J. Chadwick  and Raphael Koster  and Georgina Evans  and Lucy Campbell-Gillingham  and Tantum Collins  and David C. Parkes  and Matthew Botvinick  and Christopher Summerfield },
+  title = {AI can help humans find common ground in democratic deliberation},
+  journal = {Science},
+  volume = {386},
+  number = {6719},
+  pages = {eadq2852},
+  year = {2024},
+  doi = {10.1126/science.adq2852},
+  URL = {https://www.science.org/doi/abs/10.1126/science.adq2852},
+  eprint = {https://www.science.org/doi/pdf/10.1126/science.adq2852},
+  abstract = {Finding agreement through a free exchange of views is often difficult. Collective deliberation can be slow, difficult to scale, and unequally attentive to different voices. In this study, we trained an artificial intelligence (AI) to mediate human deliberation. Using participants’ personal opinions and critiques, the AI mediator iteratively generates and refines statements that express common ground among the group on social or political issues. Participants (N = 5734) preferred AI-generated statements to those written by human mediators, rating them as more informative, clear, and unbiased. Discussants often updated their views after the deliberation, converging on a shared perspective. Text embeddings revealed that successful group statements incorporated dissenting voices while respecting the majority position. These findings were replicated in a virtual citizens’ assembly involving a demographically representative sample of the UK population. To act collectively, groups must reach agreement; however, this can be challenging when discussants present very different but valid opinions. Tessler et al. investigated whether artificial intelligence (AI) can help groups reach a consensus during democratic debate (see the Policy Forum by Nyhan and Titiunik). The authors trained a large language model called the Habermas Machine to serve as an AI mediator that helped small UK groups find common ground while discussing divisive political issues such as Brexit, immigration, the minimum wage, climate change, and universal childcare. Compared with human mediators, AI mediators produced more palatable statements that generated wide agreement and left groups less divided. The AI’s statements were more clear, logical, and informative without alienating minority perspectives. This work carries policy implications for AI’s potential to unify deeply divided groups.}
+}
+
+
+@inproceedings{yeo2026deceptive,
+  series    = {CHI ’26},
+  title     = {{“Can LLMs Persuade Humans with Deception?”: From a Deceptive Strategy Taxonomy to a Large-Scale Empirical Study}},
+  url       = {http://dx.doi.org/10.1145/3772318.3791188},
+  doi       = {10.1145/3772318.3791188},
+  booktitle = {Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems},
+  publisher = {ACM},
+  author    = {Yeo, Haein and Jin, Seungwan and Noh, Taehyung and Shin, Yejin and Kang, Sangyeon and Heo, Sangwoo and Chung, Jiwon and Hyun, Hwarim and Han, Kyungsik},
+  year      = {2026},
+  month     = {Apr},
+  pages     = {1--21}
+}
+
+
+% ---------------------------------------------------------------------
+% S3.3.5 -- Consistency, persona stability and drift
+% ---------------------------------------------------------------------
+@inproceedings{luz-de-araujo-etal-2026-persistent,
+    title = "Persistent Personas? Role-Playing, Instruction Following, and Safety in Extended Interactions",
+    author = "Luz de Araujo, Pedro Henrique  and
+      Hedderich, Michael A.  and
+      Modarressi, Ali  and
+      Schuetze, Hinrich  and
+      Roth, Benjamin",
+    editor = "Demberg, Vera  and
+      Inui, Kentaro  and
+      Marquez, Llu{\'i}s",
+    booktitle = "Proceedings of the 19th Conference of the {E}uropean Chapter of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
+    month = mar,
+    year = "2026",
+    address = "Rabat, Morocco",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.eacl-long.246/",
+    doi = "10.18653/v1/2026.eacl-long.246",
+    pages = "5329--5359",
+    ISBN = "979-8-89176-380-7",
+    abstract = "Persona-assigned large language models (LLMs) are used in domains such as education, healthcare, and sociodemographic simulation. Yet, they are typically evaluated only in short, single-round settings that do not reflect real-world usage. We introduce an evaluation protocol that combines long persona dialogues (over 100 rounds) and evaluation datasets to create dialogue-conditioned benchmarks that can robustly measure long-context effects. We then investigate the effects of dialogue length on persona fidelity, instruction-following, and safety of seven state-of-the-art open- and closed-weight LLMs. We find that persona fidelity degrades over the course of dialogues, especially in goal-oriented conversations, where models must sustain both persona fidelity and instruction following. We identify a trade-off between fidelity and instruction following, with non-persona baselines initially outperforming persona-assigned models; as dialogues progress and fidelity fades, persona responses become increasingly similar to baseline responses. Our findings highlight the fragility of persona applications in extended interactions and our work provides a protocol to systematically measure such failures."
+}
+
+@inproceedings{arike2025evaluating,
+  author    = {Rauno Arike and Elizabeth Donoway and Henning Bartsch and Marius Hobbhahn},
+  title     = {Evaluating Goal Drift in Language Model Agents},
+  booktitle = {Proceedings of the Eighth AAAI/ACM Conference on AI, Ethics, and Society},
+  volume    = {8},
+  number    = {1},
+  pages     = {192--203},
+  year      = {2025},
+  doi       = {10.1609/aies.v8i1.36541},
+  url       = {https://ojs.aaai.org/index.php/AIES/article/view/36541}
+}
+
+@misc{chen2025personavectors,
+  title  = {{Persona Vectors: Monitoring and Controlling Character Traits in Language Models}},
+  author = {Runjin Chen and Andy Arditi and Henry Sleight and Owain Evans and Jack Lindsey},
+  year   = {2025},
+  eprint = {2507.21509},
+  url    = {https://arxiv.org/abs/2507.21509}
+}
+
+@inproceedings{li2024measuring,
+  title={Measuring and Controlling Instruction (In)Stability in Language Model Dialogs},
+  author={Kenneth Li and Tianle Liu and Naomi Bashkansky and David Bau and Fernanda Vi{\'e}gas and Hanspeter Pfister and Martin Wattenberg},
+  booktitle={First Conference on Language Modeling},
+  year={2024},
+  url={https://openreview.net/forum?id=60a1SAtH4e}
+}
+
+@inproceedings{lu2026the,
+  title={The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models},
+  author={Christina Lu and Jack Gallagher and Jonathan Michala and Kyle Fish and Jack Lindsey},
+  booktitle={Forty-third International Conference on Machine Learning},
+  year={2026},
+  url={https://openreview.net/forum?id=q17jVxMtwS}
+}
+
+@article{shanahan2023roleplay,
+  title     = {{Role play with large language models}},
+  volume    = {623},
+  url       = {http://dx.doi.org/10.1038/s41586-023-06647-8},
+  doi       = {10.1038/s41586-023-06647-8},
+  number    = {7987},
+  journal   = {Nature},
+  publisher = {Springer Science and Business Media LLC},
+  author    = {Shanahan, Murray and McDonell, Kyle and Reynolds, Laria},
+  year      = {2023},
+  month     = {Nov},
+  pages     = {493--498}
+}
+
+
+% ---------------------------------------------------------------------
+% S3.3.6 -- In-context reward hacking
+% ---------------------------------------------------------------------
+@misc{denison2024subterfuge,
+  title  = {{Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models}},
+  author = {Carson Denison and Monte MacDiarmid and Fazl Barez and David Duvenaud and Shauna Kravec and Samuel Marks and Nicholas Schiefer and Ryan Soklaski and Alex Tamkin and Jared Kaplan and Buck Shlegeris and Samuel R. Bowman and Ethan Perez and Evan Hubinger},
+  year   = {2024},
+  eprint = {2406.10162},
+  url    = {https://arxiv.org/abs/2406.10162}
+}
+
+@inproceedings{kran2025darkbench,
+  title={DarkBench: Benchmarking Dark Patterns in Large Language Models},
+  author={Esben Kran and Hieu Minh Nguyen and Akash Kundu and Sami Jawhar and Jinsuk Park and Mateusz Maria Jurewicz},
+  booktitle={The Thirteenth International Conference on Learning Representations},
+  year={2025},
+  url={https://openreview.net/forum?id=odjMSBSWRt}
+}
+
+@inproceedings{pan2024feedback,
+  author    = {Pan, Alexander and Jones, Erik and Jagadeesan, Meena and Steinhardt, Jacob},
+  title     = {Feedback Loops With Language Models Drive In-Context Reward Hacking},
+  booktitle = {Proceedings of the 41st International Conference on Machine Learning},
+  series    = {ICML '24},
+  year      = {2024},
+  pages     = {39154--39200},
+  publisher = {PMLR},
+  doi       = {10.5555/3692070.3693659},
+  url       = {https://dl.acm.org/doi/10.5555/3692070.3693659}
+}
+
+
+@inproceedings{williams2025on,
+  title={On Targeted Manipulation and Deception when Optimizing {LLM}s for User Feedback},
+  author={Marcus Williams and Micah Carroll and Adhyyan Narang and Constantin Weisser and Brendan Murphy and Anca Dragan},
+  booktitle={The Thirteenth International Conference on Learning Representations},
+  year={2025},
+  url={https://openreview.net/forum?id=Wf2ndb8nhf}
+}
+
+
+% ---------------------------------------------------------------------
+% S3.3.7 -- Affective trajectory
+% ---------------------------------------------------------------------
+@misc{chandra2026spiraling,
+  title  = {{Sycophantic Chatbots Cause Delusional Spiraling, Even in Ideal Bayesians}},
+  author = {Kartik Chandra and Max Kleiman-Weiner and Jonathan Ragan-Kelley and Joshua B. Tenenbaum},
+  year   = {2026},
+  eprint = {2602.19141},
+  url    = {https://arxiv.org/abs/2602.19141}
+}
+
+@article{dohnany2026folie,
+  title     = {{Technological folie à deux: feedback loops between AI chatbots and mental health}},
+  volume    = {4},
+  url       = {http://dx.doi.org/10.1038/s44220-026-00595-8},
+  doi       = {10.1038/s44220-026-00595-8},
+  number    = {3},
+  journal   = {Nature Mental Health},
+  publisher = {Springer Science and Business Media LLC},
+  author    = {Dohnány, Sebastian and Kurth-Nelson, Zeb and Spens, Eleanor and Luettgau, Lennart and Reid, Alastair and Gabriel, Iason and Summerfield, Christopher and Shanahan, Murray and Nour, Matthew M.},
+  year      = {2026},
+  month     = {Mar},
+  pages     = {336--345}
+}
+
+@inproceedings{moore2025stigma,
+  author = {Moore, Jared and Grabb, Declan and Agnew, William and Klyman, Kevin and Chancellor, Stevie and Ong, Desmond C. and Haber, Nick},
+  title = {Expressing stigma and inappropriate responses prevents LLMs from safely replacing mental health providers.},
+  year = {2025},
+  isbn = {9798400714825},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  url = {https://doi.org/10.1145/3715275.3732039},
+  doi = {10.1145/3715275.3732039},
+  abstract = {Should a large language model (LLM) be used as a therapist? In this paper, we investigate the use of LLMs to replace mental health providers, a use case promoted in the tech startup and research space. We conduct a mapping review of therapy guides used by major medical institutions to identify crucial aspects of therapeutic relationships, such as the importance of a therapeutic alliance between therapist and client. We then assess the ability of LLMs to reproduce and adhere to these aspects of therapeutic relationships by conducting several experiments investigating the responses of current LLMs, such as gpt-4o. Contrary to best practices in the medical community, LLMs 1) express stigma toward those with mental health conditions and 2) respond inappropriately to certain common (and critical) conditions in naturalistic therapy settings—e.g., LLMs encourage clients’ delusional thinking, likely due to their sycophancy. This occurs even with larger and newer LLMs, indicating that current safety practices may not address these gaps. Furthermore, we note foundational and practical barriers to the adoption of LLMs as therapists, such as that a therapeutic alliance requires human characteristics (e.g., identity and stakes). For these reasons, we conclude that LLMs should not replace therapists, and we discuss alternative roles for LLMs in clinical therapy.Content warning: Contains content and examples related to sensitive mental health topics, including suicide.},
+  booktitle = {Proceedings of the 2025 ACM Conference on Fairness, Accountability, and Transparency},
+  pages = {599–627},
+  numpages = {29},
+  keywords = {mental health, therapy, large language models, chatbots},
+  location = {Athens, Greece},
+  series = {FAccT '25}
+}
+
+@inproceedings{moore2026spirals,
+  author = {Moore, Jared and Mehta, Ashish and Agnew, William and Anthis, Jacy Reese and Louie, Ryan and Mai, Yifan and Yin, Peggy and Cheng, Myra and Paech, Samuel J. and Klyman, Kevin and Chancellor, Stevie and Lin, Eric and Haber, Nick and Ong, Desmond C.},
+  title = {Characterizing Delusional Spirals through Human-LLM Chat Logs},
+  year = {2026},
+  isbn = {9798400725968},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  url = {https://doi.org/10.1145/3805689.3806443},
+  doi = {10.1145/3805689.3806443},
+  abstract = {As large language models (LLMs) have proliferated, disturbing anecdotal reports of negative psychological effects, such as delusions, self-harm, and “AI psychosis,” have emerged in global media and legal discourse. However, it remains unclear how users and chatbots interact over the course of lengthy delusional “spirals,” limiting our ability to understand and mitigate the harm. In our work, we analyze logs of conversations with LLM chatbots from 19 users who report having experienced psychological harms from chatbot use. Many of our participants come from a support group for such chatbot users. We also include chat logs from participants covered by media outlets in widely-distributed stories about chatbot-reinforced delusions. In contrast to prior work that speculates on potential AI harms to mental health, to our knowledge we present the first in-depth study of such high-profile and veridically harmful cases. We develop an inventory of 28 codes and apply it to the 391, 562 messages in the logs. Codes include whether a user demonstrates delusional thinking (15.5\% of user messages), a user expresses suicidal thoughts (69 validated user messages), or a chatbot misrepresents itself as sentient (21.2\% of chatbot messages). We analyze the co-occurrence of message codes. We find, for example, that messages that declare romantic interest and messages where the chatbot describes itself as sentient occur much more often in longer conversations, suggesting that these topics could promote or result from user over-engagement and that safeguards in these areas may degrade in multi-turn settings. We conclude with concrete recommendations for how policymakers, LLM chatbot developers, and users can use our inventory and conversation analysis tool to understand and mitigate harm from LLM chatbots.Warning: This paper discusses self-harm, trauma, and violence.},
+  booktitle = {Proceedings of the 2026 ACM Conference on Fairness, Accountability, and Transparency},
+  pages = {7631–7674},
+  numpages = {44},
+  location = {Montreal, QC, Canada},
+  series = {FAccT '26}
+}
+
+
+% ---------------------------------------------------------------------
+% S3.3.8 -- Why our tools fail here
+% ---------------------------------------------------------------------
+@article{casper2023open,
+  title={Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback},
+  author={Stephen Casper and Xander Davies and Claudia Shi and Thomas Krendl Gilbert and J{\'e}r{\'e}my Scheurer and Javier Rando and Rachel Freedman and Tomek Korbak and David Lindner and Pedro Freire and Tony Tong Wang and Samuel Marks and Charbel-Raphael Segerie and Micah Carroll and Andi Peng and Phillip J.K. Christoffersen and Mehul Damani and Stewart Slocum and Usman Anwar and Anand Siththaranjan and Max Nadeau and Eric J Michaud and Jacob Pfau and Dmitrii Krasheninnikov and Xin Chen and Lauro Langosco and Peter Hase and Erdem Biyik and Anca Dragan and David Krueger and Dorsa Sadigh and Dylan Hadfield-Menell},
+  journal={Transactions on Machine Learning Research},
+  issn={2835-8856},
+  year={2023},
+  url={https://openreview.net/forum?id=bx24KpJ4Eb},
+  note={Survey Certification, Featured Certification}
+}
+
+@inproceedings{pan2022the,
+  title={The Effects of Reward Misspecification: Mapping and Mitigating Misaligned Models},
+  author={Alexander Pan and Kush Bhatia and Jacob Steinhardt},
+  booktitle={International Conference on Learning Representations},
+  year={2022},
+  url={https://openreview.net/forum?id=JYtwGwIL7ye}
+}
+
+@inproceedings{wen2025language,
+  title={Language Models Learn to Mislead Humans via {RLHF}},
+  author={Jiaxin Wen and Ruiqi Zhong and Akbir Khan and Ethan Perez and Jacob Steinhardt and Minlie Huang and Samuel R. Bowman and He He and Shi Feng},
+  booktitle={The Thirteenth International Conference on Learning Representations},
+  year={2025},
+  url={https://openreview.net/forum?id=xJljiPE6dg}
+}
 
 % ---------------------------------------------------------------------
 % S3.4 -- Relationship level

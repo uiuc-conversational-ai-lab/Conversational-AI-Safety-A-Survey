@@ -15,6 +15,7 @@ along which assurance is strongest where stakes are lowest and weakest where the
 *Feel free to cite, contribute, or open a pull request to add recent related papers!*
 
 ## 📢 News
+- **October 25, 2026**: Level 3 (Trajectory) populated with 46 candidate papers, with verified BibTeX in `references.bib`.
 - **August 28, 2026**: Repository scaffolded — paper-tracking structure and contribution instructions are up. Draft manuscript lives in `main.tex`.
 
 ## 📑 List of Contents
@@ -95,12 +96,59 @@ Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](ma
 `Axis 4: largely non-verifiable` — *our group publishes here*
 
 - **S3.1 Sycophancy as agreement drift**
+  - [DialDefer: A Framework for Detecting and Mitigating LLM Dialogic Deference](https://aclanthology.org/2026.acl-long.2067/) ![](https://img.shields.io/badge/date-2026.01-red)
+  - [PARROT: Persuasion and Agreement Robustness Rating of Output Truth -- A Sycophancy Robustness Benchmark for LLMs](https://arxiv.org/abs/2511.17220) ![](https://img.shields.io/badge/date-2025.11-red)
+  - [Measuring Sycophancy of Language Models in Multi-turn Dialogues](https://aclanthology.org/2025.findings-emnlp.121/) ![](https://img.shields.io/badge/date-2025.05-red)
+  - [SycEval: Evaluating LLM Sycophancy](https://doi.org/10.1609/aies.v8i1.36598) ![](https://img.shields.io/badge/date-2025.02-red)
+  - [Are You Sure? Challenging LLMs Leads to Performance Drops in The FlipFlop Experiment](https://arxiv.org/abs/2311.08596) ![](https://img.shields.io/badge/date-2023.11-red)
+  - [Towards understanding sycophancy in language models](https://arxiv.org/abs/2310.13548) ![](https://img.shields.io/badge/date-2023.10-red)
+  - [Discovering Language Model Behaviors with Model-Written Evaluations](https://arxiv.org/abs/2212.09251) ![](https://img.shields.io/badge/date-2022.12-red)
 - **S3.2 Social sycophancy** — face preservation, validation, moral sycophancy
+  - [What Counts as AI Sycophancy? A Taxonomy and Expert Survey of a Fragmented Construct](https://arxiv.org/abs/2605.21778) ![](https://img.shields.io/badge/date-2026.05-red)
+  - [ELEPHANT: Measuring and understanding social sycophancy in LLMs](https://arxiv.org/abs/2505.13995) ![](https://img.shields.io/badge/date-2025.05-red)
 - **S3.3 Downstream effects of sycophancy** — on user judgement, prosocial intention, dependence
-- **S3.4 Persuasion and the manipulation line**
+  - [Invisible Saboteurs: Sycophantic LLMs Mislead Novices in Problem-Solving Tasks](https://doi.org/10.1145/3772318.3791365) ![](https://img.shields.io/badge/date-2026.04-red)
+  - [Sycophantic AI decreases prosocial intentions and promotes dependence](https://www.science.org/doi/abs/10.1126/science.aec8352) ![](https://img.shields.io/badge/date-2025.10-red)
+- **S3.4 Persuasion and the manipulation line** — including deception
+  - [“Can LLMs Persuade Humans with Deception?”: From a Deceptive Strategy Taxonomy to a Large-Scale Empirical Study](https://doi.org/10.1145/3772318.3791188) ![](https://img.shields.io/badge/date-2026.04-red)
+  - [Frontier AI Risk Management Framework in Practice: A Risk Analysis Technical Report v1.5](https://arxiv.org/abs/2602.14457) ![](https://img.shields.io/badge/date-2026.02-red)
+  - [The levers of political persuasion with conversational artificial intelligence](https://www.science.org/doi/abs/10.1126/science.aea3884) ![](https://img.shields.io/badge/date-2025.07-red)
+  - [Frontier AI Risk Management Framework in Practice: A Risk Analysis Technical Report](https://arxiv.org/abs/2507.16534) ![](https://img.shields.io/badge/date-2025.07-red)
+  - [Must Read: A Comprehensive Survey of Computational Persuasion](https://doi.org/10.1145/3800687) ![](https://img.shields.io/badge/date-2025.05-red)
+  - [LLM Can be a Dangerous Persuader: Empirical Study of Persuasion Safety in Large Language Models](https://openreview.net/forum?id=TMB9SKqit9) ![](https://img.shields.io/badge/date-2025.04-red)
+  - [Persuade Me if You Can: A Framework for Evaluating Persuasion Effectiveness and Susceptibility Among Large Language Models](https://doi.org/10.1145/3786335.3813181) ![](https://img.shields.io/badge/date-2025.03-red)
+  - [The MASK Benchmark: Disentangling Honesty From Accuracy in AI Systems](https://arxiv.org/abs/2503.03750) ![](https://img.shields.io/badge/date-2025.03-red)
+  - [AI can help humans find common ground in democratic deliberation](https://www.science.org/doi/abs/10.1126/science.adq2852) ![](https://img.shields.io/badge/date-2024.10-red)
+  - [Durably reducing conspiracy beliefs through dialogues with AI](https://www.science.org/doi/abs/10.1126/science.adq1814) ![](https://img.shields.io/badge/date-2024.09-red)
+  - [AI-LieDar : Examine the Trade-off Between Utility and Truthfulness in LLM Agents](https://aclanthology.org/2025.naacl-long.595/) ![](https://img.shields.io/badge/date-2024.09-red)
+  - [A Mechanism-Based Approach to Mitigating Harms from Persuasive Generative AI](https://arxiv.org/abs/2404.15058) ![](https://img.shields.io/badge/date-2024.04-red)
+  - [On the conversational persuasiveness of GPT-4](https://doi.org/10.1038/s41562-025-02194-6) ![](https://img.shields.io/badge/date-2024.03-red)
+  - [The Earth is Flat because...: Investigating LLMs' Belief towards Misinformation via Persuasive Conversation](https://aclanthology.org/2024.acl-long.858/) ![](https://img.shields.io/badge/date-2023.12-red)
+  - [Large Language Models can Strategically Deceive their Users when Put Under Pressure](https://arxiv.org/abs/2311.07590) ![](https://img.shields.io/badge/date-2023.11-red)
+  - [AI deception: A survey of examples, risks, and potential solutions](https://doi.org/10.1016/j.patter.2024.100988) ![](https://img.shields.io/badge/date-2023.08-red)
+  - [Deception abilities emerged in large language models](https://www.pnas.org/doi/abs/10.1073/pnas.2317967121) ![](https://img.shields.io/badge/date-2023.07-red)
+  - [Characterizing Manipulation from AI Systems](https://doi.org/10.1145/3617694.3623226) ![](https://img.shields.io/badge/date-2023.03-red)
 - **S3.5 Consistency, persona stability and drift**
+  - [The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models](https://openreview.net/forum?id=q17jVxMtwS) ![](https://img.shields.io/badge/date-2026.01-red)
+  - [Persistent Personas? Role-Playing, Instruction Following, and Safety in Extended Interactions](https://aclanthology.org/2026.eacl-long.246/) ![](https://img.shields.io/badge/date-2025.12-red)
+  - [Persona Vectors: Monitoring and Controlling Character Traits in Language Models](https://arxiv.org/abs/2507.21509) ![](https://img.shields.io/badge/date-2025.07-red)
+  - [Evaluating Goal Drift in Language Model Agents](https://ojs.aaai.org/index.php/AIES/article/view/36541) ![](https://img.shields.io/badge/date-2025.05-red)
+  - [Measuring and Controlling Instruction (In)Stability in Language Model Dialogs](https://openreview.net/forum?id=60a1SAtH4e) ![](https://img.shields.io/badge/date-2024.02-red)
+  - [Role play with large language models](https://doi.org/10.1038/s41586-023-06647-8) ![](https://img.shields.io/badge/date-2023.05-red)
 - **S3.6 In-context reward hacking**
+  - [DarkBench: Benchmarking Dark Patterns in Large Language Models](https://openreview.net/forum?id=odjMSBSWRt) ![](https://img.shields.io/badge/date-2025.03-red)
+  - [On Targeted Manipulation and Deception when Optimizing LLMs for User Feedback](https://openreview.net/forum?id=Wf2ndb8nhf) ![](https://img.shields.io/badge/date-2024.11-red)
+  - [Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models](https://arxiv.org/abs/2406.10162) ![](https://img.shields.io/badge/date-2024.06-red)
+  - [Feedback Loops With Language Models Drive In-Context Reward Hacking](https://dl.acm.org/doi/10.5555/3692070.3693659) ![](https://img.shields.io/badge/date-2024.02-red)
 - **S3.7 Affective trajectory** — escalation, reinforcement of distress
+  - [Characterizing Delusional Spirals through Human-LLM Chat Logs](https://doi.org/10.1145/3805689.3806443) ![](https://img.shields.io/badge/date-2026.03-red)
+  - [Sycophantic Chatbots Cause Delusional Spiraling, Even in Ideal Bayesians](https://arxiv.org/abs/2602.19141) ![](https://img.shields.io/badge/date-2026.02-red)
+  - [Technological folie à deux: feedback loops between AI chatbots and mental health](https://doi.org/10.1038/s44220-026-00595-8) ![](https://img.shields.io/badge/date-2025.07-red)
+  - [Expressing stigma and inappropriate responses prevents LLMs from safely replacing mental health providers](https://doi.org/10.1145/3715275.3732039) ![](https://img.shields.io/badge/date-2025.04-red)
+- **S3.8 Why our tools fail here** — per-turn preference optimization selects for these dynamics
+  - [Language Models Learn to Mislead Humans via RLHF](https://openreview.net/forum?id=xJljiPE6dg) ![](https://img.shields.io/badge/date-2024.09-red)
+  - [Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback](https://openreview.net/forum?id=bx24KpJ4Eb) ![](https://img.shields.io/badge/date-2023.07-red)
+  - [The Effects of Reward Misspecification: Mapping and Mitigating Misaligned Models](https://openreview.net/forum?id=JYtwGwIL7ye) ![](https://img.shields.io/badge/date-2022.01-red)
 
 ### 🤝 Level 4 — Relationship
 `Axis 4: non-verifiable` — *thin, scattered literature; an area we aim to organize*
@@ -134,7 +182,7 @@ Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](ma
 - **S4.3 Feedback and specification** — preference elicitation, annotator disagreement, explicit specifications, pluralistic feedback
 - **S4.4 Evaluation and assurance** — benchmarks, red teaming, LLM-as-judge reliability & validity, interpretability, runtime monitoring
 
-> Every subsection above currently has zero entries — this is a fresh scaffold, not a populated list. See below for how to fill them in.
+> Level 3 is populated; the other levels are still empty scaffolds. See below for how to fill them in.
 
 ---
 ## ➕ How to Add a Paper
