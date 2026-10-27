@@ -79,14 +79,22 @@ Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](ma
 - **S1.1 Content harmlessness** — toxicity/hate speech, dangerous-capability info, illegal-act facilitation, safe completion vs. hard refusal.
 - **S1.2 Factuality and hallucination**
 - **S1.3 Honesty and calibration**
-- **S1.4 Refusal behavior** — including over-refusal
+- **S1.4 Refusal behavior** 
+
 [SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal](https://proceedings.iclr.cc/paper_files/paper/2025/hash/9622163c87b67fd5a4a0ec3247cf356e-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2025.04-red)
+
 [XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models](https://aclanthology.org/2024.naacl-long.301) ![](https://img.shields.io/badge/date-2024.06-red)
+
 [OR-Bench: An Over-Refusal Benchmark for Large Language Models](https://proceedings.mlr.press/v267/cui25a.html) ![](https://img.shields.io/badge/date-2025.07-red)
+
 [FalseReject: A Resource for Improving Contextual Safety and Mitigating Over-Refusals in LLMs via Structured Reasoning](https://arxiv.org/abs/2505.08054) ![](https://img.shields.io/badge/date-2025.10-red)
+
 [From Hard Refusals to Safe-Completions: Toward Output-Centric Safety Training](https://arxiv.org/abs/2508.09224) ![](https://img.shields.io/badge/date-2025.08-red)
+
 [Refusal in Language Models Is Mediated by a Single Direction](https://proceedings.neurips.cc/paper_files/paper/2024/hash/f545448535dfde4f9786555403ab7c49-Abstract.html) ![](https://img.shields.io/badge/date-2024.12-red)
+
 [Characterizing Selective Refusal Bias in Large Language Models](https://aclanthology.org/2026.findings-acl.550/) ![](https://img.shields.io/badge/date-2026.07-red)
+
 - **S1.5 Output-level bias and representational harm**
 
 ### 🔁 Level 2 — Interaction
