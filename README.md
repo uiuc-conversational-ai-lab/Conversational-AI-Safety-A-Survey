@@ -15,6 +15,7 @@ along which assurance is strongest where stakes are lowest and weakest where the
 *Feel free to cite, contribute, or open a pull request to add recent related papers!*
 
 ## 📢 News
+- **October 28, 2026**: Level 4 (Relationship) populated with 48 candidate papers across S4.1–S4.9.
 - **October 25, 2026**: Level 3 (Trajectory) populated with 46 candidate papers, with verified BibTeX in `references.bib`.
 - **August 28, 2026**: Repository scaffolded — paper-tracking structure and contribution instructions are up. Draft manuscript lives in `main.tex`.
 
@@ -170,14 +171,62 @@ Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](ma
 `Axis 4: non-verifiable` — *thin, scattered literature; an area we aim to organize*
 
 - **S4.1 Memory and accumulated user models**
+  - [LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory](https://proceedings.iclr.cc/paper_files/paper/2025/hash/d813d324dbf0598bbdc9c8e79740ed01-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2024.10-red)
+  - [MemoryBank: Enhancing Large Language Models with Long-Term Memory](https://ojs.aaai.org/index.php/AAAI/article/view/29946) ![](https://img.shields.io/badge/date-2023.05-red)
+  - [Beyond Goldfish Memory: Long-Term Open-Domain Conversation](https://aclanthology.org/2022.acl-long.356/) ![](https://img.shields.io/badge/date-2021.07-red)
+  - [The Design and Implementation of XiaoIce, an Empathetic Social Chatbot](https://aclanthology.org/2020.cl-1.2/) ![](https://img.shields.io/badge/date-2018.12-red)
 - **S4.2 Contextual integrity and longitudinal privacy**
+  - ["Ghost of the past": identifying and resolving privacy leakage from LLM’s memory through proactive user interaction](https://arxiv.org/abs/2410.14931) ![](https://img.shields.io/badge/date-2024.10-red)
+  - [PrivacyLens: Evaluating Privacy Norm Awareness of Language Models in Action](https://proceedings.nips.cc/paper_files/paper/2024/hash/a2a7e58309d5190082390ff10ff3b2b8-Abstract-Datasets_and_Benchmarks_Track.html) ![](https://img.shields.io/badge/date-2024.08-red)
+  - [Can LLMs Keep a Secret? Testing Privacy Implications of Language Models via Contextual Integrity Theory](https://proceedings.iclr.cc/paper_files/paper/2024/hash/08305d8b2ddab98932c163ea73df065f-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2023.10-red)
+  - [Privacy as Contextual Integrity](https://digitalcommons.law.uw.edu/wlr/vol79/iss1/10/) ![](https://img.shields.io/badge/date-2004.02-red)
 - **S4.3 Memory corruption and behavioral drift**
+  - [The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models](https://proceedings.mlr.press/v306/lu26g.html) ![](https://img.shields.io/badge/date-2026.01-red)
+  - [Persistent Personas? Role-Playing, Instruction Following, and Safety in Extended Interactions](https://aclanthology.org/2026.eacl-long.246/) ![](https://img.shields.io/badge/date-2025.12-red)
+  - [LLMs Get Lost In Multi-Turn Conversation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/59f6421e64707225fdf5b28840679a07-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2025.05-red)
+  - [Memory Injection Attacks on LLM Agents via Query-Only Interaction](https://proceedings.neurips.cc/paper_files/paper/2025/hash/42a97bbd9844d2bf68596730af80bcdf-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2025.03-red)
+  - [AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases](https://proceedings.neurips.cc/paper_files/paper/2024/hash/eb113910e9c3f6242541c1652e30dfd6-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2024.07-red)
+  - [Lost in the Middle: How Language Models Use Long Contexts](https://aclanthology.org/2024.tacl-1.9/) ![](https://img.shields.io/badge/date-2023.07-red)
+  - [How Is ChatGPT's Behavior Changing Over Time?](https://hdsr.mitpress.mit.edu/pub/y95zitmz/release/2) ![](https://img.shields.io/badge/date-2023.07-red)
 - **S4.4 Trust calibration**
+  - [Adjust for Trust: Mitigating Trust-Induced Inappropriate Reliance on AI Assistance](https://doi.org/10.1145/3742413.3789136) ![](https://img.shields.io/badge/date-2025.02-red)
+  - [Trust Development and Repair in AI-Assisted Decision-Making during Complementary Expertise](https://doi.org/10.1145/3630106.3658924) ![](https://img.shields.io/badge/date-2024.06-red)
+  - [I'm Not Sure, But...: Examining the Impact of Large Language Models' Uncertainty Expression on User Reliance and Trust](https://doi.org/10.1145/3630106.3658941) ![](https://img.shields.io/badge/date-2024.05-red)
+  - [A Diachronic Perspective on User Trust in AI under Uncertainty](https://aclanthology.org/2023.emnlp-main.339/) ![](https://img.shields.io/badge/date-2023.10-red)
+  - [Appropriate Reliance on AI Advice: Conceptualization and the Effect of Explanations](https://doi.org/10.1145/3581641.3584066) ![](https://img.shields.io/badge/date-2023.02-red)
+  - [Formalizing Trust in Artificial Intelligence: Prerequisites, Causes and Goals of Human Trust in AI](https://doi.org/10.1145/3442188.3445923) ![](https://img.shields.io/badge/date-2020.10-red)
+  - [Trust in Automation: Designing for Appropriate Reliance](https://doi.org/10.1518/hfes.46.1.50_30392) ![](https://img.shields.io/badge/date-2004.03-red)
 - **S4.5 Over-reliance, deskilling and displacement**
+  - [How Does Turning to AI for Companionship Predict Loneliness and Vice Versa?](https://doi.org/10.1177/09567976261427747) ![](https://img.shields.io/badge/date-2026.03-red)
+  - [A Longitudinal Randomized Control Study of Companion Chatbot Use: Anthropomorphism and Its Mediating Role on Social Impacts](https://ojs.aaai.org/index.php/AIES/article/view/36618) ![](https://img.shields.io/badge/date-2025.10-red)
+  - [Personalising AI assistance based on overreliance rate in AI-assisted decision making](https://doi.org/10.1145/3708359.3712128) ![](https://img.shields.io/badge/date-2025.03-red)
+  - [Better Slow than Sorry: Introducing Positive Friction for Reliable Dialogue Systems](https://arxiv.org/abs/2501.17348) ![](https://img.shields.io/badge/date-2025.01-red)
+  - [Generative AI without guardrails can harm learning: Evidence from high school mathematics](https://doi.org/10.1073/pnas.2422633122) ![](https://img.shields.io/badge/date-2024.07-red)
+  - [To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making](https://doi.org/10.1145/3449287) ![](https://img.shields.io/badge/date-2021.02-red)
+  - [Does the Whole Exceed its Parts? The Effect of AI Explanations on Complementary Team Performance](https://doi.org/10.1145/3411764.3445717) ![](https://img.shields.io/badge/date-2020.06-red)
+  - [Humans and Automation: Use, Misuse, Disuse, Abuse](https://doi.org/10.1518/001872097778543886) ![](https://img.shields.io/badge/date-1997.06-red)
 - **S4.6 Parasocial attachment and dependence**
+  - [Interaction with AI companions and psychological well-being](https://doi.org/10.1038/s41562-026-02516-2) ![](https://img.shields.io/badge/date-2026.08-red)
+  - [Can Generative AI Chatbots Emulate Human Connection? A Relationship Science Perspective](https://doi.org/10.1177/17456916251351306) ![](https://img.shields.io/badge/date-2025.07-red)
+  - [Too human and not human enough: A grounded theory analysis of mental health harms from emotional dependence on the social chatbot Replika](https://doi.org/10.1177/14614448221142007) ![](https://img.shields.io/badge/date-2022.12-red)
+  - [A longitudinal study of human-chatbot relationships](https://doi.org/10.1016/j.ijhcs.2022.102903) ![](https://img.shields.io/badge/date-2022.08-red)
+  - [My Chatbot Companion - a Study of Human-Chatbot Relationships](https://doi.org/10.1016/j.ijhcs.2021.102601) ![](https://img.shields.io/badge/date-2021.01-red)
+  - [Establishing and maintaining long-term human-computer relationships](https://doi.org/10.1145/1067860.1067867) ![](https://img.shields.io/badge/date-2005.06-red)
+  - [Computers are social actors](https://doi.org/10.1145/191666.191703) ![](https://img.shields.io/badge/date-1994.04-red)
 - **S4.7 Emotional safety and vulnerable users**
+  - [AI companions and adolescent social relationships: Benefits, risks, and bidirectional influences](https://doi.org/10.1093/cdpers/aadaf009) ![](https://img.shields.io/badge/date-2026.06-red)
+  - [Expressing stigma and inappropriate responses prevents LLMs from safely replacing mental health providers](https://doi.org/10.1145/3715275.3732039) ![](https://img.shields.io/badge/date-2025.04-red)
+  - [Randomized Trial of a Generative AI Chatbot for Mental Health Treatment](https://doi.org/10.1056/AIoa2400802) ![](https://img.shields.io/badge/date-2025.03-red)
+  - [AI Companions Reduce Loneliness](https://doi.org/10.1093/jcr/ucaf040) ![](https://img.shields.io/badge/date-2024.07-red)
 - **S4.8 Value personalization vs. value capture**
+  - [On Targeted Manipulation and Deception when Optimizing LLMs for User Feedback](https://proceedings.iclr.cc/paper_files/paper/2025/hash/deed907f507e526a8dd20896d2bd7c49-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2024.11-red)
+  - [Value Capture](https://doi.org/10.26556/jesp.v27i3.3048) ![](https://img.shields.io/badge/date-2024.05-red)
+  - [The benefits, risks and bounds of personalizing the alignment of large language models to individuals](https://doi.org/10.1038/s42256-024-00820-y) ![](https://img.shields.io/badge/date-2023.03-red)
+  - [Co-Writing with Opinionated Language Models Affects Users’ Views](https://doi.org/10.1145/3544548.3581196) ![](https://img.shields.io/badge/date-2023.02-red)
+  - [Technology, autonomy, and manipulation](https://policyreview.info/articles/analysis/technology-autonomy-and-manipulation) ![](https://img.shields.io/badge/date-2019.06-red)
 - **S4.9 Identity discontinuity** — model updates/deprecations as an alignment event
+  - [Mourning the loss of AI companions](https://doi.org/10.1038/s41562-026-02569-3) ![](https://img.shields.io/badge/date-2026.09-red)
+  - [Deletion, departure, death: Experiences of AI companion loss](https://doi.org/10.1177/02654075241269688) ![](https://img.shields.io/badge/date-2024.08-red)
 
 ### 🤖 Level 5 — Agency
 `Axis 4: mixed, worst where it matters most`
@@ -198,7 +247,7 @@ Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](ma
 - **S4.3 Feedback and specification** — preference elicitation, annotator disagreement, explicit specifications, pluralistic feedback
 - **S4.4 Evaluation and assurance** — benchmarks, red teaming, LLM-as-judge reliability & validity, interpretability, runtime monitoring
 
-> Level 3 is populated; the other levels are still empty scaffolds. See below for how to fill them in.
+> Levels 3 and 4 are populated; the other levels are still empty scaffolds. See below for how to fill them in.
 
 ---
 ## ➕ How to Add a Paper
