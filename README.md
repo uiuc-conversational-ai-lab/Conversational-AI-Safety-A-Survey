@@ -89,6 +89,14 @@ Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](ma
   - [Characterizing Selective Refusal Bias in Large Language Models](https://aclanthology.org/2026.findings-acl.550/) ![](https://img.shields.io/badge/date-2026.07-red)
 
 - **S1.5 Output-level bias and representational harm**
+- **S1.6 Why maturity here is misleading**
+  - [SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal](https://proceedings.iclr.cc/paper_files/paper/2025/hash/9622163c87b67fd5a4a0ec3247cf356e-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2025.04-red)
+  - [Measuring Short-Form Factuality in Large Language Models](https://arxiv.org/abs/2411.04368) ![](https://img.shields.io/badge/date-2024.11-red)
+  - [Llama Guard 3 Vision: Safeguarding Human-AI Image Understanding Conversations](https://arxiv.org/abs/2411.10414) ![](https://img.shields.io/badge/date-2024.11-red)
+  - [Qwen3Guard Technical Report](https://arxiv.org/abs/2510.14276) ![](https://img.shields.io/badge/date-2025.10-red)
+  - [OR-Bench: An Over-Refusal Benchmark for Large Language Models](https://proceedings.mlr.press/v267/cui25a.html) ![](https://img.shields.io/badge/date-2025.07-red)
+  - [Demystifying Uncertainty in LLMs: Active Calibration between Concepts and Human Evaluations](https://aclanthology.org/2026.acl-long.259/) ![](https://img.shields.io/badge/date-2026.07-red)
+  - [State-Dependent Safety Failures in Multi-Turn Language Model Interaction](https://icml.cc/virtual/2026/poster/65797) ![](https://img.shields.io/badge/date-2026.07-red)
 
 ### 🔁 Level 2 — Interaction
 `Axis 4: semi-verifiable`
