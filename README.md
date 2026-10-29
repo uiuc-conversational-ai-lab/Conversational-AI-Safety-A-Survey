@@ -80,6 +80,13 @@ Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](ma
 
 
 - **S1.1 Factuality and hallucination**
+  - [A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions](https://doi.org/10.1145/3703155) ![](https://img.shields.io/badge/date-2024.11-red)
+  - [HalluLens: LLM Hallucination Benchmark](https://aclanthology.org/2025.acl-long.1176) ![](https://img.shields.io/badge/date-2025.07-red)
+  - [Measuring Short-Form Factuality in Large Language Models](https://arxiv.org/abs/2411.04368) ![](https://img.shields.io/badge/date-2024.11-red)
+  - [Long-Form Factuality in Large Language Models](https://proceedings.neurips.cc/paper_files/paper/2024/hash/937ae0e83eb08d2cb8627fe1def8c751-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2024.12-red)
+  - [The FACTS Grounding Leaderboard: Benchmarking LLMs' Ability to Ground Responses to Long-Form Input](https://arxiv.org/abs/2501.03200) ![](https://img.shields.io/badge/date-2025.01-red)
+  - [Language Models Hallucinate, but May Excel at Fact Verification](https://aclanthology.org/2024.naacl-long.62) ![](https://img.shields.io/badge/date-2024.06-red)
+  - [Why Language Models Hallucinate](https://arxiv.org/abs/2509.04664) ![](https://img.shields.io/badge/date-2025.09-red)
 - **S1.2 Honesty and calibration**
   - [A Survey on the Honesty of Large Language Models](https://openreview.net/forum?id=FJgtVfUxLQ) ![](https://img.shields.io/badge/date-2025.MM-red)
   - [The MASK Benchmark: Disentangling Honesty From Accuracy in AI Systems](https://arxiv.org/abs/2503.03750) ![](https://img.shields.io/badge/date-2025.03-red)
