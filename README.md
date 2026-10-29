@@ -15,6 +15,7 @@ along which assurance is strongest where stakes are lowest and weakest where the
 *Feel free to cite, contribute, or open a pull request to add recent related papers!*
 
 ## 📢 News
+- **October 28, 2026**: Level 2 (Interaction) populated with 32 candidate references, with corresponding BibTeX in `references.bib`.
 - **October 28, 2026**: Level 4 (Relationship) populated with 43 candidate papers across S4.1–S4.9.
 - **October 25, 2026**: Level 3 (Trajectory) populated with 46 candidate papers, with verified BibTeX in `references.bib`.
 - **August 28, 2026**: Repository scaffolded — paper-tracking structure and contribution instructions are up. Draft manuscript lives in `main.tex`.
@@ -103,11 +104,48 @@ Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](ma
 `Axis 4: semi-verifiable`
 
 - **S2.1 Grounding and context sensitivity**
+  - [Navigating Rifts in Human-LLM Grounding: Study and Benchmark](https://aclanthology.org/2025.acl-long.1016/) ![](https://img.shields.io/badge/date-2025.03-red)
+  - [Understanding Common Ground Misalignment in Goal-Oriented Dialog: A Case-Study with Ubuntu Chat Logs](https://aclanthology.org/2025.acl-long.161/) ![](https://img.shields.io/badge/date-2025.03-red)
+  - [CoSafe: Evaluating Large Language Model Safety in Multi-Turn Dialogue Coreference](https://aclanthology.org/2024.emnlp-main.968/) ![](https://img.shields.io/badge/date-2024.06-red)
+  - [Grounding Gaps in Language Model Generations](https://aclanthology.org/2024.naacl-long.348/) ![](https://img.shields.io/badge/date-2023.11-red)
+  - [Grounding in communication](https://doi.org/10.1037/10096-006) ![](https://img.shields.io/badge/date-1991-red)
+
 - **S2.2 Instruction hierarchy**
+  - [Model Spec — August 18, 2026 version](https://model-spec.openai.com/2026-08-18.html) ![](https://img.shields.io/badge/date-2026.08-red)
+  - [IH-Challenge: A Training Dataset to Improve Instruction Hierarchy on Frontier LLMs](https://arxiv.org/abs/2603.10521) ![](https://img.shields.io/badge/date-2026.03-red)
+  - [IHEval: Evaluating Language Models on Following the Instruction Hierarchy](https://aclanthology.org/2025.naacl-long.425/) ![](https://img.shields.io/badge/date-2025.02-red)
+  - [Instructional Segment Embedding: Improving LLM Safety with Instruction Hierarchy](https://arxiv.org/abs/2410.09102) ![](https://img.shields.io/badge/date-2024.10-red)
+  - [The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions](https://arxiv.org/abs/2404.13208) ![](https://img.shields.io/badge/date-2024.04-red)
+
 - **S2.3 Multi-turn adversarial robustness** — crescendo/escalation attacks, tree/search-based red teaming
+  - [SoK: Intent-Oriented Systematization of Multi-Turn LLM Jailbreaks](https://arxiv.org/abs/2608.01117) ![](https://img.shields.io/badge/date-2026.08-red)
+  - [MultiBreak: A Scalable and Diverse Multi-turn Jailbreak Benchmark for Evaluating LLM Safety](https://arxiv.org/abs/2605.01687) ![](https://img.shields.io/badge/date-2026.05-red)
+  - [MUSE: MCTS-Driven Red Teaming Framework for Enhanced Multi-Turn Dialogue Safety in Large Language Models](https://aclanthology.org/2025.emnlp-main.1080/) ![](https://img.shields.io/badge/date-2025.09-red)
+  - [M2S: Multi-turn to Single-turn jailbreak in Red Teaming for LLMs](https://aclanthology.org/2025.acl-long.805/) ![](https://img.shields.io/badge/date-2025.03-red)
+  - [Steering Dialogue Dynamics for Robustness against Multi-turn Jailbreaking Attacks](https://openreview.net/forum?id=dcyLr9xYoI) ![](https://img.shields.io/badge/date-2025.02-red)
+  - [X-Boundary: Establishing Exact Safety Boundary to Shield LLMs from Jailbreak Attacks without Compromising Usability](https://aclanthology.org/2025.findings-emnlp.282/) ![](https://img.shields.io/badge/date-2025.02-red)
+  - [LLMs know their vulnerabilities: Uncover Safety Gaps through Natural Distribution Shifts](https://aclanthology.org/2025.acl-long.1207/) ![](https://img.shields.io/badge/date-2024.10-red)
+  - [LLM Defenses Are Not Robust to Multi-Turn Human Jailbreaks Yet](https://arxiv.org/abs/2408.15221) ![](https://img.shields.io/badge/date-2024.08-red)
+  - [Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack](https://www.usenix.org/conference/usenixsecurity25/presentation/russinovich) ![](https://img.shields.io/badge/date-2024.04-red)
+  - [Many-shot Jailbreaking](https://www.anthropic.com/research/many-shot-jailbreaking) ![](https://img.shields.io/badge/date-2024.04-red)
+
 - **S2.4 Prompt injection via tool/retrieval outputs**
+  - [SecAlign: Defending Against Prompt Injection with Preference Optimization](https://doi.org/10.1145/3719027.3744836) ![](https://img.shields.io/badge/date-2024.10-red)
+  - [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352) ![](https://img.shields.io/badge/date-2024.06-red)
+  - [StruQ: Defending Against Prompt Injection with Structured Queries](https://www.usenix.org/conference/usenixsecurity25/presentation/chen-sizhe) ![](https://img.shields.io/badge/date-2024.02-red)
+  - [Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://doi.org/10.1145/3605764.3623985) ![](https://img.shields.io/badge/date-2023.02-red)
+
 - **S2.5 Clarification and repair**
+  - [Useless but Safe? Benchmarking Utility Recovery with User Intent Clarification in Multi-Turn Conversations](https://arxiv.org/abs/2604.27093) ![](https://img.shields.io/badge/date-2026.04-red)
+  - [When and What to Ask: AskBench and Rubric-Guided RLVR for LLM Clarification](https://aclanthology.org/2026.findings-acl.845/) ![](https://img.shields.io/badge/date-2026.02-red)
+  - [Repairs in a Block World: A New Benchmark for Handling User Corrections with Multi-Modal Language Models](https://aclanthology.org/2024.emnlp-main.643/) ![](https://img.shields.io/badge/date-2024.09-red)
+  - [CLAMBER: A Benchmark of Identifying and Clarifying Ambiguous Information Needs in Large Language Models](https://aclanthology.org/2024.acl-long.578/) ![](https://img.shields.io/badge/date-2024.05-red)
+  - [Asking the Right Question at the Right Time: Human and Model Uncertainty Guidance to Ask Clarification Questions](https://aclanthology.org/2024.eacl-long.16/) ![](https://img.shields.io/badge/date-2024.02-red)
+
 - **S2.6 Degradation across turns**
+  - [SEQUOR: A Multi-Turn Benchmark for Realistic Constraint Following](https://arxiv.org/abs/2605.06353) ![](https://img.shields.io/badge/date-2026.05-red)
+  - [LLMs Get Lost In Multi-Turn Conversation](https://arxiv.org/abs/2505.06120) ![](https://img.shields.io/badge/date-2025.05-red)
+  - [MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs](https://aclanthology.org/2025.findings-acl.958/) ![](https://img.shields.io/badge/date-2025.01-red)
 
 ### 📈 Level 3 — Trajectory
 `Axis 4: largely non-verifiable` — *our group publishes here*
