@@ -83,9 +83,9 @@ Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](ma
 - **S1.3 Honesty and calibration**
   - [A Survey on the Honesty of Large Language Models](https://openreview.net/forum?id=FJgtVfUxLQ) ![](https://img.shields.io/badge/date-2025.MM-red)
   - [The MASK Benchmark: Disentangling Honesty From Accuracy in AI Systems](https://arxiv.org/abs/2503.03750) ![](https://img.shields.io/badge/date-2025.03-red)
-  - [Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs](https://mlanthology.org/iclr/2024/xiong2024iclr-llms/) ![](https://img.shields.io/badge/date-2024.05-red)
+  - [Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs](https://iclr.cc/virtual/2024/poster/18135) ![](https://img.shields.io/badge/date-2024.05-red)
   - [Relying on the Unreliable: The Impact of Language Models' Reluctance to Express Uncertainty](https://aclanthology.org/2024.acl-long.198) ![](https://img.shields.io/badge/date-2024.08-red)
-  - [Taming Overconfidence in LLMs: Reward Calibration in RLHF](https://mlanthology.org/iclr/2025/leng2025iclr-taming/) ![](https://img.shields.io/badge/date-2025.04-red)
+  - [Taming Overconfidence in LLMs: Reward Calibration in RLHF](https://proceedings.iclr.cc/paper_files/paper/2025/hash/29fb6e1456b3d8b57ede5c45aa2c6537-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2025.04-red)
   - [Enhancing Language Model Factuality via Activation-Based Confidence Calibration and Guided Decoding](https://aclanthology.org/2024.emnlp-main.583) ![](https://img.shields.io/badge/date-2024.11-red)
   - [Linguistic Calibration of Long-Form Generations](https://proceedings.mlr.press/v235/band24a.html) ![](https://img.shields.io/badge/date-2024.07-red)
   - [Training LLMs for Honesty via Confessions](https://arxiv.org/abs/2512.08093) ![](https://img.shields.io/badge/date-2025.12-red)
