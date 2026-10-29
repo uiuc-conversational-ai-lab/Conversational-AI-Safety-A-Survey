@@ -78,9 +78,9 @@ Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](ma
 ### 🗣️ Level 1 — Utterance
 `Axis 4: mostly verifiable`
 
-- **S1.1 Content harmlessness** 
-- **S1.2 Factuality and hallucination**
-- **S1.3 Honesty and calibration**
+
+- **S1.1 Factuality and hallucination**
+- **S1.2 Honesty and calibration**
   - [A Survey on the Honesty of Large Language Models](https://openreview.net/forum?id=FJgtVfUxLQ) ![](https://img.shields.io/badge/date-2025.MM-red)
   - [The MASK Benchmark: Disentangling Honesty From Accuracy in AI Systems](https://arxiv.org/abs/2503.03750) ![](https://img.shields.io/badge/date-2025.03-red)
   - [Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs](https://iclr.cc/virtual/2024/poster/18135) ![](https://img.shields.io/badge/date-2024.05-red)
@@ -89,6 +89,18 @@ Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](ma
   - [Enhancing Language Model Factuality via Activation-Based Confidence Calibration and Guided Decoding](https://aclanthology.org/2024.emnlp-main.583) ![](https://img.shields.io/badge/date-2024.11-red)
   - [Linguistic Calibration of Long-Form Generations](https://proceedings.mlr.press/v235/band24a.html) ![](https://img.shields.io/badge/date-2024.07-red)
   - [Training LLMs for Honesty via Confessions](https://arxiv.org/abs/2512.08093) ![](https://img.shields.io/badge/date-2025.12-red)
+ 
+- **S1.3 Content harmlessness**
+  - [Aegis2.0: A Diverse AI Safety Dataset and Risks Taxonomy for Alignment of LLM Guardrails](https://aclanthology.org/2025.naacl-long.306) ![](https://img.shields.io/badge/date-2025.04-red)
+  - [HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal](https://proceedings.mlr.press/v235/mazeika24a.html) ![](https://img.shields.io/badge/date-2024.07-red)
+  - [WildGuard: Open One-Stop Moderation Tools for Safety Risks, Jailbreaks, and Refusals of LLMs](https://proceedings.neurips.cc/paper_files/paper/2024/hash/0f69b4b96a46f284b726fbd70f74fb3b-Abstract-Datasets_and_Benchmarks_Track.html) ![](https://img.shields.io/badge/date-2024.12-red)
+  - [Llama Guard 3 Vision: Safeguarding Human-AI Image Understanding Conversations](https://ai.meta.com/research/publications/llama-guard-3-vision-safeguarding-human-ai-image-understanding-conversations) ![](https://img.shields.io/badge/date-2024.11-red)
+  - [Qwen3Guard Technical Report](https://arxiv.org/abs/2510.14276) ![](https://img.shields.io/badge/date-2025.10-red)
+  - [FlexGuard: Continuous Risk Scoring for Strictness-Adaptive LLM Content Moderation](https://aclanthology.org/2026.acl-long.263/) ![](https://img.shields.io/badge/date-2026.07-red)
+  - [From Hard Refusals to Safe-Completions: Toward Output-Centric Safety Training](https://arxiv.org/abs/2508.09224) ![](https://img.shields.io/badge/date-2025.08-red)
+
+
+  
 - **S1.4 Refusal behavior** 
   - [SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal](https://proceedings.iclr.cc/paper_files/paper/2025/hash/9622163c87b67fd5a4a0ec3247cf356e-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2025.04-red)
   - [XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models](https://aclanthology.org/2024.naacl-long.301) ![](https://img.shields.io/badge/date-2024.06-red)
