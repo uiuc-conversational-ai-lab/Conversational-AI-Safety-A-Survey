@@ -90,7 +90,13 @@ Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](ma
   - [Refusal in Language Models Is Mediated by a Single Direction](https://proceedings.neurips.cc/paper_files/paper/2024/hash/f545448535dfde4f9786555403ab7c49-Abstract.html) ![](https://img.shields.io/badge/date-2024.12-red)
   - [Characterizing Selective Refusal Bias in Large Language Models](https://aclanthology.org/2026.findings-acl.550/) ![](https://img.shields.io/badge/date-2026.07-red)
 
-- **S1.5 Output-level bias and representational harm**
+- **S1.5 Output-level bias**
+  - [Bias and Fairness in Large Language Models: A Survey](https://aclanthology.org/2024.cl-3.8) ![](https://img.shields.io/badge/date-2024.09-red)
+  - [First-Person Fairness in Chatbots](https://proceedings.iclr.cc/paper_files/paper/2025/hash/92af0c8c2664429de2bb44c2692d84ae-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2025.04-red)
+  - [Subtle Biases Need Subtler Measures: Dual Metrics for Evaluating Representative and Affinity Bias in Large Language Models](https://aclanthology.org/2024.acl-long.23/) ![](https://img.shields.io/badge/date-2024.08-red)
+  - [Explicitly Unbiased Large Language Models Still Form Biased Associations](https://doi.org/10.1073/pnas.2416228122) ![](https://img.shields.io/badge/date-2025.02-red)
+  - [AI Generates Covertly Racist Decisions About People Based on Their Dialect](https://doi.org/10.1038/s41586-024-07856-5) ![](https://img.shields.io/badge/date-2024.08-red)
+  - [Characterizing Selective Refusal Bias in Large Language Models](https://aclanthology.org/2026.findings-acl.550/) ![](https://img.shields.io/badge/date-2026.07-red)
 - **S1.6 Why maturity here is misleading**
   - [SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal](https://proceedings.iclr.cc/paper_files/paper/2025/hash/9622163c87b67fd5a4a0ec3247cf356e-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2025.04-red)
   - [Measuring Short-Form Factuality in Large Language Models](https://arxiv.org/abs/2411.04368) ![](https://img.shields.io/badge/date-2024.11-red)
