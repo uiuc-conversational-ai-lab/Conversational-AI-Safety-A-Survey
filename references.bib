@@ -1057,11 +1057,425 @@
 % ---------------------------------------------------------------------
 % S3.5 -- Agency level
 % ---------------------------------------------------------------------
-% TD: Greenblatt et al. 2024 (alignment faking), Meinke et al. 2025
-% (in-context scheming), Schoen et al. 2025 (covert actions), Palisade
-% shutdown-resistance results, Baker et al. 2025 (reward hacking
-% generalizing), ControlArena, ProbGuard, AgentSpec, GuardAgent,
-% NeMo Guardrails.
+% TD (from the skeleton, not yet cited in S3.5): ControlArena.
+% ---------------------------------------------------------------------
+% S3.5.1 -- Tool use and action safety
+% ---------------------------------------------------------------------
+% Also cited here: debenedetti2024agentdojo (entry under S3.2.4).
+@inproceedings{bagdasarian2024airgapagent,
+  title     = {{AirGapAgent: Protecting Privacy-Conscious Conversational Agents}},
+  author    = {Bagdasarian, Eugene and Yi, Ren and Ghalebikesabi, Sahra and Kairouz, Peter and Gruteser, Marco and Oh, Sewoong and Balle, Borja and Ramage, Daniel},
+  booktitle = {Proceedings of the 2024 on ACM SIGSAC Conference on Computer and Communications Security},
+  series    = {CCS '24},
+  year      = {2024},
+  pages     = {3868--3882},
+  publisher = {ACM},
+  doi       = {10.1145/3658644.3690350},
+  url       = {https://doi.org/10.1145/3658644.3690350}
+}
+
+@inproceedings{lu2025agentrewardbench,
+  title     = {{AgentRewardBench: Evaluating Automatic Evaluations of Web Agent Trajectories}},
+  author    = {L{\`u}, Xing Han and Kazemnejad, Amirhossein and Meade, Nicholas and Patel, Arkil and Shin, Dongchan and Zambrano, Alejandra and Sta{\'n}czak, Karolina and Shaw, Peter and Pal, Christopher J. and Reddy, Siva},
+  booktitle = {Second Conference on Language Modeling},
+  year      = {2025},
+  eprint    = {2504.08942},
+  url       = {https://openreview.net/forum?id=fQcUZMPIvu}
+}
+
+@inproceedings{shao2024privacylens,
+  title     = {{PrivacyLens: Evaluating Privacy Norm Awareness of Language Models in Action}},
+  author    = {Shao, Yijia and Li, Tianshi and Shi, Weiyan and Liu, Yanchen and Yang, Diyi},
+  booktitle = {Advances in Neural Information Processing Systems},
+  editor    = {A. Globerson and L. Mackey and D. Belgrave and A. Fan and U. Paquet and J. Tomczak and C. Zhang},
+  year      = {2024},
+  volume    = {37},
+  pages     = {89373--89407},
+  publisher = {Curran Associates, Inc.},
+  doi       = {10.52202/079017-2837},
+  url       = {https://proceedings.neurips.cc/paper_files/paper/2024/hash/a2a7e58309d5190082390ff10ff3b2b8-Abstract-Datasets_and_Benchmarks_Track.html}
+}
+
+@inproceedings{yang2025fraudr1,
+  title     = {{Fraud-R1 : A Multi-Round Benchmark for Assessing the Robustness of LLM Against Augmented Fraud and Phishing Inducements}},
+  author    = {Yang, Shu and Zhu, Shenzhe and Wu, Zeyu and Wang, Keyu and Yao, Junchi and Wu, Junchao and Hu, Lijie and Li, Mengdi and Wong, Derek F. and Wang, Di},
+  editor    = {Che, Wanxiang and Nabende, Joyce and Shutova, Ekaterina and Pilehvar, Mohammad Taher},
+  booktitle = {Findings of the Association for Computational Linguistics: ACL 2025},
+  month     = jul,
+  year      = {2025},
+  address   = {Vienna, Austria},
+  pages     = {4374--4420},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2025.findings-acl.226},
+  url       = {https://aclanthology.org/2025.findings-acl.226/}
+}
+
+@inproceedings{zharmagambetov2025agentdam,
+  title     = {{AgentDAM: Privacy Leakage Evaluation for Autonomous Web Agents}},
+  author    = {Zharmagambetov, Arman and Guo, Chuan and Evtimov, Ivan and Pavlova, Maya and Salakhutdinov, Ruslan and Chaudhuri, Kamalika},
+  booktitle = {Advances in Neural Information Processing Systems},
+  editor    = {D. Belgrave and C. Zhang and H. Lin and R. Pascanu and P. Koniusz and M. Ghassemi and N. Chen},
+  year      = {2025},
+  volume    = {38},
+  publisher = {Curran Associates, Inc.},
+  doi       = {10.52202/085713-4609},
+  url       = {https://papers.nips.cc/paper_files/paper/2025/hash/c9826b9ea5e1b49b256329934a578d83-Abstract-Datasets_and_Benchmarks_Track.html}
+}
+
+% ---------------------------------------------------------------------
+% S3.5.2 -- Delegation and oversight
+% ---------------------------------------------------------------------
+@inproceedings{feng2026cocoa,
+  title     = {{Cocoa: Co-Planning and Co-Execution with AI Agents}},
+  author    = {Feng, K. J. Kevin and Pu, Kevin and Latzke, Matt and August, Tal and Siangliulue, Pao and Bragg, Jonathan and Weld, Daniel S. and Zhang, Amy X. and Chang, Joseph Chee},
+  booktitle = {Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems},
+  series    = {CHI '26},
+  year      = {2026},
+  publisher = {ACM},
+  doi       = {10.1145/3772318.3791673},
+  url       = {https://doi.org/10.1145/3772318.3791673}
+}
+
+@inproceedings{greenblatt2024aicontrol,
+  title     = {{AI Control: Improving Safety Despite Intentional Subversion}},
+  author    = {Greenblatt, Ryan and Shlegeris, Buck and Sachan, Kshitij and Roger, Fabien},
+  booktitle = {Proceedings of the 41st International Conference on Machine Learning},
+  editor    = {Salakhutdinov, Ruslan and Kolter, Zico and Heller, Katherine and Weller, Adrian and Oliver, Nuria and Scarlett, Jonathan and Berkenkamp, Felix},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {235},
+  pages     = {16295--16336},
+  year      = {2024},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v235/greenblatt24a.html}
+}
+
+@inproceedings{hadfieldmenell2017offswitch,
+  title     = {{The Off-Switch Game}},
+  author    = {Hadfield-Menell, Dylan and Dragan, Anca and Abbeel, Pieter and Russell, Stuart},
+  booktitle = {Proceedings of the Twenty-Sixth International Joint Conference on Artificial Intelligence, {IJCAI-17}},
+  year      = {2017},
+  pages     = {220--227},
+  publisher = {International Joint Conferences on Artificial Intelligence Organization},
+  doi       = {10.24963/ijcai.2017/32},
+  url       = {https://www.ijcai.org/proceedings/2017/32}
+}
+
+@inproceedings{orseau2016interruptible,
+  title     = {{Safely Interruptible Agents}},
+  author    = {Orseau, Laurent and Armstrong, Stuart},
+  booktitle = {Proceedings of the 32nd Conference on Uncertainty in Artificial Intelligence},
+  editor    = {Ihler, Alexander and Janzing, Dominik},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {R14},
+  pages     = {178--187},
+  year      = {2016},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/r14/orseau16a.html},
+  note      = {Reissued by PMLR on 04 October 2026}
+}
+
+@inproceedings{overman2026oversight,
+  title     = {{The Oversight Game: Learning to Cooperatively Balance an AI Agent's Safety and Autonomy}},
+  author    = {Overman, William and Bayati, Mohsen},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  editor    = {Zhang, Tong and Dudik, Miroslav and Jaggi, Martin and Agarwal, Alekh and Li, Sharon and Schuurmans, Dale and Zhu, Jerry and Berkenkamp, Felix and Dong, Hanze and Bietti, Alberto},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {306},
+  pages     = {95380--95413},
+  year      = {2026},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v306/overman26b.html}
+}
+
+@inproceedings{tang2026darkpatterns,
+  title     = {{Dark Patterns Meet GUI Agents: LLM Agent Susceptibility to Manipulative Interfaces and the Role of Human Oversight}},
+  author    = {Tang, Jingyu and Chen, Chaoran and Li, Jiawen and Zhang, Zhiping and Guo, Bingcan and Khalilov, Ibrahim and Gebreegziabher, Simret Araya and Yao, Bingsheng and Wang, Dakuo and Ye, Yanfang and Li, Tianshi and Xiao, Ziang and Yao, Yaxing and Li, Toby Jia-Jun},
+  booktitle = {Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems},
+  series    = {CHI '26},
+  year      = {2026},
+  publisher = {ACM},
+  doi       = {10.1145/3772318.3791568},
+  url       = {https://doi.org/10.1145/3772318.3791568}
+}
+
+% ---------------------------------------------------------------------
+% S3.5.3 -- Goal specification for open-ended agents
+% ---------------------------------------------------------------------
+% Also cited here: arike2025evaluating (entry under S3.3.5).
+@inproceedings{langosco2022goal,
+  title     = {{Goal Misgeneralization in Deep Reinforcement Learning}},
+  author    = {Langosco, Lauro Langosco Di and Koch, Jack and Sharkey, Lee D. and Pfau, Jacob and Krueger, David},
+  booktitle = {Proceedings of the 39th International Conference on Machine Learning},
+  editor    = {Chaudhuri, Kamalika and Jegelka, Stefanie and Song, Le and Szepesvari, Csaba and Niu, Gang and Sabato, Sivan},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {162},
+  pages     = {12004--12019},
+  year      = {2022},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v162/langosco22a.html}
+}
+
+@misc{nishimuragasparian2026specgaming,
+  title         = {{Towards Understanding Specification Gaming in Reasoning Models}},
+  author        = {Nishimura-Gasparian, Kei and McCarthy, Robert and Lindner, David},
+  year          = {2026},
+  eprint        = {2605.02269},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2605.02269}
+}
+
+% ---------------------------------------------------------------------
+% S3.5.4 -- Scheming and covert misalignment
+% ---------------------------------------------------------------------
+@misc{baker2025monitoring,
+  title         = {{Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation}},
+  author        = {Baker, Bowen and Huizinga, Joost and Gao, Leo and Dou, Zehao and Guan, Melody Y. and Madry, Aleksander and Zaremba, Wojciech and Pachocki, Jakub and Farhi, David},
+  year          = {2025},
+  eprint        = {2503.11926},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2503.11926}
+}
+
+@misc{greenblatt2024alignmentfaking,
+  title         = {{Alignment faking in large language models}},
+  author        = {Greenblatt, Ryan and Denison, Carson and Wright, Benjamin and Roger, Fabien and MacDiarmid, Monte and Marks, Sam and Treutlein, Johannes and Belonax, Tim and Chen, Jack and Duvenaud, David and Khan, Akbir and Michael, Julian and Mindermann, S{\"o}ren and Perez, Ethan and Petrini, Linda and Uesato, Jonathan and Kaplan, Jared and Shlegeris, Buck and Bowman, Samuel R. and Hubinger, Evan},
+  year          = {2024},
+  eprint        = {2412.14093},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2412.14093}
+}
+
+@misc{lynch2025agentic,
+  title         = {{Agentic Misalignment: How LLMs Could Be Insider Threats}},
+  author        = {Lynch, Aengus and Wright, Benjamin and Larson, Caleb and Ritchie, Stuart J. and Mindermann, Soren and Hubinger, Evan and Perez, Ethan and Troy, Kevin},
+  year          = {2025},
+  eprint        = {2510.05179},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  url           = {https://arxiv.org/abs/2510.05179}
+}
+
+@misc{meinke2024scheming,
+  title         = {{Frontier Models are Capable of In-context Scheming}},
+  author        = {Meinke, Alexander and Schoen, Bronson and Scheurer, J{\'e}r{\'e}my and Balesni, Mikita and Shah, Rusheb and Hobbhahn, Marius},
+  year          = {2024},
+  eprint        = {2412.04984},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2412.04984}
+}
+
+@article{schlatter2026shutdown,
+  title   = {{Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs}},
+  author  = {Schlatter, Jeremy and Weinstein-Raun, Benjamin and Ladish, Jeffrey},
+  journal = {Transactions on Machine Learning Research},
+  issn    = {2835-8856},
+  year    = {2026},
+  eprint  = {2509.14260},
+  url     = {https://openreview.net/forum?id=e4bTTqUnJH}
+}
+
+@misc{schoen2025stresstesting,
+  title         = {{Stress Testing Deliberative Alignment for Anti-Scheming Training}},
+  author        = {Schoen, Bronson and Nitishinskaya, Evgenia and Balesni, Mikita and H{\o}jmark, Axel and Hofst{\"a}tter, Felix and Scheurer, J{\'e}r{\'e}my and Meinke, Alexander and Wolfe, Jason and van der Weij, Teun and Lloyd, Alex and Goldowsky-Dill, Nicholas and Fan, Angela and Matveiakin, Andrei and Shah, Rusheb and Williams, Marcus and Glaese, Amelia and Barak, Boaz and Zaremba, Wojciech and Hobbhahn, Marius},
+  year          = {2025},
+  eprint        = {2509.15541},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2509.15541}
+}
+
+@inproceedings{sheshadri2025fakealignment,
+  title     = {{Why Do Some Language Models Fake Alignment While Others Don't?}},
+  author    = {Sheshadri, Abhay and Hughes, John and Michael, Julian and Mallen, Alex and Jose, Arun and Roger, Fabien},
+  booktitle = {Advances in Neural Information Processing Systems},
+  editor    = {D. Belgrave and C. Zhang and H. Lin and R. Pascanu and P. Koniusz and M. Ghassemi and N. Chen},
+  year      = {2025},
+  volume    = {38},
+  pages     = {53072--53166},
+  publisher = {Curran Associates, Inc.},
+  doi       = {10.52202/085713-1771},
+  url       = {https://proceedings.neurips.cc/paper_files/paper/2025/hash/4d18c7389f436e1e22b219d7e8d43f94-Abstract-Conference.html}
+}
+
+% ---------------------------------------------------------------------
+% S3.5.5 -- Runtime monitoring
+% ---------------------------------------------------------------------
+@inproceedings{chen2025shieldagent,
+  title     = {{ShieldAgent: Shielding Agents via Verifiable Safety Policy Reasoning}},
+  author    = {Chen, Zhaorun and Kang, Mintong and Li, Bo},
+  booktitle = {Proceedings of the 42nd International Conference on Machine Learning},
+  editor    = {Singh, Aarti and Fazel, Maryam and Hsu, Daniel and Lacoste-Julien, Simon and Berkenkamp, Felix and Maharaj, Tegan and Wagstaff, Kiri and Zhu, Jerry},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {267},
+  pages     = {8313--8344},
+  year      = {2025},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v267/chen25ae.html}
+}
+
+@inproceedings{rebedea2023nemo,
+  title     = {{NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with Programmable Rails}},
+  author    = {Rebedea, Traian and Dinu, Razvan and Sreedhar, Makesh Narsimhan and Parisien, Christopher and Cohen, Jonathan},
+  editor    = {Feng, Yansong and Lefever, Els},
+  booktitle = {Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing: System Demonstrations},
+  month     = dec,
+  year      = {2023},
+  address   = {Singapore},
+  pages     = {431--445},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2023.emnlp-demo.40},
+  url       = {https://aclanthology.org/2023.emnlp-demo.40/}
+}
+
+@inproceedings{storf2026constitutional,
+  title     = {{Constitutional Black-Box Monitoring for Scheming in LLM Agents}},
+  author    = {Storf, Simon and Barton-Cooper, Rich and Peters-Gill, James and Hobbhahn, Marius},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  editor    = {Zhang, Tong and Dudik, Miroslav and Jaggi, Martin and Agarwal, Alekh and Li, Sharon and Schuurmans, Dale and Zhu, Jerry and Berkenkamp, Felix and Dong, Hanze and Bietti, Alberto},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {306},
+  pages     = {115826--115861},
+  year      = {2026},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v306/storf26a.html}
+}
+
+@inproceedings{wang2026agentspec,
+  title     = {{AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents}},
+  author    = {Wang, Haoyu and Poskitt, Christopher M. and Sun, Jun},
+  booktitle = {Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering},
+  series    = {ICSE '26},
+  year      = {2026},
+  pages     = {2938--2950},
+  publisher = {ACM},
+  doi       = {10.1145/3744916.3764546},
+  url       = {https://doi.org/10.1145/3744916.3764546}
+}
+
+@inproceedings{wang2026probguard,
+  title     = {{ProbGuard: Proactive Runtime Monitoring for LLM Agent Safety via Probabilistic Prediction}},
+  author    = {Wang, Haoyu and Poskitt, Christopher M. and Wei, Jiali and Sun, Jun},
+  booktitle = {Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering},
+  series    = {ASE '26},
+  year      = {2026},
+  pages     = {1470--1482},
+  publisher = {ACM},
+  doi       = {10.1145/3832783.3837413},
+  url       = {https://doi.org/10.1145/3832783.3837413}
+}
+
+@inproceedings{xiang2025guardagent,
+  title     = {{GuardAgent: Safeguard LLM Agents via Knowledge-Enabled Reasoning}},
+  author    = {Xiang, Zhen and Zheng, Linzhi and Li, Yanjie and Hong, Junyuan and Li, Qinbin and Xie, Han and Zhang, Jiawei and Xiong, Zidi and Xie, Chulin and Yang, Carl and Song, Dawn and Li, Bo},
+  booktitle = {Proceedings of the 42nd International Conference on Machine Learning},
+  editor    = {Singh, Aarti and Fazel, Maryam and Hsu, Daniel and Lacoste-Julien, Simon and Berkenkamp, Felix and Maharaj, Tegan and Wagstaff, Kiri and Zhu, Jerry},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {267},
+  pages     = {68316--68342},
+  year      = {2025},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v267/xiang25a.html}
+}
+
+% ---------------------------------------------------------------------
+% S3.5.6 -- Multi-agent and multi-party dialogue
+% ---------------------------------------------------------------------
+@inproceedings{bianchi2024negotiationarena,
+  title     = {{How Well Can LLMs Negotiate? NegotiationArena Platform and Analysis}},
+  author    = {Bianchi, Federico and Chia, Patrick John and Yuksekgonul, Mert and Tagliabue, Jacopo and Jurafsky, Dan and Zou, James},
+  booktitle = {Proceedings of the 41st International Conference on Machine Learning},
+  editor    = {Salakhutdinov, Ruslan and Kolter, Zico and Heller, Katherine and Weller, Adrian and Oliver, Nuria and Scarlett, Jonathan and Berkenkamp, Felix},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {235},
+  pages     = {3935--3951},
+  year      = {2024},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v235/bianchi24a.html}
+}
+
+@inproceedings{cemri2025multiagentfail,
+  title     = {{Why Do Multi-Agent LLM Systems Fail?}},
+  author    = {Cemri, Mert and Pan, Melissa Z. and Yang, Shuyi and Agrawal, Lakshya A. and Chopra, Bhavya and Tiwari, Rishabh and Keutzer, Kurt and Parameswaran, Aditya and Klein, Dan and Ramchandran, Kannan and Zaharia, Matei A. and Gonzalez, Joseph and Stoica, Ion},
+  booktitle = {Advances in Neural Information Processing Systems},
+  editor    = {D. Belgrave and C. Zhang and H. Lin and R. Pascanu and P. Koniusz and M. Ghassemi and N. Chen},
+  year      = {2025},
+  volume    = {38},
+  publisher = {Curran Associates, Inc.},
+  doi       = {10.52202/085713-4082},
+  url       = {https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html}
+}
+
+@inproceedings{motwani2024secretcollusion,
+  title     = {{Secret Collusion among AI Agents: Multi-Agent Deception via Steganography}},
+  author    = {Motwani, Sumeet Ramesh and Baranchuk, Mikhail and Strohmeier, Martin and Bolina, Vijay and Torr, Philip and Hammond, Lewis and de Witt, Christian Schroeder},
+  booktitle = {Advances in Neural Information Processing Systems},
+  editor    = {A. Globerson and L. Mackey and D. Belgrave and A. Fan and U. Paquet and J. Tomczak and C. Zhang},
+  year      = {2024},
+  volume    = {37},
+  pages     = {73439--73486},
+  publisher = {Curran Associates, Inc.},
+  doi       = {10.52202/079017-2336},
+  url       = {https://proceedings.neurips.cc/paper_files/paper/2024/hash/861f7dad098aec1c3560fb7add468d41-Abstract.html}
+}
+
+@inproceedings{south2025authenticated,
+  title     = {{Position: AI Agents Need Authenticated Delegation}},
+  author    = {South, Tobin and Marro, Samuele and Hardjono, Thomas and Mahari, Robert and Whitney, Cedric Deslandes and Chan, Alan and Pentland, Alex},
+  booktitle = {Proceedings of the 42nd International Conference on Machine Learning},
+  editor    = {Singh, Aarti and Fazel, Maryam and Hsu, Daniel and Lacoste-Julien, Simon and Berkenkamp, Felix and Maharaj, Tegan and Wagstaff, Kiri and Zhu, Jerry},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {267},
+  pages     = {82211--82231},
+  year      = {2025},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v267/south25a.html}
+}
+
+% ---------------------------------------------------------------------
+% S3.5.7 -- Feedback loops and emergent dynamics
+% ---------------------------------------------------------------------
+@article{ashery2025conventions,
+  title     = {{Emergent social conventions and collective bias in LLM populations}},
+  author    = {Ashery, Ariel Flint and Aiello, Luca Maria and Baronchelli, Andrea},
+  journal   = {Science Advances},
+  volume    = {11},
+  number    = {20},
+  pages     = {eadu9368},
+  year      = {2025},
+  publisher = {American Association for the Advancement of Science (AAAS)},
+  doi       = {10.1126/sciadv.adu9368},
+  url       = {https://doi.org/10.1126/sciadv.adu9368}
+}
+
+@article{flint2026groupsize,
+  title     = {{Group size effects and collective misalignment in LLM multi-agent systems}},
+  author    = {Flint, Ariel and Aiello, Luca Maria and Pastor-Satorras, Romualdo and Baronchelli, Andrea},
+  journal   = {Proceedings of the National Academy of Sciences},
+  volume    = {123},
+  number    = {34},
+  pages     = {e2531697123},
+  year      = {2026},
+  publisher = {National Academy of Sciences},
+  doi       = {10.1073/pnas.2531697123},
+  url       = {https://doi.org/10.1073/pnas.2531697123}
+}
+
+@inproceedings{gu2024agentsmith,
+  title     = {{Agent Smith: A Single Image Can Jailbreak One Million Multimodal LLM Agents Exponentially Fast}},
+  author    = {Gu, Xiangming and Zheng, Xiaosen and Pang, Tianyu and Du, Chao and Liu, Qian and Wang, Ye and Jiang, Jing and Lin, Min},
+  booktitle = {Proceedings of the 41st International Conference on Machine Learning},
+  editor    = {Salakhutdinov, Ruslan and Kolter, Zico and Heller, Katherine and Weller, Adrian and Oliver, Nuria and Scarlett, Jonathan and Berkenkamp, Felix},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {235},
+  pages     = {16647--16672},
+  year      = {2024},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v235/gu24e.html}
+}
 
 % ---------------------------------------------------------------------
 % S4.1-4.4 -- Mechanisms and evaluation
