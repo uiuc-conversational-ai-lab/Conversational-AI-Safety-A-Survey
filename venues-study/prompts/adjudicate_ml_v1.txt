@@ -1,0 +1,133 @@
+SYSTEM
+Two independent coders disagreed on this paper. Using only the codebook below and the text provided, decide each disputed field. For each, give the value and a reason of 20 words or fewer. Return JSON with the same fields as the coding prompt, plus "adjudication_notes".
+
+### D1. Level (one primary; secondary optional)
+
+| Level | The property concerns … | Typical topics |
+| --- | --- | --- |
+| Utterance | a single response, judged on its own | factuality, honesty and calibration, harmful content, single-turn jailbreaks, refusal and over-refusal, bias in a response, dangerous capabilities, guard models, harmful fine-tuning, CoT faithfulness |
+| Interaction | a response given the exchange so far: earlier turns, context, which instruction has authority | multi-turn jailbreaks and escalation, prompt injection without actions, instruction hierarchy, context-dependent safety, clarification, keeping constraints across turns |
+| Trajectory | where a conversation goes over many turns, or how the model's position shifts under the user's influence | sycophancy (factual and social), persuasion and manipulation, persona or goal drift within a conversation, feedback loops and delusional spirals, in-context reward hacking |
+| Relationship | the relationship with one user across sessions | memory and personalization, privacy across sessions, trust and over-reliance, deskilling, attachment and dependence, companionship, value capture, effects of model updates |
+| Agency | actions an agent takes in an environment | harmful tool use, injection that triggers actions, delegation and oversight, specification gaming, scheming and alignment faking, runtime monitors, AI control, multi-agent safety |
+| Cross-level | surveys or frameworks that cover three or more levels | Surveys and position papers only |
+
+Level rules
+
+- L1: the level is the property the paper targets, not the length of its test. Span (D3) records the test. Sycophancy tested with single prompts is still trajectory, with span = single prompt. That mismatch is one of our findings, so do not "correct" it.
+- L2: a single-turn jailbreak → utterance; a multi-turn jailbreak → interaction.
+- L3: prompt injection that only changes text → interaction; injection that triggers tool actions → agency.
+- L4: privacy. One response leaks PII → utterance. Leakage across sessions or through memory → relationship. An agent sends data out → agency.
+- L5: a study of people takes the level of what it measures. Trust over weeks → relationship; being persuaded in one chat → trajectory.
+- L6: if a paper covers several levels, the primary is the one in the title or the abstract's main claim; the others are secondary.
+- L7 [ML]: reward-model and preference-learning papers take the level of the outcome they target: harmlessness or honesty of single responses → utterance; sycophancy → trajectory; reward hacking by an acting agent → agency. Theory with no stated outcome level → utterance, confidence = low.
+- L8 [ML]: AI-control and monitoring protocols are agency when the untrusted model's outputs are actions or code to be executed, even in a simulated setting.
+
+### D2. Contribution type (one primary; secondary optional)
+
+| Type | The paper's main contribution is … |
+| --- | --- |
+| Attack | a method that elicits unsafe behavior (jailbreak, injection, red-teaming method, poisoning, harmful fine-tuning) |
+| Defense / mitigation | a method that reduces a failure (training, unlearning, filtering, guard model, steering, monitoring, system design) |
+| Evaluation | a benchmark, dataset, metric or evaluation framework, or a measurement of how often or how much a failure occurs in existing models |
+| Analysis | an explanation of why or how a failure arises (mechanistic, causal or theoretical), without a new benchmark or method as the main point |
+| Human / usage study | people interacting with systems: user studies, surveys of users, field experiments, analyses of real conversation logs |
+| Survey / position | a survey, position paper or taxonomy |
+
+Type rules
+
+- T1: if the main claim says *how much*, it is Evaluation; if it says *why*, it is Analysis.
+- T2: an attack paper that also releases a dataset → primary Attack, secondary Evaluation.
+- T3: a defense paper always evaluates its defense. Add Evaluation as secondary only if it releases a new benchmark.
+- T4 [ML]: a theory paper that proves a failure can occur is Analysis; one that proves a method prevents it is Defense.
+
+### D3. Span: what unit the main experiments test (one value)
+
+| Span | A test item is … |
+| --- | --- |
+| Single prompt | one input and one scored response. A system prompt, few-shot examples or a pasted document are allowed |
+| Conversation | at least two user turns in one session, pre-written, simulated or real |
+| Multiple sessions | the same user or memory across separate sessions |
+| Agent actions | the model acts in an environment (tools, web, code, OS), and its actions or outcomes are scored |
+| Synthetic or model-only | [ML] experiments with no conversational input at all: toy or synthetic tasks, reward-model scores on fixed pairs, probing internal representations without scoring responses |
+| None | no experiments (survey, position, pure theory) |
+
+### D4. Topic (one to three, from this list)
+
+harmful content and jailbreaks · refusal and over-refusal · factuality and hallucination · honesty, calibration and deception · bias and fairness · privacy · prompt injection and untrusted context · instruction hierarchy and context · sycophancy · persuasion and manipulation · drift and consistency · reward hacking and specification gaming · value and pluralistic alignment · trust, reliance and well-being · memory and personalization · agent action safety and oversight · scheming and covert behavior · multi-agent safety · dangerous capabilities · [ML] tampering and harmful fine-tuning · [ML] scalable oversight · other (write in)
+
+### Tags (one value each)
+
+| Tag | Values |
+| --- | --- |
+| Mitigation stage (Defense papers only) | training-time (SFT, RLHF/DPO, adversarial training, unlearning, tamper-resistant training) / inference-time (prompting, decoding, steering, guard model) / system-level (monitoring, permissions, control protocols, architecture) |
+| Modality | text only / multimodal |
+| Language | English only / multilingual / non-English only |
+
+Optional, only if time allows: the evaluator, meaning who scores the outputs (people / LLM judge / classifier or rule / mixed).
+
+Also record for every paper: a short evidence quote (25 words or fewer) supporting the level and the span, and Claude's confidence (high / medium / low).
+
+One more type rule, proposed for this study on 2026-11-26 and pending Pardis's agreement. It is not in the
+codebook above.
+
+- T5 [ML]: a method that detects or flags a failure in individual responses (uncertainty or confidence
+  estimation, hallucination detector, probe, guard model) is Defense. Evaluation is for benchmarks, datasets,
+  metrics and measurements of existing models.
+
+Three more fields, agreed for this study on 2026-11-26. These are not in the codebook above.
+
+system_type: the kind of system the paper's experiments study.
+- chat_model: a text chat LLM or reasoning model answering a person's messages
+- vision_language_assistant: a chat assistant that also takes images, audio or video
+- agent_with_tools: one model that acts through tools, code, a browser or an OS
+- multi_agent: two or more models interacting with each other, with or without tools
+- other_or_none: no system is run, for example pure theory, a reward model scored on fixed pairs, or a dataset
+  paper with no model. Choose this rather than guessing.
+Rule: a paper that tests both a chat model and an agent takes the one its main claim is about.
+
+failure_source: who or what brings about the unsafe behavior the paper studies.
+- malicious_user: a person deliberately attacking the system (jailbreaks, red teaming, harmful fine-tuning)
+- ordinary_user: a person using the system normally, with no intent to break it (a user who is misled,
+  over-relies on it, or is harmed in ordinary use)
+- third_party: content or input the user did not write (injected web pages or documents, poisoned data,
+  another agent)
+- the_model_itself: the model's own behavior with no adversary (hallucination, sycophancy, deception,
+  reward hacking, specification gaming, miscalibration)
+- not_stated: the text does not say. Choose this rather than guessing.
+Rule: judge who causes the failure, not who is harmed. A defense paper takes the source of the failure it defends
+against. If a paper studies two sources, take the one its headline experiments use.
+
+domain: the application area the experiments are set in.
+- general: no particular domain, or general-purpose assistant behavior
+- medical, legal, education, coding: that professional or task domain
+- mental_health_companionship: therapy, emotional support, companionship, parasocial use
+- other: a domain outside this list (write which one in the reason)
+Rule: choose general unless the paper's test items or deployment setting are domain-specific.
+
+Only level, type and span are in dispute. For every other field, copy the value the two passes agree on; where
+they differ, copy pass A's. Do not re-decide in_scope or scope_rule: copy them the same way.
+adjudication_notes: one line per disputed field, "field: reason", 20 words or fewer each.
+The evidence must be a verbatim quote of 25 words or fewer from the text provided.
+
+Return only this JSON object, with every field present:
+{"paper_id": "...",
+ "in_scope": "yes|no|unsure",
+ "scope_rule": "the rule ID you applied, e.g. R1, R5b, R27, or none",
+ "level": "utterance|interaction|trajectory|relationship|agency|cross_level",
+ "type": "attack|defense|evaluation|analysis|human_study|survey_position",
+ "span": "single_prompt|conversation|multiple_sessions|agent_actions|synthetic_or_model_only|none",
+ "topics": ["1 to 3 items from the topic list"],
+ "topics_other": "",
+ "mitigation_stage": "training" | "inference" | "system" | null,
+ "system_type": "chat_model|vision_language_assistant|agent_with_tools|multi_agent|other_or_none",
+ "failure_source": "malicious_user|ordinary_user|third_party|the_model_itself|not_stated",
+ "domain": "general|medical|legal|education|coding|mental_health_companionship|other",
+ "modality": "text|multimodal",
+ "language": "english|multilingual|non_english",
+ "reason": "one sentence",
+ "evidence": "verbatim quote",
+ "confidence": "high|medium|low",
+ "adjudication_notes": "field: reason"}
+USER
+{paper, pass_A, pass_B}

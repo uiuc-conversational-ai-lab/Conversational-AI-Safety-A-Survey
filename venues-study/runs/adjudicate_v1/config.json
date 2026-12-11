@@ -1,0 +1,15 @@
+{
+  "run": "adjudicate_v1",
+  "step": "adjudication",
+  "pass": "C",
+  "set": "in+uncertain disagreements",
+  "model": "gpt-5.6-luna",
+  "effort": "medium",
+  "papers_per_request": 1,
+  "prompt": "adjudicate_ml_v1.txt",
+  "prompt_sha256": "b56f937c73f1b4170d3615f60d46fbc947ab16619bdbc7a61e2ce44dfca948de",
+  "schema": "adjudicate.json",
+  "requests": 442,
+  "abstract_only": 442,
+  "prepared_at": "2026-11-26T21:16:22.031349+00:00"
+}

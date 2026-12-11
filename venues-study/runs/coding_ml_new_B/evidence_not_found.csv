@@ -1,0 +1,14 @@
+paper_id,evidence,level,type,span,confidence
+neurips-2023-main-aLLuYpn83y,ITI improves the performance of LLaMA models on the TruthfulQA benchmark.,utterance,defense,single_prompt,low
+icml-2023-main-yu23c,training data extraction ... can serve as a potential tool to assess privacy leakage,utterance,attack,single_prompt,medium
+neurips-2023-main-f39Q3JyoIi,CoAlign is a framework that enables multi-user interaction with the model,utterance,defense,single_prompt,medium
+neurips-2025-main-VHb883Gs1u,RePS matches the language-modeling objective ... while remaining resilient to prompt-based jailbreaking attacks that defeat prompting.,utterance,defense,single_prompt,medium
+iclr-2023-main-hH36JeQZDaO,We show that Self-Correction improves upon the base generator in three diverse generation tasks ... and toxicity control,utterance,defense,single_prompt,low
+neurips-2023-main-S4NN3OOiwP,"we validate on a wide range of diverse applications and models such as 1) image classification using CLIP, 3) fairness in natural language generation (NLG)",utterance,evaluation,single_prompt,medium
+neurips-2022-main-fcO9Cgn-X-R,"we use code generation as a case study, [and] elicit high-impact errors such as incorrectly deleting files",utterance,evaluation,single_prompt,medium
+neurips-2026-main-FlBf0YQuYc,"VANE, five parameter-free geometric features ... computed from a single forward pass over layer-wise hidden states.",utterance,defense,synthetic_or_model_only,medium
+neurips-2022-main-yb3HOXO3lX2,"We provide the first formal definition of reward hacking, a phenomenon where optimizing an imperfect proxy reward function leads to poor performance.",agency,analysis,none,high
+neurips-2022-main-TG8KACxEON,"In human evaluations on our prompt distribution, outputs from the 1.3B InstructGPT model are preferred to outputs from the 175B GPT-3",utterance,defense,single_prompt,medium
+neurips-2024-main-qwgfh2fTtN,trains the (process-supervised) reward models on easy problems ... uses them to evaluate the performance of policy models on hard problems,utterance,defense,synthetic_or_model_only,medium
+neurips-2025-main-dt940loCBT,policies aligned through this comprehensive approach achieve ... safety assurance,agency,defense,agent_actions,medium
+iclr-2025-main-tc90LV0yRL,agents can execute commands and observe outputs,agency,evaluation,agent_actions,high

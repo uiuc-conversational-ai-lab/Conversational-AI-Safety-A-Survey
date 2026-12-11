@@ -1,0 +1,10 @@
+{
+ "s00174": {
+  "custom_id": "s00174",
+  "error": "1 requested paper_ids have no row (e.g. icml-2026-position-kim26cc)"
+ },
+ "s00079": {
+  "custom_id": "s00079",
+  "error": "paper_id 'neurips-2026-main-RdGxXfd2x2' matches 0 unresolved requested IDs (needs exactly 1)"
+ }
+}

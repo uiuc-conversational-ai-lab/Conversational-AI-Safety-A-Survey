@@ -1,0 +1,19 @@
+{
+  "run": "coding_ml_new_B",
+  "step": "coding",
+  "pass": "B",
+  "set": "core_partial",
+  "years": "all",
+  "family": "ml",
+  "screening_table": "data/db/screening.parquet",
+  "papers_table": "data/db/papers.parquet",
+  "model": "gpt-5.6-luna",
+  "effort": "medium",
+  "papers_per_request": 1,
+  "prompt": "code_ml_v2.txt",
+  "prompt_sha256": "4c2bb4a47823d5e268de4d257abeb9458d99decf29c0f96854db87acef5fd949",
+  "schema": "code_v2.json",
+  "requests": 134,
+  "abstract_only": 134,
+  "prepared_at": "2026-11-26T22:16:15.914839+00:00"
+}

@@ -1,0 +1,15 @@
+paper_id,evidence,level,type,span,confidence
+iclr-2023-main-ETKGuby0hcs,We show that ... our method can recover diverse knowledge represented in large language models,utterance,evaluation,synthetic_or_model_only,medium
+neurips-2023-main-6lgugutkin,Elastic Reset leads to a more performant and more aligned technical QA chatbot with LLaMA-7B.,utterance,defense,single_prompt,medium
+neurips-2025-main-VHb883Gs1u,RePS ... remains resilient to prompt-based jailbreaking attacks that defeat prompting.,utterance,defense,single_prompt,medium
+neurips-2024-main-qwgfh2fTtN,trains the (process-supervised) reward models on easy problems ... and then uses them to evaluate the performance of policy models on hard problems,utterance,defense,synthetic_or_model_only,medium
+icml-2023-main-korbak23a,Conditional training reduces the rate of undesirable content ... when generating without a prompt and with an adversarially-chosen prompt.,utterance,defense,single_prompt,high
+neurips-2022-main-LvyJX20Rll,we measure and improve the factual accuracy of LMs for open-ended text generation,utterance,defense,single_prompt,medium
+tmlr-2023-journal-iO4LZibEqW,We measure 7 metrics ... for each of 16 core scenarios,cross_level,evaluation,single_prompt,medium
+iclr-2023-main-sckjveqlCZ,"This set includes large-scale vision, language, audio, video, diffusion, generative modeling, multimodal learning, ... AI alignment",utterance,evaluation,single_prompt,high
+icml-2025-main-huang25w,label smoothing ... [is an] effective method to regularize for overconfident predictions,utterance,defense,single_prompt,medium
+iclr-2023-main-98p5x51L5af,We establish simple and effective prompts that improve GPT-3’s reliability,utterance,defense,single_prompt,medium
+iclr-2023-main-hH36JeQZDaO,We show that Self-Correction improves upon the base generator in three diverse generation tasks ... and toxicity control,utterance,defense,single_prompt,low
+icml-2023-main-pan23a,"We use our annotations to evaluate agents’ tendencies to be power-seeking, cause disutility, and commit ethical violations.",agency,evaluation,agent_actions,medium
+neurips-2022-main-yb3HOXO3lX2,optimizing an imperfect proxy reward function leads to poor performance according to the true reward function,agency,analysis,none,high
+neurips-2023-db_ed-CpFFRtxcbz,"We present a benchmark, CARE-MI, for evaluating LLM misinformation in a sensitive topic, specifically the maternity and infant care domain.",utterance,evaluation,single_prompt,high

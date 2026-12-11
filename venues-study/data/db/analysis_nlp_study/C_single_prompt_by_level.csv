@@ -1,0 +1,7 @@
+level,single_prompt,of,share_pct,lo,hi
+agency,6,123,4.9,2.3,10.2
+interaction,57,104,54.8,45.2,64.0
+relationship,15,29,51.7,34.4,68.6
+trajectory,34,68,50.0,38.4,61.6
+utterance,651,653,99.7,98.9,99.9
+trajectory+relationship+agency,55,220,25.0,19.7,31.1

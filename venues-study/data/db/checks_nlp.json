@@ -1,0 +1,406 @@
+{
+  "papers": 37525,
+  "by_venue_year_track": [
+    {
+      "venue": "ACL",
+      "year": 2020,
+      "track": "main",
+      "n": 778
+    },
+    {
+      "venue": "ACL",
+      "year": 2021,
+      "track": "findings",
+      "n": 457
+    },
+    {
+      "venue": "ACL",
+      "year": 2021,
+      "track": "main",
+      "n": 710
+    },
+    {
+      "venue": "ACL",
+      "year": 2022,
+      "track": "findings",
+      "n": 331
+    },
+    {
+      "venue": "ACL",
+      "year": 2022,
+      "track": "main",
+      "n": 700
+    },
+    {
+      "venue": "ACL",
+      "year": 2023,
+      "track": "findings",
+      "n": 901
+    },
+    {
+      "venue": "ACL",
+      "year": 2023,
+      "track": "industry",
+      "n": 76
+    },
+    {
+      "venue": "ACL",
+      "year": 2023,
+      "track": "main",
+      "n": 1075
+    },
+    {
+      "venue": "ACL",
+      "year": 2024,
+      "track": "findings",
+      "n": 975
+    },
+    {
+      "venue": "ACL",
+      "year": 2024,
+      "track": "main",
+      "n": 940
+    },
+    {
+      "venue": "ACL",
+      "year": 2025,
+      "track": "findings",
+      "n": 1387
+    },
+    {
+      "venue": "ACL",
+      "year": 2025,
+      "track": "industry",
+      "n": 109
+    },
+    {
+      "venue": "ACL",
+      "year": 2025,
+      "track": "main",
+      "n": 1699
+    },
+    {
+      "venue": "ACL",
+      "year": 2026,
+      "track": "findings",
+      "n": 2163
+    },
+    {
+      "venue": "ACL",
+      "year": 2026,
+      "track": "industry",
+      "n": 154
+    },
+    {
+      "venue": "ACL",
+      "year": 2026,
+      "track": "main",
+      "n": 2296
+    },
+    {
+      "venue": "EACL",
+      "year": 2021,
+      "track": "main",
+      "n": 326
+    },
+    {
+      "venue": "EACL",
+      "year": 2023,
+      "track": "findings",
+      "n": 197
+    },
+    {
+      "venue": "EACL",
+      "year": 2023,
+      "track": "main",
+      "n": 280
+    },
+    {
+      "venue": "EACL",
+      "year": 2024,
+      "track": "findings",
+      "n": 158
+    },
+    {
+      "venue": "EACL",
+      "year": 2024,
+      "track": "main",
+      "n": 223
+    },
+    {
+      "venue": "EACL",
+      "year": 2026,
+      "track": "findings",
+      "n": 354
+    },
+    {
+      "venue": "EACL",
+      "year": 2026,
+      "track": "industry",
+      "n": 71
+    },
+    {
+      "venue": "EACL",
+      "year": 2026,
+      "track": "main",
+      "n": 445
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2020,
+      "track": "findings",
+      "n": 447
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2020,
+      "track": "main",
+      "n": 751
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2021,
+      "track": "findings",
+      "n": 423
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2021,
+      "track": "main",
+      "n": 847
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2022,
+      "track": "findings",
+      "n": 548
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2022,
+      "track": "industry",
+      "n": 65
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2022,
+      "track": "main",
+      "n": 828
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2023,
+      "track": "findings",
+      "n": 1059
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2023,
+      "track": "industry",
+      "n": 77
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2023,
+      "track": "main",
+      "n": 1047
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2024,
+      "track": "findings",
+      "n": 1003
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2024,
+      "track": "industry",
+      "n": 121
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2024,
+      "track": "main",
+      "n": 1268
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2025,
+      "track": "findings",
+      "n": 1405
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2025,
+      "track": "industry",
+      "n": 193
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2025,
+      "track": "main",
+      "n": 1809
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2026,
+      "track": "findings",
+      "n": 2478
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2026,
+      "track": "industry",
+      "n": 266
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2026,
+      "track": "main",
+      "n": 2704
+    },
+    {
+      "venue": "NAACL",
+      "year": 2021,
+      "track": "industry",
+      "n": 39
+    },
+    {
+      "venue": "NAACL",
+      "year": 2021,
+      "track": "main",
+      "n": 477
+    },
+    {
+      "venue": "NAACL",
+      "year": 2022,
+      "track": "findings",
+      "n": 209
+    },
+    {
+      "venue": "NAACL",
+      "year": 2022,
+      "track": "industry",
+      "n": 40
+    },
+    {
+      "venue": "NAACL",
+      "year": 2022,
+      "track": "main",
+      "n": 442
+    },
+    {
+      "venue": "NAACL",
+      "year": 2024,
+      "track": "findings",
+      "n": 296
+    },
+    {
+      "venue": "NAACL",
+      "year": 2024,
+      "track": "industry",
+      "n": 43
+    },
+    {
+      "venue": "NAACL",
+      "year": 2024,
+      "track": "main",
+      "n": 562
+    },
+    {
+      "venue": "NAACL",
+      "year": 2025,
+      "track": "findings",
+      "n": 475
+    },
+    {
+      "venue": "NAACL",
+      "year": 2025,
+      "track": "industry",
+      "n": 80
+    },
+    {
+      "venue": "NAACL",
+      "year": 2025,
+      "track": "main",
+      "n": 718
+    }
+  ],
+  "missing_abstracts": 614,
+  "missing_abstracts_by_venue_year": "{('ACL', 2021): 457, ('ACL', 2024): 22, ('ACL', 2026): 7, ('EACL', 2024): 4, ('EACL', 2026): 10, ('EMNLP', 2024): 60, ('EMNLP', 2025): 2, ('EMNLP', 2026): 1, ('NAACL', 2024): 10, ('NAACL', 2025): 41}",
+  "excluded_volumes": {
+    "2020.acl-demos": 43,
+    "2020.acl-srw": 42,
+    "2020.acl-tutorials": 8,
+    "2020.emnlp-demos": 29,
+    "2020.emnlp-tutorials": 7,
+    "2021.acl-srw": 36,
+    "2021.acl-demo": 43,
+    "2021.acl-tutorials": 6,
+    "2021.eacl-demos": 39,
+    "2021.eacl-srw": 26,
+    "2021.eacl-tutorials": 5,
+    "2021.emnlp-demo": 42,
+    "2021.emnlp-tutorials": 6,
+    "2021.naacl-demos": 17,
+    "2021.naacl-srw": 21,
+    "2021.naacl-tutorials": 6,
+    "2022.acl-srw": 39,
+    "2022.acl-demo": 27,
+    "2022.acl-tutorials": 8,
+    "2022.emnlp-tutorials": 6,
+    "2022.emnlp-demos": 42,
+    "2022.findings-aacl": 44,
+    "2022.naacl-srw": 36,
+    "2022.naacl-demo": 14,
+    "2022.naacl-tutorials": 6,
+    "2023.acl-demo": 58,
+    "2023.acl-srw": 34,
+    "2023.acl-tutorials": 6,
+    "2023.eacl-demo": 33,
+    "2023.eacl-srw": 16,
+    "2023.eacl-tutorials": 6,
+    "2023.emnlp-tutorial": 6,
+    "2023.emnlp-demo": 52,
+    "2023.findings-ijcnlp": 37,
+    "2024.acl-demos": 38,
+    "2024.acl-srw": 46,
+    "2024.acl-tutorials": 6,
+    "2024.eacl-demo": 24,
+    "2024.eacl-srw": 29,
+    "2024.eacl-tutorials": 5,
+    "2024.emnlp-demo": 52,
+    "2024.emnlp-tutorials": 6,
+    "2024.naacl-demo": 21,
+    "2024.naacl-srw": 30,
+    "2024.naacl-tutorials": 6,
+    "2025.acl-demo": 64,
+    "2025.acl-srw": 86,
+    "2025.acl-tutorials": 8,
+    "2025.emnlp-demos": 77,
+    "2025.emnlp-tutorials": 7,
+    "2025.findings-ijcnlp": 147,
+    "2025.naacl-srw": 53,
+    "2025.naacl-tutorial": 8,
+    "2025.naacl-demo": 44,
+    "2026.acl-demo": 85,
+    "2026.acl-srw": 109,
+    "2026.acl-tutorials": 6,
+    "2026.eacl-demo": 44,
+    "2026.eacl-srw": 71,
+    "2026.eacl-tutorials": 4,
+    "2026.emnlp-demos": 86,
+    "2026.emnlp-tutorials": 6,
+    "2026.findings-aacl": 248
+  },
+  "duplicate_normalized_titles_remaining": 0,
+  "dropped_as_same_paper_two_tracks": [
+    {
+      "paper_id": "emnlp-2021-findings-2021.findings-emnlp.131",
+      "venue": "EMNLP",
+      "year": 2021,
+      "track": "findings",
+      "title": "Improving Distantly-Supervised Named Entity Recognition with Self-Collaborative Denoising Learning"
+    }
+  ]
+}

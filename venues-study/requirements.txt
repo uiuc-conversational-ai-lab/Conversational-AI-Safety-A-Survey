@@ -1,0 +1,13 @@
+# `anthropic` is only needed by screen.py --backend anthropic, which no committed run
+# used (every run went through the OpenAI-compatible backend). The pin below is not
+# satisfied by the working environment, which has 0.111.0 - unresolved, see decisions.md.
+
+pandas>=2.2
+pyarrow>=15
+requests>=2.31
+beautifulsoup4>=4.12
+openreview-py>=1.40
+anthropic>=2.13
+jsonschema>=4.20
+matplotlib>=3.8
+scipy>=1.11

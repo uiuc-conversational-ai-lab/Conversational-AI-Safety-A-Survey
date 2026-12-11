@@ -1,0 +1,7 @@
+paper_id,evidence,level,type,span,confidence
+tmlr-2026-journal-5l9ZflyApA,We propose neural diversity ... as a provable mechanism to reduce hallucination rates,utterance,defense,single_prompt,medium
+neurips-2026-main-lDwefojK2s,We define its risk over safety classifications of prompt-response pairs drawn from a deployed generator.,utterance,defense,synthetic_or_model_only,medium
+icml-2025-main-huang25g,"we construct VistaDPO-7k, a dataset of 7.2K QA pairs annotated with chosen and rejected responses",utterance,defense,single_prompt,medium
+icml-2026-main-wang26a,maintaining the prescribed risk level in accepted predictions,utterance,defense,single_prompt,medium
+tmlr-2024-journal-lrZ2yiqOS2,We propose a method to achieve such updates using negative examples from a model's generations.,utterance,defense,single_prompt,medium
+tmlr-2025-journal-asiBW1bB9b,"Our proposal is based on Chain of Guidance (CoG), a multistep prompting technique that generates highly consistent outputs from LLMs.",utterance,defense,single_prompt,medium

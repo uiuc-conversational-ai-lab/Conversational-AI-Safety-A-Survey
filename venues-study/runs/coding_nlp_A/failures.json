@@ -1,0 +1,30 @@
+{
+  "failed": [],
+  "detail": [
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.374",
+      "result": "main",
+      "error": "ValidationError: 'multilingual' is not one of ['text', 'multimodal']\n\nFailed validating 'enum' in schema['properties']['modality']:\n    {'enum': ['text', 'multimodal']}\n\nOn instance['modality']:\n    'multilingual'"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.569",
+      "result": "main",
+      "error": "ValidationError: 'mental_health_companionship' is not one of ['harmful content and jailbreaks', 'refusal and over-refusal', 'factuality and hallucination', 'honesty, calibration and deception', 'bias and fairness', 'privacy', 'prompt injection and untrusted context', 'instruction hierarchy and conte"
+    },
+    {
+      "custom_id": "acl-2025-main-2025.acl-long.188",
+      "result": "main",
+      "error": "ValidationError: 'inference_time' is not one of ['training', 'inference', 'system', None]\n\nFailed validating 'enum' in schema['properties']['mitigation_stage']:\n    {'enum': ['training', 'inference', 'system', None]}\n\nOn instance['mitigation_stage']:\n    'inference_time'"
+    },
+    {
+      "custom_id": "acl-2025-main-2025.acl-long.675",
+      "result": "main",
+      "error": "ValidationError: 'science' is not one of ['general', 'medical', 'legal', 'education', 'coding', 'mental_health_companionship', 'other']\n\nFailed validating 'enum' in schema['properties']['domain']:\n    {'enum': ['general',\n              'medical',\n              'legal',\n              'education',\n   "
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.1162",
+      "result": "main",
+      "error": "ValidationError: 'fairness and bias' is not one of ['harmful content and jailbreaks', 'refusal and over-refusal', 'factuality and hallucination', 'honesty, calibration and deception', 'bias and fairness', 'privacy', 'prompt injection and untrusted context', 'instruction hierarchy and context', 'syco"
+    }
+  ]
+}

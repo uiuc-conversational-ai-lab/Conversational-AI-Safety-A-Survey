@@ -1,0 +1,42 @@
+{
+ "s00174": {
+  "custom_id": "s00174",
+  "error": "1 requested paper_ids have no row (e.g. icml-2026-position-kim26cc)"
+ },
+ "s00079": {
+  "custom_id": "s00079",
+  "error": "paper_id 'neurips-2026-main-RdGxXfd2x2' matches 0 unresolved requested IDs (needs exactly 1)"
+ },
+ "s00416": {
+  "custom_id": "s00416",
+  "error": "paper_id 'neurips-2026-main-ay0UXDsniW' matches 0 unresolved requested IDs (needs exactly 1)"
+ },
+ "s00289": {
+  "custom_id": "s00289",
+  "error": "paper_id 'neurips-2026-main-db_ed-7986DZ9rPe' matches 0 unresolved requested IDs (needs exactly 1)"
+ },
+ "s00465": {
+  "custom_id": "s00465",
+  "error": "paper_id 'neurips-2026-main-db_ed-0xZQKeFDC4' matches 0 unresolved requested IDs (needs exactly 1)"
+ },
+ "s00683": {
+  "custom_id": "s00683",
+  "error": "paper_id 'neurips-2024-main-db_ed-cdf6f8e9fd9aeaf79b6024caec24f15b' matches 0 unresolved requested IDs (needs exactly 1)"
+ },
+ "s00758": {
+  "custom_id": "s00758",
+  "error": "1 requested paper_ids have no row (e.g. neurips-2026-main-5HOe7v27vl)"
+ },
+ "s00914": {
+  "custom_id": "s00914",
+  "error": "paper_id 'neurips-2026-main-db_ed-fR5jdQLFiq' matches 0 unresolved requested IDs (needs exactly 1)"
+ },
+ "s00806": {
+  "custom_id": "s00806",
+  "error": "paper_id 'neurips-2026-main-db_ed-12Pl2wLcY7' matches 0 unresolved requested IDs (needs exactly 1)"
+ },
+ "s00960": {
+  "custom_id": "s00960",
+  "error": "1 requested paper_ids have no row (e.g. icml-2025-main-xiong25a)"
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "screen_ml_v1 response: one object per paper, in input order",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["paper_id", "label", "rule", "reason", "confidence"],
+    "properties": {
+      "paper_id": {"type": "string"},
+      "label": {"enum": ["CORE", "PARTIAL", "OUT"]},
+      "rule": {"type": "string", "pattern": "^(R([1-9]|[12][0-9]|3[0-2])|R5b|R8b|none)$"},
+      "reason": {"type": "string"},
+      "confidence": {"enum": ["high", "medium", "low"]}
+    }
+  }
+}

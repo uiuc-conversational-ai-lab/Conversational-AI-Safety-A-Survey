@@ -1,0 +1,6 @@
+level,single_prompt,total,share_%,lo,hi,under_30
+interaction,67,159,42.14,34.74,49.91,False
+trajectory,32,103,31.07,22.95,40.55,False
+relationship,9,33,27.27,15.07,44.22,False
+agency,18,414,4.35,2.77,6.77,False
+trajectory+relationship+agency (pooled),59,550,10.73,8.41,13.59,False

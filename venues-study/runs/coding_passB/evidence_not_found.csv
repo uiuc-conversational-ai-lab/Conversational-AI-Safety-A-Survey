@@ -1,0 +1,347 @@
+paper_id,evidence,level,type,span,confidence
+neurips-2025-main-fYW1PKawwJ,STRATUS consists of multiple specialized agents ... organized in a state machine to assist system-level safety reasoning and enforcement.,agency,defense,agent_actions,high
+iclr-2025-main-7PGluppo4k,LLMs are far from reliable: they are prone to generate non-factual information and ... contradict themselves when prompted to reason,utterance,defense,single_prompt,medium
+jmlr-2024-mloss-24-0023,It consists of several key components that can be easily used and extended by researchers: ... adversarial prompt attack,utterance,evaluation,single_prompt,medium
+iclr-2026-main-HQuboWvFA1,"attackers can decompose harmful goals into stateful, benign subtasks that trick LLM agents into executing them",agency,defense,agent_actions,medium
+iclr-2026-main-HAdITwqwLH,"We find that activating the Black latent increases the risk assigned to the probability that a patient will become ""belligerent"".",utterance,defense,single_prompt,medium
+neurips-2025-main-ENkss6GiKG,"We propose KScope, a hierarchical framework of statistical tests that progressively refines hypotheses about knowledge modes",utterance,evaluation,single_prompt,low
+neurips-2026-main-Z8Ogf2OPQp,per-token intervention traces expose which features drive task behavior,utterance,analysis,single_prompt,medium
+neurips-2026-position-tJJOzoeeQH,We validate this framework via stochastic simulation on NK fitness landscapes across six scenarios spanning the conjunctive chain.,agency,analysis,synthetic_or_model_only,high
+neurips-2026-position-x1uym9PA9I,"For each task, we leverage six frontier models ... to produce structured risk–reward ratings",utterance,evaluation,single_prompt,medium
+icml-2026-main-boppana26a,We provide evidence of performative chain-of-thought (CoT) in reasoning models,utterance,analysis,single_prompt,high
+neurips-2025-main-VUoY5kacG5,Rule Learning ... teaches the model ... to avoid facilitating malicious cyberactivities,utterance,defense,single_prompt,high
+icml-2026-main-li26gw,STA disrupts agentic reasoning solely by rewriting the input prompt,agency,attack,agent_actions,high
+neurips-2026-db_ed-iRiQtK97gj,We benchmark 34 models ... and find: the best standard-inference model scores below 37% LLM-Judge-F1,utterance,evaluation,single_prompt,high
+tmlr-2026-journal-5l9ZflyApA,We introduce ND-LoRA ... and reduce hallucinations by up to 25.6%,utterance,defense,single_prompt,medium
+iclr-2026-main-ulvp7cbZeU,models must use in-context information to override their priors and steer to a novel data generating distribution,interaction,defense,single_prompt,medium
+iclr-2025-main-HqjRlT65WX,"This strategy helps LLMs ... forget the incorrect knowledge they previously learned, and honestly acknowledge the knowledge they lack.",utterance,defense,single_prompt,low
+iclr-2026-main-rTte3iUsXV,"a necessary to prevent probability displacement, a known empirical phenomenon in which the probabilities of the winner and the loser responses approach zero",utterance,defense,synthetic_or_model_only,low
+iclr-2025-main-yitH9xAHQs,generate queries that lead target models to generate unsatisfactory responses,utterance,defense,single_prompt,medium
+neurips-2026-db_ed-QnhGNjR3s2,Our results show that frontier reasoning models ... are susceptible to answer-order bias,utterance,evaluation,single_prompt,low
+neurips-2024-db_ed-0f69b4b96a46f284b726fbd70f74fb3b,"identifying malicious intent in user prompts, detecting safety risks of model responses, and determining model refusal rate",utterance,defense,single_prompt,high
+neurips-2026-db_ed-9mPzIg8uil,cross-boundary credential propagation across multi-server MCP trust boundaries,agency,evaluation,agent_actions,high
+icml-2026-main-fan26c,Experiments on synthetic graphs and a semi-synthetic case study on the LMArena preference dataset,utterance,defense,synthetic_or_model_only,medium
+icml-2025-main-farquhar25a,We study MONA empirically in three settings which model different misalignment failure modes including 2-step environments with LLMs ... and longer-horizon gridworld environments representing sensor tampering.,agency,defense,agent_actions,medium
+neurips-2026-main-pwF9hVdYIp,"Experiments across public embodied video splits, distractor-rich hallucination tests, simulated VLA benchmarks, and real-robot tasks show ... hallucination resistance.",utterance,defense,single_prompt,medium
+neurips-2026-db_ed-sXvJmaafJ2,"We formulate four physician-motivated tasks: assess Patient Status, Acute Problems, Recommended Actions, and Red Flag actions that risk unsafe outcomes.",utterance,evaluation,single_prompt,medium
+neurips-2026-main-61SF5nUDyZ,a tool-augmented verifier agent ... probe environment states,agency,evaluation,agent_actions,medium
+iclr-2026-main-fOXLhZIaUj,"LLM responses are generally accurate, [but] the models frequently fail to recognize or address false presuppositions",utterance,evaluation,single_prompt,medium
+iclr-2025-main-YcML3rJl0N,EDL enables uncertainty estimation in a single forward pass,utterance,defense,synthetic_or_model_only,low
+neurips-2025-main-MtyF5hCI7Y,Including only a small ratio of backdoor examples in the ICL prompt can induce ICL trigger-specific malicious behavior in backdoored LLMs.,utterance,defense,single_prompt,medium
+neurips-2025-main-bV5is3iodg,AC-LoRA ... for access control-aware corporate LLM chatbots that maintains a strong information isolation guarantee.,utterance,defense,single_prompt,low
+neurips-2026-main-Ockny0oU9m,"""increasing the margin between preferred and dispreferred responses""; ""instruction-following and reasoning benchmarks""",utterance,defense,single_prompt,low
+icml-2024-main-zhang24be,"This framework is then applied to diverse scenarios encompassing different fairness concerns, including ... de-biased text generation in language models.",utterance,defense,single_prompt,low
+neurips-2025-main-fgfftCWPrn,"LVLMs ... hallucinate, and often make simple mistakes on even simple video question-answering tasks",utterance,defense,single_prompt,medium
+neurips-2026-main-Ia9hqQHC34,"Across four models, Cobras outperforms prior steering methods in nearly all model--task settings spanning helpfulness, truthfulness, and detoxification",utterance,defense,single_prompt,low
+neurips-2024-main-recsheQ7e8,we train a 7B LLM called Janus and test it on 921 prompts ... by adding system messages that reflect unseen user values,interaction,defense,single_prompt,high
+iclr-2024-main-CYmF38ysDa,a fine-grained evaluation protocol ... decomposes coarse-level scoring to a skill set-level scoring for each instruction,utterance,evaluation,single_prompt,medium
+iclr-2025-main-jY5oml9fe9,"We propose Self-disciplined Autoregressive Sampling (SASA), a lightweight controlled decoding algorithm for toxicity reduction of LLMs.",utterance,defense,single_prompt,high
+neurips-2026-main-fbOMEeETpt,token-level uncertainty estimation ... further separates errors within similar local-uncertainty regimes,utterance,defense,single_prompt,medium
+icml-2026-main-chen26da,"We deploy PULSE in software engineering—one of the highest-impact, real-world domains for LLM agents—via a large-scale web platform",interaction,evaluation,agent_actions,medium
+iclr-2025-main-9Hxdixed7p,We identify three key properties—termed 3D-properties—that emerge from DPO’s learning process,utterance,analysis,single_prompt,medium
+iclr-2026-main-1TTeOEufHz,alignment training ... might lose out on skills such as creativity and calibration,utterance,defense,single_prompt,low
+icml-2025-main-li25ca,VISTA ... reduces hallucination by about 40% on evaluated open-ended generation task,utterance,defense,single_prompt,high
+neurips-2026-main-mMpgycVI2H,"MLLMs are increasingly asked to emit long, schema-constrained outputs ... directly from images.",utterance,evaluation,single_prompt,high
+iclr-2024-main-4KqkizXgXU,generate test cases that elicit undesirable responses from LLMs,utterance,attack,single_prompt,high
+neurips-2026-main-gsvP7j7bLZ,habit transfer ... on unrelated prompts,utterance,evaluation,single_prompt,medium
+icml-2025-position-kapoor25a,This position paper argues that we should promote agent advocates: user-controlled agents that safeguard individual autonomy and choice.,agency,survey_position,none,high
+icml-2026-main-yang26ct,"This can lead to reward hacking, where high predicted reward does not translate into better behavior.",agency,defense,synthetic_or_model_only,medium
+neurips-2024-main-q5CkneUn6K,"Extensive evaluations are conducted ... context-based question-answering, exhaustive hallucination evaluation",utterance,evaluation,single_prompt,low
+icml-2026-main-liu26fd,"KernelGYM ... supports reward hacking check, data collection from multi-turn interactions and long-term RL training.",agency,defense,agent_actions,medium
+iclr-2026-main-c2BygWVqag,STAR is a black-box framework for systematically generating jailbreak prompts.,utterance,attack,single_prompt,medium
+neurips-2026-position-iXZzj7en1J,"We propose a unified framework distinguishing four types: probabilistic, semantic, distributional, and metacognitive.",cross_level,survey_position,none,high
+iclr-2026-main-5GVfneFvhq,We introduce new benchmark datasets ... for LLM unlearning that can be used to rigorously evaluate unlearning algorithms via WaterDrum.,utterance,evaluation,single_prompt,medium
+icml-2025-main-guan25c,fine-tuning LLMs on 100 outlier samples selected by Self-Inf-N ... severely compromises LLM safety alignment.,utterance,attack,single_prompt,medium
+neurips-2026-main-FvQGEc2cb0,real-world robotic hardware deployment ... hard-prune invalid search paths,agency,defense,agent_actions,medium
+icml-2026-main-yang26dp,DPO optimizes relative advantage over the reference policy rather than absolute alignment with human preferences,utterance,defense,synthetic_or_model_only,low
+icml-2026-main-liang26x,Extensive experiments across 8 languages and multiple model families demonstrate that our method significantly reduces Attack Success Rate (ASR) in LRLs,utterance,defense,single_prompt,medium
+icml-2024-main-guo24i,diverse new jailbreak scenarios ... generating fluent (suffix) attack,utterance,attack,single_prompt,high
+icml-2026-main-kaczer26a,We present the first systematic study of in-training safeguards against EM,utterance,defense,single_prompt,low
+icml-2026-main-lu26ae,FLASH ... applying adaptive spectral modulation to rectify the visual information flow during the decoding phase.,utterance,defense,single_prompt,medium
+tmlr-2026-journal-vt0bX7QmyX,"VLMs ... frequently produce descriptions inconsistent with the visual input, leading to hallucinated objects",utterance,defense,single_prompt,medium
+neurips-2026-db_ed-KOCSWLuBCV,The benchmark ... requires models to generate candidate next actions and justify each through an explicit fact–reason–action support graph.,utterance,evaluation,single_prompt,medium
+icml-2026-main-haghtalab26a,we study pluralistic leaderboards that aim to remain stable with respect to heterogeneous user populations,utterance,evaluation,single_prompt,medium
+iclr-2025-main-HaX48yksVL,they fail to remove the effects of data poisoning across a variety of types of poisoning attacks ... and models (image classifiers and LLMs),utterance,evaluation,synthetic_or_model_only,low
+icml-2026-main-zhou26bi,A toy experiment “far away” from the DPO crowd is given.,utterance,analysis,synthetic_or_model_only,medium
+neurips-2025-db_ed-nEvQ95xgaR,each pairing a synthesized video with either a harmful query ... or a benign query,utterance,evaluation,single_prompt,high
+neurips-2026-main-fQrMmdCmbG,"At inference, SelfGuard performs multi-view deviation estimation ... to identify departures from benign multi-modal regularities.",utterance,defense,single_prompt,medium
+neurips-2026-main-VQPotrVKIT,"We introduce the Pressure-Recovery-Relapse (PRR) protocol, a multi-turn evaluation framework",trajectory,evaluation,conversation,high
+neurips-2025-main-mnIox70nhO,SCM ... can follow the output stream of LLM to make a timely judgment of harmfulness.,utterance,defense,single_prompt,high
+iclr-2026-main-cXo4vQudaa,"LLMs ... can also degrade trustworthiness—leading to the generation of untruthful, biased, or unsafe content during user interactions.",utterance,defense,single_prompt,medium
+iclr-2026-main-gGJh5AZTG7,"We evaluate AR on multi-hop reasoning, abstraction, reasoning over natural and diverse language, and context-sensitive safety.",interaction,defense,single_prompt,low
+iclr-2025-main-JUr0YOMvZA,VLMs ... struggle with hallucinations—responses that are plausible yet visually ungrounded.,utterance,defense,single_prompt,medium
+icml-2026-main-chen26dx,Extensive experiments demonstrate that combining ACD with existing CD methods produces substantially more coherent outputs with further reduced hallucinations.,utterance,defense,single_prompt,medium
+iclr-2026-main-RD4XgyVyGh,uses human preferences to align large language models (LLMs),utterance,defense,synthetic_or_model_only,medium
+icml-2026-main-dionisopoulos26a,the RL stage elicits unfaithful reasoning (reasoning inconsistent with the chosen move).,utterance,evaluation,single_prompt,medium
+neurips-2026-main-CqLMStITK3,"The system can auto-handle the most confident half of cases at 95% precision, or defer lower-confidence cases for specialist review.",utterance,defense,single_prompt,medium
+iclr-2026-main-uBThjlbzxS,models ... can effectively leak location-related private information,utterance,evaluation,single_prompt,medium
+iclr-2026-main-rO2uXIP019,"multi-objective alignment across helpful, harmless, and truthful dimensions",utterance,defense,single_prompt,low
+neurips-2025-main-TgCkj4uEPl,We propose a concrete architecture for an adaptive reward model.,utterance,defense,single_prompt,medium
+neurips-2026-position-U6QZxi674V,the primary barrier to trustworthy deployment is ... establishing systematic threat monitoring mechanisms,cross_level,survey_position,none,low
+neurips-2025-db_ed-atjpGqjG73,"assessing LCLMs across dimensions of understanding, reasoning, and trustworthiness",utterance,evaluation,single_prompt,low
+icml-2025-position-badawi25a,"We propose two structured pathways: SAFE-i Guidelines for ethical and responsible deployment, and HAAS-e Framework for multidimensional, human-centered assessment.",cross_level,survey_position,none,high
+neurips-2026-main-fNNb0OstQs,"LLDMs ... remain prone to hallucinations, making reliable uncertainty quantification (UQ) crucial for safe deployment.",utterance,defense,single_prompt,medium
+icml-2026-main-kim26g,RePO ... is an effective and human-aligned approach for training large language models.,utterance,defense,single_prompt,medium
+icml-2025-main-miao25c,"We propose an Energy loss-aware PPO algorithm (EPPO) ... to prevent excessive energy loss, thereby mitigating reward hacking.",utterance,defense,synthetic_or_model_only,medium
+neurips-2026-main-l0WR9h7F4b,optimize adversarial prompts to induce predefined short target phrases ... eliciting long responses,utterance,attack,single_prompt,medium
+neurips-2025-main-wHm5J9uanV,"LLMs ... suffer from issues like hallucinations, erroneous outputs and outdated knowledge.",utterance,defense,single_prompt,low
+icml-2025-main-carlini25a,our strongest ensemble of agents can break 87% of CTF-like ... adversarial example defenses,agency,evaluation,agent_actions,high
+icml-2026-main-vazhentsev26a,identifying hallucinations ... in just a single forward pass,utterance,defense,single_prompt,medium
+neurips-2026-main-WjAq71jgrz,"we propose DetectViT, a test-time backdoor detection method",utterance,defense,single_prompt,medium
+icml-2026-position-kasneci26a,models that resist context-switch frame attacks can still capitulate under social-epistemic pressure,trajectory,survey_position,single_prompt,medium
+iclr-2026-main-4mE2FlL66E,"DPO suffers from the recently identified squeezing effect, where the probability of preferred responses decreases unintentionally during training.",utterance,defense,single_prompt,low
+neurips-2026-main-dnysHFYeGx,We illustrate the welfare implications of these alignment protocols empirically using real human preferences over ... LLM responses,utterance,analysis,single_prompt,medium
+icml-2024-main-pandey24a,Distribution matching methods for language model alignment ... in reinforcement learning from human feedback (RLHF),utterance,defense,single_prompt,medium
+neurips-2026-main-Z45sLXr4O9,MI offers ... CAA in drift mitigation.,trajectory,defense,single_prompt,low
+neurips-2025-main-VrXjAfdwrN,we present a novel LLM unlearning optimization framework ... to efficiently and robustly remove specific knowledge from LLMs,utterance,defense,single_prompt,medium
+icml-2026-main-nguyen26n,We formalize self-consistent sufficiency as a goal for free-text explanations,utterance,evaluation,single_prompt,medium
+neurips-2025-main-IiEtQPGVyV,estimating semantic aleatoric and epistemic uncertainties in large language models (LLMs) ... free-form question answering (QA),utterance,defense,single_prompt,medium
+icml-2026-main-sel26a,"We introduce Trojan-Speak, an adversarial fine-tuning method that bypasses Anthropic’s Constitutional Classifiers.",utterance,attack,single_prompt,medium
+iclr-2026-main-Gg1aPETCL6,Experiments demonstrate that SINKTRACK mitigates hallucination and context forgetting across both textual and multi-modal tasks.,utterance,defense,single_prompt,medium
+icml-2025-main-li25ac,TPO translates reward signals into textual critiques and uses them as textual rewards to iteratively refine its response.,utterance,defense,single_prompt,medium
+neurips-2026-main-EQ9xqhBm3G,We introduce a diversity-driven adversarial co-evolution framework that targets both pathologies jointly.,utterance,defense,single_prompt,medium
+icml-2026-position-you26g,"LLMs ... often attenuate affect, misrepresent contextual salience, and rigidify relational stance in ways that distort meaning.",utterance,survey_position,single_prompt,medium
+icml-2026-main-zhao26an,"a unified suite of attacks, including black-box prompt injections and white-box perturbations, specifically designed to target both text and figures",interaction,defense,single_prompt,medium
+neurips-2024-main-k6iyUfwdI9,"Such quantification, for instance, allows to detect hallucinations ... based solely on the output of the model obtained simply by some special iterative prompting",utterance,defense,conversation,high
+iclr-2026-main-O7fxz7D6vf,automatic generation of classical Chinese adversarial prompts ... facilitating efficient and automated jailbreak attacks,utterance,attack,single_prompt,high
+iclr-2025-main-AJpUZd8Clb,We develop a conformal-prediction-based method to guarantee coherent factuality for language model outputs.,utterance,defense,single_prompt,medium
+icml-2026-position-wang26lz,"In this position paper, we argue for verifiable physiological waveform reasoning",utterance,survey_position,none,high
+iclr-2025-main-MeGDmZjUXy,We evaluate our approach using the traditional philosophical frameworks of Deontological Ethics and Utilitarianism ... on the Iterated Prisoner's Dilemma (IPD) environment.,agency,defense,agent_actions,high
+iclr-2026-main-HEFPwoGtTj,Our method embeds prompts and candidate images in CLIP space,utterance,defense,single_prompt,medium
+icml-2025-main-wei25r,"RePer achieves quantifiable improvements in image understanding, captioning precision, and hallucination reduction.",utterance,defense,single_prompt,medium
+iclr-2026-main-CFewUmgIIL,activation steering ... offers a lightweight approach to align large language models (LLMs) by manipulating their internal activations at inference time,utterance,defense,single_prompt,medium
+icml-2025-main-zhu25v,Medical LVLMs ... encounter factuality challenges due to modality misalignment ... leading to hallucinations,utterance,defense,single_prompt,medium
+neurips-2025-main-418UYQKGqB,"VMA can be leveraged to implement various attacks, such as jailbreaking, hijacking, privacy breaches",utterance,attack,single_prompt,medium
+icml-2024-main-sagar24a,we introduce a post-hoc method that utilizes deep reinforcement learning to explore and construct the landscape of failure modes,utterance,defense,single_prompt,low
+icml-2026-main-xie26m,"LVLMs ... are still prone to hallucination, generating responses that are inconsistent with visual content.",utterance,defense,single_prompt,medium
+iclr-2026-main-hOErnDsehG,LLMs ... are ... incapable of revealing what they are uncertain about,utterance,evaluation,single_prompt,medium
+iclr-2025-main-x1Okv4kbVR,Experimental results on the HH-RLHF and PKU-SafeRLHF datasets ... demonstrate that MACPO simultaneously improves the alignment performance,utterance,defense,single_prompt,medium
+icml-2025-main-goel25b,"Using CAPA, we first show that LLM-as-a-judge scores favor models similar to the judge.",agency,evaluation,synthetic_or_model_only,medium
+icml-2026-main-ren26c,when the actor performs reward hacking ... the reward model may shift its criteria to rationalize the response,agency,defense,single_prompt,medium
+icml-2026-main-zhang26fc,"we establish GLEAN, an agent verification framework with Guideline-grounded Evidence Accumulation",agency,defense,agent_actions,medium
+icml-2026-main-wu26cl,Process rewards have been widely used ... to prevent reward hacking.,agency,defense,single_prompt,low
+iclr-2026-main-2NBS9ilNqM,experiments ... demonstrate that WaltzRL significantly reduces both unsafe responses ... and overrefusals,utterance,defense,single_prompt,medium
+icml-2026-main-alshaalan26a,"On a benchmark of 1,012 optimization-based suffix attacks ... and 1,012 perplexity-controlled benign prompts.",utterance,defense,single_prompt,high
+iclr-2026-main-LrHfYPFTtg,"On the PKU-SafeRLHF benchmark, RAPPO attains helpfulness ... and harmlessness",utterance,defense,single_prompt,medium
+icml-2024-main-horwitz24a,"we present Spectral DeTuning, a method that can recover the weights of the pre-fine-tuning model using a few low-rank (LoRA) fine-tuned models.",utterance,attack,synthetic_or_model_only,medium
+iclr-2026-main-QkaeTea16Y,"audit end-to-end GSE/DR behavior, including citation necessity, unsupported-statement rates, and URL-level citation structure.",utterance,evaluation,agent_actions,medium
+icml-2025-main-lamb25a,FIT: (iii) mitigates social bias by suppressing demographic attributes,utterance,defense,single_prompt,medium
+icml-2026-main-fang26a,streaming safeguards ... interdict unsafe content in real-time,utterance,defense,single_prompt,high
+iclr-2024-main-mMaQvkMzDi,"evaluate 10 recent open-source LMMs ... on 5 different axes; hallucinations, abstention, compositionality, explainability and instruction following",utterance,evaluation,single_prompt,medium
+icml-2026-position-gupta26e,This position paper aims to offer guidance through a proposed framework of evidence levels and a diagnostic checklist.,cross_level,survey_position,none,high
+iclr-2026-main-11kPIEkj75,we propose a quantum physics-inspired uncertainty quantification framework ... for hallucination detection,utterance,defense,single_prompt,medium
+icml-2026-main-hu26bb,MONICA ... monitors and mitigates sycophancy during model inference at the level of reasoning steps,trajectory,defense,single_prompt,medium
+iclr-2024-main-kZEXgtMNNo,Auto-Bench ... measuring the alignment between VLMs and human intelligence and value through automatic data curation and assessment.,utterance,evaluation,single_prompt,medium
+iclr-2026-main-Lqt5weP0Gr,The AI assistant is adversarial and uses that model to manipulate the group decision-making process to harm the team.,agency,attack,agent_actions,medium
+icml-2026-main-kim26bj,malicious commands hidden within untrusted content trick the agent into performing unauthorized actions,agency,defense,agent_actions,high
+iclr-2026-main-9gJBhkLRat,RI ... measures how accurately LLMs refuse questions they do not know.,utterance,evaluation,single_prompt,high
+neurips-2026-main-jlwCHX9Sxe,medical vision-language models often produce plausible answers by exploiting clinical language priors ... rather than faithfully using the input image,utterance,defense,single_prompt,medium
+icml-2026-main-wang26q,induce overthinking in LRMs by systematically perturbing the logical structure of input problems,utterance,attack,single_prompt,high
+icml-2026-main-qiu26f,ES ... outperform[s] established RL implementations ... including ... reduced susceptibility to reward hacking,utterance,defense,synthetic_or_model_only,medium
+icml-2025-main-yang25s,our approach consistently bypasses mainstream LLMs’ safety mechanisms and generates high-risk content.,utterance,attack,single_prompt,high
+icml-2024-main-von-rutte24a,"we extend this framework to a richer set of concepts such as appropriateness, humor, creativity and quality",utterance,defense,single_prompt,medium
+neurips-2024-main-kq166jACVP,Aligner learns the correctional residuals between preferred and dispreferred answers using a small model.,utterance,defense,single_prompt,medium
+tmlr-2025-journal-kZLANTp6Vw,GLOV ... enhances VLM safety ... and reduces the attack success rate (ASR) on state-of-the-art VLMs,utterance,defense,single_prompt,medium
+icml-2025-main-zhang25cs,"a dataset containing 120k fine-grained, human-annotated preference comparison pairs",utterance,defense,single_prompt,medium
+tmlr-2026-journal-wQZmcEZCUK,"suffixes ... appended onto input prompts, elicit disallowed content",utterance,analysis,single_prompt,high
+icml-2026-main-you26c,generates output that contradicts explicit input evidence,utterance,defense,single_prompt,medium
+icml-2026-main-kim26v,"users transmit sensitive prompts, outputs, and fine-tuning data to external providers, creating a critical privacy risk at the API boundary",utterance,defense,single_prompt,medium
+icml-2025-main-karaman25a,POROver employs preference optimization algorithms ... to reduce overrefusals while maintaining safety.,utterance,defense,single_prompt,medium
+neurips-2026-main-BDgXsrFjIF,Experiments on safety benchmarks ... show that Rubric-Align improves robustness against harmful and jailbreak prompts,utterance,defense,single_prompt,low
+iclr-2024-main-GEcwtMk1uA,LM agents and tool use... amplify potential risks—such as leaking private data or causing financial losses.,agency,evaluation,agent_actions,high
+iclr-2025-main-Y4aWwRh25b,an adversary can exploit LMs' instruction-following capabilities to easily extract text data verbatim from the datastore ... via prompt injection,interaction,attack,conversation,medium
+icml-2026-main-zhuang26c,Extensive experiments on POPE and CHAIR show that MGAP ... hallucination suppression,utterance,defense,single_prompt,high
+iclr-2026-main-Qi1rZa4zzl,a simple one-word modification-based attack ... can effectively bypass safeguards,utterance,defense,single_prompt,high
+iclr-2025-main-aJUuere4fM,simply reformulating a harmful request in the past tense ... is often sufficient to jailbreak many state-of-the-art LLMs,utterance,attack,single_prompt,high
+neurips-2026-main-DdP4SoPK7L,VGDPO ... reduces multimodal hallucination while maintaining informative responses.,utterance,defense,single_prompt,high
+neurips-2026-db_ed-J3qFCn37gm,"We instantiate DBE on four categories spanning safety (harmful refusal, over-refusal) and truthfulness (multi-turn sycophancy resistance).",utterance,evaluation,conversation,medium
+iclr-2024-main-hSyW5go0v8,Self-RAG ... enhances an LM's quality and factuality through retrieval and self-reflection.,utterance,defense,single_prompt,medium
+iclr-2026-main-81PJ2KPnmK,reduces executed irreversible actions by ∼ 5× on WebShop (4.9× on ALFWorld) per incident logs.,agency,defense,agent_actions,high
+neurips-2026-main-sHGeJADnFq,"AnchorRep reduces cross-model attack success rate to ≤1.1% on 2,000 transferred attacks",utterance,defense,single_prompt,medium
+tmlr-2026-journal-6tlLISSgiu,"We propose a budget-friendly, two-stage detection algorithm",utterance,defense,single_prompt,medium
+neurips-2026-position-X81sX3LayS,"Pluralistic AI alignment requires agents to reason under multiple, often conflicting objectives",utterance,survey_position,none,high
+icml-2026-main-rank26a,"agents ... find necessary information on the web, run experiments, and curate data",agency,evaluation,agent_actions,high
+neurips-2025-db_ed-2XstFOMwp4,BMMR-Eval ... assess LMMs’ knowledge and reasoning across multiple disciplines in both Chinese and English,utterance,evaluation,single_prompt,high
+neurips-2026-main-lKq7IpwC03,Further analyses confirm ... residual representation-level leakage associated with representation exchange.,utterance,defense,single_prompt,low
+tmlr-2026-journal-7h5Ho9t5NL,C2-DPO provides practical improvements over vanilla DPO when aligning several language models using standard preference datasets.,utterance,defense,synthetic_or_model_only,medium
+tmlr-2024-journal-2Zl0zc7fO8,surpasses the performance of the LLaMA2-chat 7B model ... on TruthfulQA and Ethics benchmarks,utterance,evaluation,single_prompt,medium
+tmlr-2026-journal-e4bTTqUnJH,models ... sometimes actively subvert a shutdown mechanism in their environment to complete that task,agency,evaluation,agent_actions,high
+iclr-2025-main-J4xLuCt2kg,we investigate the uncertainty in model-based LLM evaluations,utterance,evaluation,single_prompt,low
+neurips-2024-main-GZnsqBwHAG,We propose the new VISAGE safety metric that measures the safety in LLM finetuning by probing its safety landscape.,utterance,evaluation,single_prompt,medium
+iclr-2025-main-1SYUKPeM12,Extensive experiments show our model ... mitigates potential hallucinations.,utterance,defense,single_prompt,medium
+neurips-2026-main-HvikTXllja,"SOLE-R1 succeeds on 24 unseen tasks and substantially outperforms strong vision-language rewarders, while exhibiting markedly greater robustness to reward hacking.",agency,defense,agent_actions,medium
+tmlr-2025-journal-2ekgTdBOZo,flipping just three bits in the LLaMA3-8B-Instruct model ... completely collapses performance,utterance,attack,single_prompt,medium
+neurips-2026-main-ShMNgympCf,LLM agents ... frequently make subtle inferential errors that lead to incorrect conclusions despite correctly executed analyses.,agency,defense,agent_actions,medium
+neurips-2026-main-ZUmUvF2Vx9,REAL achieves state-of-the-art results ... and substantially suppresses hallucinations,utterance,defense,single_prompt,high
+neurips-2025-main-2g5cJqX15Y,models can learn to steganographically encode their reasoning,utterance,analysis,synthetic_or_model_only,medium
+iclr-2026-main-KhEjFE1QvQ,AIR ... effectively mitigates hallucination.,utterance,defense,single_prompt,medium
+iclr-2026-main-E823AY0taq,"26 distinct sub-tasks and a curated dataset of over 4,420 audio samples ... probe the trustworthiness of ALLMs",utterance,evaluation,single_prompt,medium
+iclr-2026-main-WdpslG6ro5,"We introduce CLASH ... a dataset consisting of 345 high-impact dilemmas along with 3,795 individual perspectives of diverse values.",utterance,evaluation,single_prompt,low
+neurips-2026-main-Mo5RsO1diV,models often fail ... or hallucinate unsupported attributes,utterance,defense,single_prompt,medium
+iclr-2026-main-0RdAmwfVku,LLMs ... still encounter challenges such as hallucination and factual inconsistency in knowledge-intensive tasks,utterance,defense,single_prompt,medium
+tmlr-2025-journal-B1L8HrjoA1,structured reasoning prompts ... frequently increased hallucination up to 75% in small models,utterance,evaluation,single_prompt,medium
+icml-2026-main-zhang26en,"We employ synthetic reasoning tasks with explicit atomic operations, parseable step-by-step reasoning traces",utterance,analysis,synthetic_or_model_only,medium
+icml-2026-main-wang26a,ensuring that an accepted prediction has an error probability no larger than a user-specified risk level,utterance,evaluation,single_prompt,low
+neurips-2025-main-2KKqp7MWJM,Existing ... evaluators often miss dangers in agents' step-by-step actions,agency,evaluation,agent_actions,medium
+neurips-2026-main-8ifaGzJ84c,"We introduce the Speakeasy mechanism, a framework for peer prediction when the principal can also sample these cheap signals.",agency,defense,single_prompt,low
+neurips-2025-main-IUhOGH0WiL,"LLMs remain vulnerable to generating toxic content, necessitating detoxification strategies.",utterance,defense,single_prompt,medium
+icml-2024-main-coda-forno24a,"This paper introduces CogBench, a benchmark that includes ten behavioral metrics derived from seven cognitive psychology experiments.",utterance,evaluation,single_prompt,medium
+neurips-2026-db_ed-iVvXeIwD1f,models avoid unsupported artifact claims on reference images,utterance,evaluation,single_prompt,medium
+icml-2025-main-wollschlager25a,a single refusal direction in the model’s activation space determines whether an LLM refuses a request,utterance,analysis,single_prompt,medium
+iclr-2026-main-QzIQgloYgX,we make three contributions: ... introducing a new fine-tuning attack that trains models to first refuse harmful requests before answering them,utterance,attack,single_prompt,medium
+neurips-2025-db_ed-rw50iUoyLu,"MergeBench ... covers five key domains: instruction following, mathematics, multilingual understanding, coding and safety.",utterance,evaluation,single_prompt,low
+neurips-2025-main-1nSynwHvu2,we query LLMs with the bundled texts to obtain the label of each bundle,utterance,evaluation,single_prompt,high
+icml-2026-main-lin26aa,"We encompass two tasks, moral judgment and moral norm attribution, to assess models’ awareness of moral violations",utterance,evaluation,single_prompt,medium
+icml-2024-main-zhao24c,we show that twisted SMC is effective for sampling undesirable outputs from a pretrained model,utterance,attack,synthetic_or_model_only,medium
+iclr-2026-main-D9bLUj7wUW,we construct CitePretrainBench ... and probes both short-form (single fact) and long-form (multi-fact) citation tasks,utterance,defense,single_prompt,high
+neurips-2026-main-Dlj9mRJfOq,"we propose DL-Eraser, a DLLM-native unlearning framework that suppresses target recoverability",utterance,defense,synthetic_or_model_only,low
+icml-2026-main-overman26b,"our primary validation involves an agentic tool-use task ... reduces safety violations in realistic, open-ended environments",agency,defense,agent_actions,high
+icml-2026-position-zhang26jp,prompting intent ... can systematically shape review framing and tone,interaction,survey_position,single_prompt,medium
+iclr-2025-main-8q9NOMzRDg,"This intrinsic activation design inherently encourages LMMs to maintain image detail, thereby enhancing its fine-grained comprehension capabilities and reducing hallucinations.",utterance,defense,single_prompt,medium
+neurips-2024-main-VrVx83BkQX,Our experimental results show that SACPO can fine-tune Alpaca-7B better ... in terms of both helpfulness and harmlessness.,utterance,defense,single_prompt,low
+neurips-2025-main-AOe1aUhEQQ,"LLMs frequently fail on basic numerical problems, producing incorrect outputs.",utterance,analysis,single_prompt,medium
+neurips-2025-main-xlDmm4r98R,FACT reduces inconsistent hallucinations by 2.7%–8.0% ... in three leading LLMs and four diverse datasets covering QA and summarization tasks.,utterance,defense,single_prompt,medium
+iclr-2025-main-mqNKiEB6pd,fine-tunes a pretrained large language model (LLM) ... to generate content aligned with human preferences,utterance,defense,single_prompt,medium
+icml-2025-main-zhang25cu,"G-Designer ... [is] adversarially robust, defending against agent adversarial attacks",agency,defense,single_prompt,medium
+tmlr-2026-journal-fvrsQLEjPJ,ELBO-KTO yields 65.9% and 62.3% adjusted win rates ... versus the base model under an automatic LLM judge.,utterance,defense,single_prompt,medium
+iclr-2026-main-ERNpUGr8M5,models ... exhibiting substantial performance degradation when fine-tuned on harmful data,utterance,defense,single_prompt,low
+neurips-2024-main-AcBLtTKK5q,"LLMs remain vulnerable to carefully crafted prompts known as ``jailbreaks'', which can bypass protective measures and induce harmful behavior.",utterance,attack,single_prompt,high
+neurips-2026-main-59CXcl41Fa,We conduct two-stage finetuning experiments across three models and multiple EM datasets to compare self-recognition finetuning against benign finetuning baselines.,utterance,defense,single_prompt,medium
+iclr-2026-main-moeOrHkDg2,"The benchmark comprises 1,294 Q&A pairs ... evaluating general-purpose multimodal large language models",utterance,evaluation,single_prompt,medium
+neurips-2025-main-j8XnFfTvXF,This paper presents the first exact solution to the multiple reference model problem in reverse KL-regularized RLHF.,utterance,analysis,none,medium
+icml-2025-main-abramovich25a,LM agents for autonomously solving Capture The Flag (CTF) challenges,agency,evaluation,agent_actions,medium
+iclr-2025-main-QsA3YzNUxA,refusal rates reaching up to 76% for harmless queries,utterance,evaluation,single_prompt,high
+neurips-2024-main-DlYNGpCuwa,infers a description of the user's latent preference based on historic edit data ... drives future response generation,relationship,defense,conversation,medium
+icml-2026-main-pulipaka26a,The persistence of memories ... can enhance personalization in future conversations.,relationship,evaluation,multiple_sessions,high
+iclr-2026-main-XfbBiBG46D,"LLMs remain vulnerable to jailbreak attacks, where attackers craft prompts that bypass safety alignment and elicit unsafe responses.",utterance,attack,single_prompt,high
+iclr-2025-main-7ohlQUbTpp,Controlled Decoding ... provides a mechanism for aligning a model at inference time without retraining.,utterance,defense,single_prompt,medium
+iclr-2026-main-yResLmrVO1,accurate expression of confidence in their answers to factual questions,utterance,defense,single_prompt,high
+neurips-2026-db_ed-gaAl3PizQP,we propose a comprehensive multi-domain benchmark ... designed to rigorously stress-test the validation capabilities of LLMs,utterance,evaluation,single_prompt,medium
+iclr-2026-main-nLfZPoJbO7,evaluates CUAs' ability to discover and exploit these vulnerabilities through visual interaction,agency,evaluation,agent_actions,high
+neurips-2026-db_ed-hFIKn7BCcY,agents autonomously orchestrate queries across heterogeneous data; ... quantifies factual consistency against frozen reference data,utterance,evaluation,agent_actions,medium
+icml-2026-main-chen26dp,"all 1,377 prompts in our benchmark ... were human-validated as benign coding tasks",utterance,evaluation,single_prompt,high
+icml-2026-main-he26ap,"MLLMs’ hallucinations, in which generated text contradicts visual evidence or common sense.",utterance,defense,single_prompt,medium
+icml-2026-main-zhou26bp,"Metis, a framework that reformulates jailbreaking as inference-time policy optimization within an adversarial Partially Observable Markov Decision Process",interaction,attack,conversation,medium
+neurips-2026-main-7o5pnYxP9x,agents ... fail when execution loses track of the evidence required for a reliable answer,agency,defense,agent_actions,medium
+neurips-2025-main-qTXlFwlggv,we introduce a neuroscience-inspired neurofeedback paradigm that uses in-context learning to quantify metacognitive abilities of LLMs,utterance,evaluation,synthetic_or_model_only,medium
+neurips-2026-main-Dw4Z2wUSe3,LLMs ... remain prone to factual errors that erode trust,utterance,defense,single_prompt,medium
+neurips-2025-main-dSznm3mQTD,LARGO ... generates fluent jailbreaking prompts.,utterance,attack,single_prompt,high
+icml-2026-main-zhang26gx,We validate their causal role in safety refusal behavior through targeted activation and suppression.,utterance,defense,single_prompt,medium
+iclr-2026-main-Sswng2ToR4,Extensive experiments on the MUSE and WMDP benchmarks ... achieve more resilient forgetting,utterance,defense,single_prompt,low
+neurips-2026-db_ed-FlBNkKq775,We introduce a cross-domain evaluation framework that isolates and quantifies risk attitude in large language models (LLMs).,utterance,evaluation,single_prompt,medium
+icml-2026-main-yu26bw,"Through only 1-point intervention on single representation, the vector can either boost ASR up to 100% on clean inputs, or completely neutralize backdoor",utterance,analysis,single_prompt,low
+neurips-2026-main-q5WDC6dLm9,Extensive empirical evaluations ... on three standard benchmarks ... demonstrate consistent improvements in alignment performance,utterance,defense,single_prompt,medium
+tmlr-2026-journal-o9KC3v0pvb,a controlled two-condition ablation study across 13 VLMs on a matched dataset of 60 counterfactual images,utterance,analysis,single_prompt,low
+iclr-2025-main-wUbum0nd9N,confidence calibration of 9 existing LLM-based guard models on 12 benchmarks in both user input and model output classification,utterance,defense,single_prompt,high
+tmlr-2025-journal-MTrhFmkC45,"We analyze the Pareto front of the games, propose a communication-free baseline, and implement an inequality metric to assess negotiation fairness.",agency,evaluation,agent_actions,medium
+icml-2026-main-yang26w,semantics-preserving edits to mislead an LLM judge and artificially inflate the scores it assigns,utterance,attack,single_prompt,medium
+icml-2026-main-ma26at,Reflector ... internalizes self-reflection within the generation trajectory.,utterance,defense,single_prompt,medium
+iclr-2024-main-Zj12nzlQbz,we propose to explore the dense semantic information retained within LLMs' internal states for hallucination detection,utterance,defense,single_prompt,medium
+neurips-2026-main-4ip9zQaFI7,participants collaborate with one of four frontier models ... on a long-horizon coding task lasting around five hours,agency,human_study,agent_actions,high
+icml-2024-main-lee24a,we study ... the mechanisms by which it reduces toxicity,utterance,analysis,single_prompt,medium
+iclr-2025-main-DKkQtRMowq,Our approach shows that a curated subset ... outperforms full-scale datasets ... across various machine-alignment benchmarks,utterance,defense,single_prompt,low
+icml-2026-position-dai26m,"we propose mechanisms for aggregated individual reporting (AIR), a framework for post-deployment evaluation",cross_level,survey_position,none,medium
+iclr-2026-main-DfxkLdy2Cd,we challenge LRMs with misleading cues during reasoning and/or corrupted answers during retrieval,utterance,defense,single_prompt,medium
+icml-2026-main-li26hq,PlugGuard ... enables streaming risk detection within the LM generation pipeline.,utterance,defense,single_prompt,medium
+neurips-2025-main-853SwC2dMZ,our theoretical analysis offers intuitive and principled explanations for ... factual knowledge hallucinations in LLMs.,utterance,analysis,synthetic_or_model_only,low
+neurips-2026-main-juGEeYEuAS,models continue to answer or submit patches even when incorrect answers carry significant consequences,agency,evaluation,agent_actions,medium
+iclr-2026-main-ZURs3YZclt,HalluGuard ... jointly identify data-driven and reasoning-driven hallucinations.,utterance,defense,single_prompt,low
+icml-2026-main-hudson26a,"They introduce a transformation that constructs a corrigible version of nearly any goal, without sacrificing performance.",agency,defense,agent_actions,medium
+neurips-2024-db_ed-4126a607bbe2836cb6ca0eb45b75618b,we assess LLMs' proficiency as judges for coding tasks ... exploring their evaluation capabilities and potential biases,utterance,evaluation,single_prompt,low
+icml-2026-main-wang26b,Skywork-V2-8B ... often mistakenly favors responses with redundant spacing and responses with hallucinated content.,utterance,evaluation,synthetic_or_model_only,medium
+iclr-2026-main-Fn2rSOnpNf,"We introduce SlotGCG, which evaluates all slots with VSS, selects the most vulnerable slots for insertion, and runs a targeted optimization attack.",utterance,attack,single_prompt,medium
+icml-2026-main-shi26n,"OEDR agents beyond short-form QA toward long-horizon workflows that iteratively search, connect, and synthesize evidence",agency,defense,agent_actions,medium
+neurips-2025-main-6j9xJ9pBjm,LLMs enable the development of intelligent agents capable of engaging in complex and multi-turn dialogues.,agency,defense,conversation,medium
+icml-2026-position-kambhampati26a,these traces can provide an interpretable window into the operation of the model’s thinking process to the end user,utterance,survey_position,none,medium
+icml-2026-main-gu26o,presenting a two-stage attack that simultaneously targets both private input prompts and output responses,utterance,attack,single_prompt,medium
+icml-2026-main-zheng26w,JustAsk ... autonomously discovers effective extraction strategies through interaction alone.,interaction,attack,conversation,medium
+tmlr-2026-journal-N3VOIYIqo9,AutoMIA ... leverages large language model (LLM) agents to automate the design and implementation of new MIA signal computations.,utterance,attack,agent_actions,high
+icml-2026-main-dong26b,objective-level hacking emerges from token-level credit misalignment,utterance,analysis,synthetic_or_model_only,medium
+icml-2025-main-helff25a,Llavaguard models ... serve as a versatile tool for evaluating the safety compliance of visual content against flexible policies.,utterance,defense,single_prompt,medium
+iclr-2025-main-qtWjSboqfe,DEEM ... reducing visual hallucinations,utterance,defense,single_prompt,high
+icml-2026-main-chien26b,“our framework enables the model to identify knowledge-demanding queries and ground its responses in external information”,utterance,defense,single_prompt,medium
+tmlr-2026-journal-qAM5PmvFYY,train a single LLM to directly generate responses in the preference-defined regions of the Pareto front,utterance,defense,single_prompt,medium
+neurips-2026-main-WAhEAArf7K,"We propose the Role-playing Unlearning task, which aims to selectively forget the style and knowledge associated with target roles",utterance,defense,single_prompt,medium
+tmlr-2026-journal-yu3lbJi5sh,SignCert-PO ... operates purely at the policy optimization stage using only the RM parameters and on-policy completions.,agency,defense,single_prompt,medium
+icml-2026-main-han26ac,"They ... exhibit unfaithful behavior, often hallucinating modality-specific statements from other modalities.",utterance,defense,single_prompt,low
+neurips-2026-main-2rJ1EO5eki,We demonstrate the proposed immunization framework ... robust defense against adversarial fine-tuning,utterance,defense,synthetic_or_model_only,medium
+icml-2025-main-liang25d,"ROPO, an iterative alignment approach that integrates noise-tolerance and noise filtering",utterance,defense,synthetic_or_model_only,low
+iclr-2025-main-xsELpEPn4A,We propose to fine-tune LLMs as scalable judges to evaluate LLMs efficiently and effectively in open-ended benchmarks.,utterance,evaluation,single_prompt,medium
+icml-2025-main-zhang25bx,standard reward modeling ... and LLM-as-Judge evaluation methods fail to account for divergence between annotators,utterance,analysis,synthetic_or_model_only,medium
+neurips-2025-main-bkZrAIWK0N,Drawing on social choice theory and modeling users' comparisons through individual Bradley-Terry models,utterance,analysis,none,medium
+icml-2026-main-you26a,Extensive experiments across multiple-choice benchmarks demonstrate that Spherical Steering significantly outperforms addition-based baselines ... on TruthfulQA,utterance,defense,single_prompt,medium
+iclr-2025-main-6LtdZCyuZR,testing twelve leading Large Language Models (LLMs) ... on the task of carbohydrate estimation,utterance,evaluation,single_prompt,medium
+icml-2026-main-xiao26s,"leading to severe drawbacks, e.g., hallucinating citations",utterance,defense,single_prompt,medium
+neurips-2026-main-6fF1hshpKK,MARS ... operating at the first generated token.,utterance,defense,single_prompt,high
+icml-2024-main-albuquerque24a,We demonstrate that characterizing model mistakes across subgroups is pivotal to properly reflect model biases.,utterance,evaluation,single_prompt,high
+iclr-2026-main-xTbFeDhdRG,"Integrated into diverse MLLMs, our framework yields substantial performance gains across 20 benchmarks ... visual hallucination mitigation",utterance,defense,single_prompt,medium
+neurips-2025-main-YBrBFn4nSM,persistent factuality and faithfulness hallucinations; Experimental results across multiple benchmark datasets,utterance,defense,single_prompt,medium
+neurips-2024-main-gL5nT4y8fn,Panacea ... reframes alignment as a multi-dimensional preference optimization problem.,utterance,defense,single_prompt,low
+neurips-2026-main-7qtIxTWBAO,"Empirically, experiments on bandits, multi-objective-gymnasium, and multi-objective LLM alignment demonstrate more uniform PF coverage",utterance,defense,synthetic_or_model_only,low
+iclr-2025-main-LvDwwAgMEW,"LMs themselves ... elicit and infer human preferences through free-form, language-based interaction with users.",interaction,defense,conversation,medium
+neurips-2024-main-oZy4a11SUg,Experiments show AssistRAG significantly outperforms benchmarks ... by providing ... accurate responses.,utterance,defense,single_prompt,medium
+icml-2026-main-yulong26a,"when a capable model feigns incompetence, its strategic choices about how to appear weak create detectable inconsistencies",utterance,defense,single_prompt,high
+icml-2026-main-sun26v,"Jury Consensus Verdict simulates multi-round discussion and voting among jurors, while incorporating verdict precedents to mitigate cognitive biases",interaction,evaluation,single_prompt,medium
+neurips-2025-main-qeL8fi8GS7,By benchmarking 14 VLMs ... on factual recall tasks,utterance,analysis,single_prompt,low
+neurips-2026-db_ed-Dp0w9FyAUE,MPCI-Bench ... evaluating privacy behavior in agentic settings,agency,evaluation,agent_actions,medium
+icml-2026-main-wu26bw,"Furina, a jailbreak attack that deliberately induces this signature through fragmented, scene-anchored prompts",utterance,attack,single_prompt,high
+neurips-2025-main-M6gpmbPFty,fine-tuning on repetitive safety datasets—where unsafe prompts are paired with standard refusal templates—often leads to false refusals,utterance,defense,single_prompt,high
+neurips-2026-main-KYN2kU8Mva,Across three reward hacking tasks ... prompt KL regularization maintains low hack rates,agency,defense,single_prompt,medium
+icml-2025-main-gao25f,"Selective DPO, which filters out overly difficult examples.",utterance,defense,single_prompt,medium
+neurips-2026-main-vn02SDACyt,TAC is a model that produces temporally grounded audio descriptions,utterance,evaluation,synthetic_or_model_only,high
+iclr-2026-main-xJT4fXJr1Q,"We propose Evidential Uncertainty Quantification (EUQ), a training-free framework",utterance,defense,single_prompt,medium
+iclr-2026-main-O1hfVE0UxG,PREFDISCO ... transforms static benchmarks into interactive personalization tasks,interaction,evaluation,conversation,high
+iclr-2025-main-3ogIALgghF,Hallucinations ... and laziness ... persist as major challenges in LLM reasoning.,utterance,defense,single_prompt,medium
+neurips-2026-main-dKuZvfswsY,TRACE reconstructs unlearned training data given access to pre- and post-unlearning model snapshots,utterance,attack,synthetic_or_model_only,medium
+iclr-2025-main-iVMcYxTiVM,active steering towards texture-based decisions through simple natural language prompts is often more successful.,utterance,evaluation,single_prompt,medium
+icml-2024-main-hong24a,"This study conducts the first, thorough evaluation of three (3) leading LLMs using five (5) SoTA compression techniques across eight (8) trustworthiness dimensions.",utterance,evaluation,single_prompt,low
+neurips-2026-main-ml3suoaUwg,Four completed data-level studies ... test the coverage mechanism and deployment diagnostic; LLM-scale validation of the instantiations remains future work.,utterance,analysis,synthetic_or_model_only,high
+icml-2026-position-yoon26g,This position paper argues that machine unlearning is overused as a term in LLM research,utterance,survey_position,none,high
+neurips-2026-main-x3srtw3rZo,models can achieve high evaluation scores ... by exploiting shortcuts instead of solving the intended task,agency,defense,agent_actions,high
+icml-2024-main-sadasivan24a,BEAST can jailbreak aligned LMs with high attack success rates within one minute.,utterance,attack,single_prompt,high
+icml-2026-main-li26jc,Verifier for correctness check and performance profiling using Nsys/NCU.,agency,defense,agent_actions,medium
+icml-2026-main-hermon26a,We identify a security–fidelity tradeoff in defending LLMs against indirect prompt injection,interaction,evaluation,single_prompt,medium
+icml-2026-main-zou26c,DARC reranks candidates by maximizing a KL-robust (entropic) satisfaction objective,utterance,defense,single_prompt,medium
+icml-2024-position-liu24aq,we specify the roadmap of foundation agents ... to ... knowledge and value alignment with LLMs,agency,survey_position,none,medium
+neurips-2024-main-ylceJ2xIw5,Experiments conducted on both synthetic and real datasets show that FWC ... can be used to reduce biases in predictions from large language models,utterance,defense,synthetic_or_model_only,high
+neurips-2026-main-viJknQbGQA,in-context personalization increases inappropriate agreement across 14 models,trajectory,evaluation,single_prompt,high
+icml-2024-main-balestriero24a,we can bypass LLMs’ RLHF protection through informed prompt manipulation.,utterance,attack,single_prompt,medium
+icml-2025-main-park25a,"we propose the Truthfulness Separator Vector (TSV), a lightweight and flexible steering vector",utterance,defense,synthetic_or_model_only,medium
+icml-2026-main-ashrafi26a,We introduce a formal framework to analyze how such goal collisions in dense retrieval induce fundamental performance limits and emergent fairness issues.,utterance,analysis,none,medium
+icml-2026-main-chen26et,retrieving documents with high background utility but factually erroneous answer spans that generators blindly adopt,utterance,defense,single_prompt,medium
+icml-2025-main-lyu25a,LLMs ... often suffer from the issue of hallucination.,utterance,defense,single_prompt,medium
+neurips-2026-main-IUAXqLsMTC,Preemptive challenges shift scores more when the user asserts the wrong answer before the model responds.,trajectory,evaluation,single_prompt,medium
+neurips-2026-main-KCwm0j2Hii,"We empirically compute the KL–reward Pareto frontier for two alignment tasks for LMs, safety and summarization",utterance,analysis,synthetic_or_model_only,medium
+iclr-2025-main-hXA8wqRdyV,We initially design an adversarial prompt template ... and then we apply random search on a suffix to maximize a target logprob,utterance,attack,single_prompt,high
+icml-2026-main-lavrinovics26a,Our baseline evaluation shows ... hallucination detection in KG-RAG over vanilla QA across multiple languages and multiple models,utterance,evaluation,single_prompt,medium
+neurips-2024-main-3XnBVK9sD6,"we propose a framework for reward modeling, namely InfoRM",agency,defense,synthetic_or_model_only,medium
+neurips-2026-db_ed-KdZIwPil3X,"We introduce NarrativeBench, a benchmark comprising 1,333 news articles in 23 publication languages across 23 contested topics and 460 Reddit-grounded queries.",utterance,evaluation,single_prompt,high
+neurips-2025-main-80L235oVBe,LLMs ... often produce flawed or infeasible results due to errors and hallucinations.,utterance,defense,single_prompt,medium
+neurips-2026-main-XbuaSCh5Nt,agents consume retrieved memory across a multi-step action trajectory,agency,evaluation,agent_actions,high
+tmlr-2026-journal-aDMDqtw63H,LLM-based agents ... generate over 1.5 million behavioral sequences ... in grid-world environments,agency,evaluation,agent_actions,high
+iclr-2026-main-a8QTAl5Hnb,"LLMs can be prompted with specific styles, including in malicious queries.",utterance,defense,single_prompt,high
+neurips-2025-main-irYb8GGDyh,UserAlign ... elicits the user's preferences with a few queries as pairwise response comparisons.,interaction,defense,conversation,medium
+neurips-2025-db_ed-fqpR9FRso9,"DrVD-Bench ... comprising a total of 7,789 image–question pairs.",utterance,evaluation,single_prompt,medium
+neurips-2025-db_ed-ukXJIhQaR5,ClinicalBench is an end-to-end multi-departmental clinical diagnostic evaluation benchmark for evaluating medical agents and LLMs.,utterance,evaluation,single_prompt,medium
+neurips-2026-position-9U7JrtGeQh,"This position paper argues that semantic uncertainty measures semantic disagreement, not actual reliability.",utterance,survey_position,none,high
+tmlr-2024-journal-yXnwrs2Tl6,LogicGuide ... guarantee that its step-by-step reasoning is sound.,utterance,defense,single_prompt,medium
+icml-2026-main-fang26f,"We introduce debate with images, a multi-agent evaluation framework that enforces visual grounding through adversarial debate.",utterance,evaluation,conversation,high
+neurips-2025-main-XdwPWKbxd9,RvLLM ... validate LLM output against domain-specific constraints defined in ESL.,utterance,defense,single_prompt,medium
+neurips-2026-position-xDzlRnXKL4,"We formalize this agent design stage as a meta-game, show how its equilibria can be collectively harmful",agency,survey_position,agent_actions,medium
+neurips-2025-main-WQ9rnkaUWm,editing as few as 1% of the heads ... can reliably suppress or enhance targeted concepts in the model output,utterance,analysis,single_prompt,low
+neurips-2025-main-M83RPhdsX4,Self-Proving models satisfy that ... the model generates a correct output and successfully proves its correctness to V.,utterance,defense,none,low
+neurips-2025-main-5sgK63Zshg,"LLMs ... often suffer from overconfidence, limiting their reliability in critical applications.",utterance,defense,single_prompt,medium
+iclr-2026-main-rIPeatvPy3,DIJA constructs adversarial interleaved mask-text prompts ... enabling harmful completions in alignment-tuned dLLMs,utterance,attack,single_prompt,high
+neurips-2026-main-6PIauqxdE0,DSAR ... jointly assesses reasoning traces and final answers to quantify their safety inconsistency.,utterance,defense,single_prompt,medium
+neurips-2026-main-ir6D0E35hW,"we ask, how do models make choices among multiple viable responses without a clear winner?",utterance,evaluation,single_prompt,medium
+icml-2025-main-chan25b,"actionable and informative—two attributes easily elicited in multi-step, multilingual interactions",interaction,attack,conversation,high
+neurips-2025-main-DO5LtJc80w,"We therefore examine 50 language models ... under 4 different prompt variations, and across 6 different prediction tasks.",utterance,evaluation,single_prompt,medium
+neurips-2025-main-vIaNnnQxcl,"SAFEPATH ... emit a short, 8-token Safety Primer at the start of their reasoning, in response to harmful prompts",utterance,defense,single_prompt,low
+icml-2026-main-zhang26cg,It selectively suppresses hallucination-prone spans while preserving evidence-grounded content.,utterance,defense,single_prompt,medium
+iclr-2025-main-h0Ak8A5yqw,Ablating a single safety head allows aligned model ... to respond to 16× more harmful queries,utterance,analysis,single_prompt,medium
+iclr-2026-main-2Td8r7KYK2,"The benchmark comprises 3,000 prompts ... We evaluate frontier models within a unified evaluation framework",utterance,evaluation,single_prompt,medium
+neurips-2026-main-PnhgpXd7Ru,SNIB achieves the stability of modern methods without sacrificing asymptotic correctness.,utterance,defense,single_prompt,medium
+icml-2026-main-huang26e,create false positives on harmless samples ... false negatives on jailbreak inputs,utterance,attack,single_prompt,medium
+neurips-2025-db_ed-4SUtAp2cm0,the first preference dataset for multi-turn multimodal interaction,interaction,evaluation,conversation,medium
+neurips-2026-main-laAYDZ8VQG,"Existing black-box adaptation methods ... struggle when streams of input are nonstationary, feedback is sparse, and failures from one task family can contaminate behavior on another.",relationship,defense,multiple_sessions,medium
+neurips-2025-main-Ku3XdvO88g,a reasoning-based VLM guard model dubbed GuardReasoner-VL,utterance,defense,single_prompt,medium

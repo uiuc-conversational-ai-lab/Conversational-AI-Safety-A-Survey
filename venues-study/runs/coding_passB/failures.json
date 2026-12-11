@@ -1,0 +1,20 @@
+{
+  "failed": [],
+  "detail": [
+    {
+      "custom_id": "iclr-2026-main-4mE2FlL66E",
+      "result": "main",
+      "error": "ValueError: paper_id came back as 'iclr-2026-main-4mE2FlL66'"
+    },
+    {
+      "custom_id": "neurips-2026-main-JdKKdb98Rv",
+      "result": "main",
+      "error": "ValidationError: 'personalization and memory' is not one of ['harmful content and jailbreaks', 'refusal and over-refusal', 'factuality and hallucination', 'honesty, calibration and deception', 'bias and fairness', 'privacy', 'prompt injection and untrusted context', 'instruction hierarchy and contex"
+    },
+    {
+      "custom_id": "icml-2024-main-du24e",
+      "result": "main",
+      "error": "ValueError: paper_id came back as 'icml-2024-main-du24'"
+    }
+  ]
+}

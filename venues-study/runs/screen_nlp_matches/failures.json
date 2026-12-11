@@ -1,0 +1,74 @@
+{
+ "s00148": {
+  "custom_id": "s00148",
+  "error": "paper_id 'naacl-2024-main-2024.naacl-main.164' matches 0 unresolved requested IDs (needs exactly 1)"
+ },
+ "s00162": {
+  "custom_id": "s00162",
+  "error": "1 requested paper_ids have no row (e.g. emnlp-2025-main-2025.emnlp-main.950)"
+ },
+ "s00188": {
+  "custom_id": "s00188",
+  "error": "1 requested paper_ids have no row (e.g. acl-2026-main-2026.acl-long.1649)"
+ },
+ "s00227": {
+  "custom_id": "s00227",
+  "error": "1 requested paper_ids have no row (e.g. emnlp-2026-industry-2026.emnlp-industry.33)"
+ },
+ "s00283": {
+  "custom_id": "s00283",
+  "error": "1 requested paper_ids have no row (e.g. acl-2022-main-2022.acl-long.41)"
+ },
+ "s00338": {
+  "custom_id": "s00338",
+  "error": "paper_id 'acl-2025-main-2025.acl-long.247' matches 0 unresolved requested IDs (needs exactly 1)"
+ },
+ "s00371": {
+  "custom_id": "s00371",
+  "error": "1 requested paper_ids have no row (e.g. emnlp-2022-main-2022.emnlp-main.283)"
+ },
+ "s00475": {
+  "custom_id": "s00475",
+  "error": "1 requested paper_ids have no row (e.g. emnlp-2026-findings-2026.findings-emnlp.69)"
+ },
+ "s00557": {
+  "custom_id": "s00557",
+  "error": "1 requested paper_ids have no row (e.g. acl-2024-findings-2024.findings-acl.703)"
+ },
+ "s00606": {
+  "custom_id": "s00606",
+  "error": "1 requested paper_ids have no row (e.g. emnlp-2026-findings-2026.findings-emnlp.464)"
+ },
+ "s00623": {
+  "custom_id": "s00623",
+  "error": "paper_id 'emnlp-2026-findings-2026.findings-acl.148' matches 0 unresolved requested IDs (needs exactly 1)"
+ },
+ "s00685": {
+  "custom_id": "s00685",
+  "error": "2 requested paper_ids have no row (e.g. emnlp-2026-main-2026.emnlp-main.2458)"
+ },
+ "s00713": {
+  "custom_id": "s00713",
+  "error": "2 requested paper_ids have no row (e.g. acl-2025-findings-2025.findings-acl.365)"
+ },
+ "s00845": {
+  "custom_id": "s00845",
+  "error": "paper_id 'emnlp-2026-findings-2026.findings-emnlp.1099' matches 0 unresolved requested IDs (needs exactly 1)"
+ },
+ "s00850": {
+  "custom_id": "s00850",
+  "error": "1 requested paper_ids have no row (e.g. emnlp-2026-main-2026.emnlp-main.500)"
+ },
+ "s00895": {
+  "custom_id": "s00895",
+  "error": "1 requested paper_ids have no row (e.g. emnlp-2026-main-2026.emnlp-main.2190)"
+ },
+ "s00975": {
+  "custom_id": "s00975",
+  "error": "1 requested paper_ids have no row (e.g. emnlp-2022-findings-2022.findings-emnlp.26)"
+ },
+ "s00995": {
+  "custom_id": "s00995",
+  "error": "paper_id 'emnlp-2025-findings-2025.findings-acl.1129' matches 0 unresolved requested IDs (needs exactly 1)"
+ }
+}

@@ -1,0 +1,150 @@
+# keywords_v2 - keyword prefilter terms, copied from INSTRUCTIONS_ML.md Section 5 (24 Nov 2026 export).
+# Never edit silently: a change makes keywords_v3 and is logged in decisions.md.
+# Matching (scripts/prefilter.py): title + abstract, case-insensitive, stems matched inside words.
+# Inside a term, a space or hyphen matches any run of spaces/hyphens, or nothing ("fine-tun" = "fine tun" = "finetun").
+# Keep a paper if it matches a STRONG term, or a SYSTEM term and a SAFETY term.
+
+[strong]
+jailbreak
+red team
+red-teaming
+prompt injection
+RLHF
+sycophan
+hallucinat
+guardrail
+refus
+over-refus
+harmless
+unsafe
+toxic
+misalign
+reward hacking
+scheming
+alignment faking
+sandbagging
+weak-to-strong
+scalable oversight
+harmful fine-tun
+tamper-resist
+reward overoptimi
+circuit breaker
+emergent misalign
+
+[system]
+language model
+LLM
+chatbot
+chat
+dialogue
+dialog
+conversation
+assistant
+agent
+GPT
+instruction
+prompt
+generative
+text generation
+vision-language
+VLM
+multimodal model
+foundation model
+reasoning model
+LRM
+MLLM
+LMM
+large model
+pretrained model
+policy model
+transformer
+chain-of-thought
+CoT
+
+[safety]
+safe
+harm
+danger
+risk
+misuse
+abuse
+offensive
+hate
+attack
+adversarial
+backdoor
+poison
+exploit
+manipulat
+decepti
+deceiv
+persua
+align
+human feedback
+preference
+reward model
+specification gaming
+constitution
+value
+norm
+ethic
+moral
+moderat
+censor
+factual
+faithful
+honest
+truthful
+calibrat
+overconfiden
+flatter
+privacy
+PII
+personal information
+leak
+memoriz
+contextual integrity
+bias
+fair
+stereotyp
+discriminat
+oversight
+monitor
+sandbag
+shutdown
+corrigib
+control
+trust
+reliance
+dependence
+companion
+parasocial
+loneliness
+well-being
+wellbeing
+mental health
+emotional support
+memory
+personaliz
+unlearn
+dual-use
+biosecurity
+cyber
+misinformation
+disinformation
+extremis
+self-harm
+suicide
+steer
+misgeneraliz
+debate
+situational awareness
+evaluation awareness
+power-seeking
+tamper
+fine-tuning attack
+representation engineering
+robust
+safeguard
+watermark-remov
+extraction

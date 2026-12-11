@@ -1,0 +1,6 @@
+level,n,of,share_pct,lo,hi,family
+agency,123,977,12.6,10.7,14.8,nlp
+interaction,104,977,10.6,8.9,12.7,nlp
+relationship,29,977,3.0,2.1,4.2,nlp
+trajectory,68,977,7.0,5.5,8.7,nlp
+utterance,653,977,66.8,63.8,69.7,nlp

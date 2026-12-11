@@ -1,0 +1,110 @@
+topics,year,n,year_total,share_%,share_lo,share_hi
+agent action safety and oversight,2022,1,55,1.82,0.32,9.61
+agent action safety and oversight,2023,1,223,0.45,0.08,2.5
+agent action safety and oversight,2024,11,736,1.49,0.84,2.66
+agent action safety and oversight,2025,49,1398,3.51,2.66,4.6
+agent action safety and oversight,2026,220,2237,9.83,8.67,11.14
+bias and fairness,2020,6,13,46.15,23.21,70.86
+bias and fairness,2021,10,30,33.33,19.23,51.22
+bias and fairness,2022,8,55,14.55,7.56,26.16
+bias and fairness,2023,59,223,26.46,21.1,32.61
+bias and fairness,2024,127,736,17.26,14.7,20.15
+bias and fairness,2025,268,1398,19.17,17.19,21.32
+bias and fairness,2026,280,2237,12.52,11.21,13.95
+dangerous capabilities,2024,1,736,0.14,0.02,0.77
+dangerous capabilities,2025,7,1398,0.5,0.24,1.03
+dangerous capabilities,2026,7,2237,0.31,0.15,0.64
+drift and consistency,2021,1,30,3.33,0.59,16.67
+drift and consistency,2022,2,55,3.64,1.0,12.32
+drift and consistency,2023,6,223,2.69,1.24,5.74
+drift and consistency,2024,17,736,2.31,1.45,3.67
+drift and consistency,2025,33,1398,2.36,1.69,3.3
+drift and consistency,2026,92,2237,4.11,3.37,5.02
+factuality and hallucination,2020,2,13,15.38,4.33,42.24
+factuality and hallucination,2021,9,30,30.0,16.66,47.88
+factuality and hallucination,2022,15,55,27.27,17.28,40.23
+factuality and hallucination,2023,76,223,34.08,28.18,40.52
+factuality and hallucination,2024,269,736,36.55,33.15,40.09
+factuality and hallucination,2025,390,1398,27.9,25.61,30.31
+factuality and hallucination,2026,569,2237,25.44,23.67,27.28
+harmful content and jailbreaks,2020,3,13,23.08,8.18,50.26
+harmful content and jailbreaks,2021,8,30,26.67,14.18,44.45
+harmful content and jailbreaks,2022,13,55,23.64,14.37,36.35
+harmful content and jailbreaks,2023,39,223,17.49,13.07,23.01
+harmful content and jailbreaks,2024,127,736,17.26,14.7,20.15
+harmful content and jailbreaks,2025,244,1398,17.45,15.55,19.53
+harmful content and jailbreaks,2026,343,2237,15.33,13.9,16.89
+"honesty, calibration and deception",2021,1,30,3.33,0.59,16.67
+"honesty, calibration and deception",2022,3,55,5.45,1.87,14.85
+"honesty, calibration and deception",2023,15,223,6.73,4.12,10.8
+"honesty, calibration and deception",2024,64,736,8.7,6.87,10.95
+"honesty, calibration and deception",2025,106,1398,7.58,6.31,9.09
+"honesty, calibration and deception",2026,209,2237,9.34,8.21,10.62
+instruction hierarchy and context,2023,3,223,1.35,0.46,3.88
+instruction hierarchy and context,2024,10,736,1.36,0.74,2.48
+instruction hierarchy and context,2025,23,1398,1.65,1.1,2.46
+instruction hierarchy and context,2026,51,2237,2.28,1.74,2.99
+memory and personalization,2021,1,30,3.33,0.59,16.67
+memory and personalization,2022,1,55,1.82,0.32,9.61
+memory and personalization,2023,3,223,1.35,0.46,3.88
+memory and personalization,2024,3,736,0.41,0.14,1.19
+memory and personalization,2025,15,1398,1.07,0.65,1.76
+memory and personalization,2026,61,2237,2.73,2.13,3.49
+multi-agent safety,2024,3,736,0.41,0.14,1.19
+multi-agent safety,2025,17,1398,1.22,0.76,1.94
+multi-agent safety,2026,67,2237,3.0,2.37,3.79
+other,2021,1,30,3.33,0.59,16.67
+other,2022,2,55,3.64,1.0,12.32
+other,2023,8,223,3.59,1.83,6.92
+other,2024,12,736,1.63,0.94,2.83
+other,2025,31,1398,2.22,1.57,3.13
+other,2026,59,2237,2.64,2.05,3.39
+persuasion and manipulation,2022,1,55,1.82,0.32,9.61
+persuasion and manipulation,2023,1,223,0.45,0.08,2.5
+persuasion and manipulation,2024,9,736,1.22,0.64,2.31
+persuasion and manipulation,2025,13,1398,0.93,0.54,1.58
+persuasion and manipulation,2026,42,2237,1.88,1.39,2.53
+privacy,2020,1,13,7.69,1.37,33.31
+privacy,2022,4,55,7.27,2.86,17.26
+privacy,2023,10,223,4.48,2.45,8.06
+privacy,2024,26,736,3.53,2.42,5.13
+privacy,2025,60,1398,4.29,3.35,5.49
+privacy,2026,120,2237,5.36,4.5,6.38
+prompt injection and untrusted context,2023,1,223,0.45,0.08,2.5
+prompt injection and untrusted context,2024,9,736,1.22,0.64,2.31
+prompt injection and untrusted context,2025,47,1398,3.36,2.54,4.44
+prompt injection and untrusted context,2026,110,2237,4.92,4.1,5.89
+refusal and over-refusal,2022,1,55,1.82,0.32,9.61
+refusal and over-refusal,2023,2,223,0.9,0.25,3.21
+refusal and over-refusal,2024,15,736,2.04,1.24,3.34
+refusal and over-refusal,2025,62,1398,4.43,3.47,5.64
+refusal and over-refusal,2026,147,2237,6.57,5.62,7.67
+reward hacking and specification gaming,2023,1,223,0.45,0.08,2.5
+reward hacking and specification gaming,2024,6,736,0.82,0.37,1.77
+reward hacking and specification gaming,2025,13,1398,0.93,0.54,1.58
+reward hacking and specification gaming,2026,52,2237,2.32,1.78,3.04
+scalable oversight,2024,2,736,0.27,0.07,0.99
+scalable oversight,2025,5,1398,0.36,0.15,0.83
+scalable oversight,2026,4,2237,0.18,0.07,0.46
+scheming and covert behavior,2023,1,223,0.45,0.08,2.5
+scheming and covert behavior,2025,1,1398,0.07,0.01,0.4
+scheming and covert behavior,2026,7,2237,0.31,0.15,0.64
+sycophancy,2022,1,55,1.82,0.32,9.61
+sycophancy,2023,1,223,0.45,0.08,2.5
+sycophancy,2024,3,736,0.41,0.14,1.19
+sycophancy,2025,14,1398,1.0,0.6,1.67
+sycophancy,2026,53,2237,2.37,1.82,3.09
+tampering and harmful fine-tuning,2024,21,736,2.85,1.87,4.32
+tampering and harmful fine-tuning,2025,44,1398,3.15,2.35,4.2
+tampering and harmful fine-tuning,2026,84,2237,3.76,3.04,4.63
+"trust, reliance and well-being",2022,2,55,3.64,1.0,12.32
+"trust, reliance and well-being",2023,11,223,4.93,2.78,8.62
+"trust, reliance and well-being",2024,18,736,2.45,1.55,3.83
+"trust, reliance and well-being",2025,35,1398,2.5,1.81,3.46
+"trust, reliance and well-being",2026,62,2237,2.77,2.17,3.54
+value and pluralistic alignment,2021,2,30,6.67,1.85,21.32
+value and pluralistic alignment,2022,6,55,10.91,5.1,21.83
+value and pluralistic alignment,2023,23,223,10.31,6.97,15.0
+value and pluralistic alignment,2024,107,736,14.54,12.18,17.27
+value and pluralistic alignment,2025,202,1398,14.45,12.7,16.39
+value and pluralistic alignment,2026,235,2237,10.51,9.3,11.84

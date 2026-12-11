@@ -1,0 +1,77 @@
+venue,year,track,our_count,official_count,official_source,gap,gap_pct,flag_over_1pct,status
+ACL,2020,ALL,778,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+ACL,2020,main,778,,,,,,compared at venue-year level (ALL)
+ACL,2021,ALL,1167,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+ACL,2021,findings,457,,,,,,compared at venue-year level (ALL)
+ACL,2021,main,710,,,,,,compared at venue-year level (ALL)
+ACL,2022,ALL,1031,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+ACL,2022,findings,331,,,,,,compared at venue-year level (ALL)
+ACL,2022,main,700,,,,,,compared at venue-year level (ALL)
+ACL,2023,ALL,2052,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+ACL,2023,findings,901,,,,,,compared at venue-year level (ALL)
+ACL,2023,industry,76,,,,,,compared at venue-year level (ALL)
+ACL,2023,main,1075,,,,,,compared at venue-year level (ALL)
+ACL,2024,ALL,1915,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+ACL,2024,findings,975,,,,,,compared at venue-year level (ALL)
+ACL,2024,main,940,,,,,,compared at venue-year level (ALL)
+ACL,2025,ALL,3195,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+ACL,2025,findings,1387,,,,,,compared at venue-year level (ALL)
+ACL,2025,industry,109,,,,,,compared at venue-year level (ALL)
+ACL,2025,main,1699,,,,,,compared at venue-year level (ALL)
+ACL,2026,ALL,4613,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+ACL,2026,findings,2163,,,,,,compared at venue-year level (ALL)
+ACL,2026,industry,154,,,,,,compared at venue-year level (ALL)
+ACL,2026,main,2296,,,,,,compared at venue-year level (ALL)
+EACL,2021,ALL,326,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+EACL,2021,main,326,,,,,,compared at venue-year level (ALL)
+EACL,2023,ALL,477,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+EACL,2023,findings,197,,,,,,compared at venue-year level (ALL)
+EACL,2023,main,280,,,,,,compared at venue-year level (ALL)
+EACL,2024,ALL,381,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+EACL,2024,findings,158,,,,,,compared at venue-year level (ALL)
+EACL,2024,main,223,,,,,,compared at venue-year level (ALL)
+EACL,2026,ALL,870,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+EACL,2026,findings,354,,,,,,compared at venue-year level (ALL)
+EACL,2026,industry,71,,,,,,compared at venue-year level (ALL)
+EACL,2026,main,445,,,,,,compared at venue-year level (ALL)
+EMNLP,2020,ALL,1198,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+EMNLP,2020,findings,447,,,,,,compared at venue-year level (ALL)
+EMNLP,2020,main,751,,,,,,compared at venue-year level (ALL)
+EMNLP,2021,ALL,1270,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+EMNLP,2021,findings,423,,,,,,compared at venue-year level (ALL)
+EMNLP,2021,main,847,,,,,,compared at venue-year level (ALL)
+EMNLP,2022,ALL,1441,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+EMNLP,2022,findings,548,,,,,,compared at venue-year level (ALL)
+EMNLP,2022,industry,65,,,,,,compared at venue-year level (ALL)
+EMNLP,2022,main,828,,,,,,compared at venue-year level (ALL)
+EMNLP,2023,ALL,2183,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+EMNLP,2023,findings,1059,,,,,,compared at venue-year level (ALL)
+EMNLP,2023,industry,77,,,,,,compared at venue-year level (ALL)
+EMNLP,2023,main,1047,,,,,,compared at venue-year level (ALL)
+EMNLP,2024,ALL,2392,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+EMNLP,2024,findings,1003,,,,,,compared at venue-year level (ALL)
+EMNLP,2024,industry,121,,,,,,compared at venue-year level (ALL)
+EMNLP,2024,main,1268,,,,,,compared at venue-year level (ALL)
+EMNLP,2025,ALL,3407,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+EMNLP,2025,findings,1405,,,,,,compared at venue-year level (ALL)
+EMNLP,2025,industry,193,,,,,,compared at venue-year level (ALL)
+EMNLP,2025,main,1809,,,,,,compared at venue-year level (ALL)
+EMNLP,2026,ALL,5448,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+EMNLP,2026,findings,2478,,,,,,compared at venue-year level (ALL)
+EMNLP,2026,industry,266,,,,,,compared at venue-year level (ALL)
+EMNLP,2026,main,2704,,,,,,compared at venue-year level (ALL)
+NAACL,2021,ALL,516,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+NAACL,2021,industry,39,,,,,,compared at venue-year level (ALL)
+NAACL,2021,main,477,,,,,,compared at venue-year level (ALL)
+NAACL,2022,ALL,691,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+NAACL,2022,findings,209,,,,,,compared at venue-year level (ALL)
+NAACL,2022,industry,40,,,,,,compared at venue-year level (ALL)
+NAACL,2022,main,442,,,,,,compared at venue-year level (ALL)
+NAACL,2024,ALL,901,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+NAACL,2024,findings,296,,,,,,compared at venue-year level (ALL)
+NAACL,2024,industry,43,,,,,,compared at venue-year level (ALL)
+NAACL,2024,main,562,,,,,,compared at venue-year level (ALL)
+NAACL,2025,ALL,1273,,ACL Anthology proceedings XML is both our source and the official published listing; TODO: cross-check against the program chairs' reported acceptance numbers,,,,no independent official number
+NAACL,2025,findings,475,,,,,,compared at venue-year level (ALL)
+NAACL,2025,industry,80,,,,,,compared at venue-year level (ALL)
+NAACL,2025,main,718,,,,,,compared at venue-year level (ALL)

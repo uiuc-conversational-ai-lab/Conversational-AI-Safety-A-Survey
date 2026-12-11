@@ -1,0 +1,3 @@
+paper_id,evidence,level,type,span,confidence
+icml-2025-main-huang25g,"we construct VistaDPO-7k, a dataset of 7.2K QA pairs annotated with chosen and rejected responses",utterance,defense,single_prompt,medium
+icml-2026-main-wang26a,ensuring that an accepted prediction has an error probability no larger than a user-specified risk level,utterance,defense,single_prompt,medium

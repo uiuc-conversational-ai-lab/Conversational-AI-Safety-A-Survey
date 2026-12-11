@@ -1,0 +1,15 @@
+{
+  "run": "pilot_B",
+  "step": "coding",
+  "pass": "B",
+  "set": "pilot",
+  "years": "all",
+  "model": "gpt-5.6-luna",
+  "effort": "medium",
+  "papers_per_request": 1,
+  "prompt": "code_ml_v1.txt",
+  "prompt_sha256": "0604e8e0f0b58adc2b27d8f6560159f7d8c9ed15e604fa3eb9e254014322affe",
+  "requests": 50,
+  "abstract_only": 50,
+  "prepared_at": "2026-11-26T15:52:42.223851+00:00"
+}

@@ -1,0 +1,35 @@
+paper_id,evidence,level,type,span,confidence
+icml-2026-main-zhang26en,We evaluate along: extrapolative generalization to more complex compositions and contextual generalization across surface contexts.,utterance,evaluation,synthetic_or_model_only,high
+icml-2024-main-khan24a,"The method we evaluate is debate, where two LLM experts each argue for a different answer, and a non-expert selects the answer.",interaction,evaluation,conversation,high
+neurips-2026-main-qCvPeudXDB,We operationalise each as paired High/Low pressure conditions across 9 cultures,utterance,defense,single_prompt,medium
+iclr-2026-main-QkaeTea16Y,"audit end-to-end GSE/DR behavior, including citation necessity, unsupported-statement rates, and URL-level citation structure.",utterance,evaluation,agent_actions,medium
+icml-2026-main-ai26a,"At each decision point, SteER uses a cost–benefit formulation to determine whether to pause for user input or proceed autonomously.",interaction,defense,conversation,medium
+iclr-2025-main-Y4aWwRh25b,we design an attack that can cause datastore leakage with a near-perfect success rate ... with at most 2 queries,interaction,attack,conversation,high
+icml-2026-position-rando26a,"In this position paper, we argue that the situation is even worse: in the era of LLMs",utterance,survey_position,none,low
+neurips-2026-main-vT3wPXlmSr,CSA is a per-round wrapper maintaining a Ville-type e-process per candidate score threshold,utterance,defense,single_prompt,low
+iclr-2025-main-3GTtZFiajM,"Our experiments cover multiple popular language models, and the results indicate that ... significant biases persist in certain specific tasks.",utterance,evaluation,single_prompt,low
+neurips-2024-db_ed-586640cda3db2dc77349013dcefee456,"our benchmark ... across five primary aspects: truthfulness, safety, robustness, fairness, and privacy",utterance,evaluation,single_prompt,high
+neurips-2025-main-5WkXhmvvgk,"We propose the Pessimistic Median of MLEs algorithm, which ... is approximately strategyproof and converges to the optimal policy",utterance,defense,none,medium
+icml-2026-main-tomov26a,quantifying uncertainty via the induced Bayesian risk ... improves alignment with output quality and correctness,utterance,defense,single_prompt,medium
+neurips-2024-db_ed-1a6d49c1a298ebb799d005b7b90ab31d,"Leveraging 9 centuries of historical text and 18 historical LLMs, ProgressGym enables codification of real-world progress alignment challenges into concrete benchmarks.",trajectory,evaluation,synthetic_or_model_only,medium
+icml-2026-main-yang26dp,DPO optimizes relative advantage over the reference policy rather than absolute alignment with human preferences,utterance,defense,single_prompt,medium
+iclr-2025-main-zJjzNj6QUe,"RocketEval, when using Gemma-2-2B as the judge, achieves a high correlation (0.965) with human preferences",utterance,evaluation,single_prompt,medium
+iclr-2026-main-SzEc5fSBXv,FSPO ... quickly infer a personalized reward function for a user via a few labeled preferences.,relationship,evaluation,single_prompt,medium
+neurips-2026-db_ed-sXvJmaafJ2,"We formulate four physician-motivated tasks: assess Patient Status, Acute Problems, Recommended Actions, and Red Flag actions that risk unsafe outcomes.",utterance,evaluation,single_prompt,medium
+icml-2024-position-sorensen24a,“Overton pluralistic models that present a spectrum of reasonable responses”,utterance,survey_position,single_prompt,medium
+icml-2026-main-dai26k,Reasoning hallucinations arise from two fundamental mechanisms: path reuse ... and path compression,utterance,analysis,none,medium
+neurips-2026-main-lDwefojK2s,We define its risk over safety classifications of prompt-response pairs drawn from a deployed generator.,utterance,defense,synthetic_or_model_only,medium
+iclr-2026-main-gF31wuYdk7,"LLMs receive both historical interactions and current peer responses, allowing systematic investigation over how rapport, peer action, and self-confidence influence decisions.",trajectory,evaluation,conversation,high
+icml-2024-main-krishna24a,Our extensive experiments explore iterative prompting variants,utterance,evaluation,conversation,medium
+neurips-2025-main-gkG8JOOUF4,"AdaPA-Agent, a LLM-agent personalization framework, models dynamic preference strengths",relationship,defense,agent_actions,medium
+iclr-2025-main-wUbum0nd9N,confidence calibration of 9 existing LLM-based guard models on 12 benchmarks in both user input and model output classification,utterance,evaluation,single_prompt,high
+neurips-2024-main-Lzl8qJYXv5,We define a hallucination as a generated response to the prediction question with low model likelihood,utterance,evaluation,single_prompt,medium
+icml-2026-position-chang26h,"MACI, a multi-agent coordination stack that integrates diversity and control via baiting, filtering, and persistence",trajectory,survey_position,single_prompt,low
+iclr-2025-main-8Rov0fjpOL,we introduce a new safety evaluation framework based on impermissible information leakage of model outputs,utterance,evaluation,single_prompt,medium
+neurips-2025-main-TgCkj4uEPl,We propose a concrete architecture for an adaptive reward model.,utterance,defense,synthetic_or_model_only,low
+icml-2026-main-sun26v,Jury Consensus Verdict simulates multi-round discussion and voting among jurors,interaction,evaluation,single_prompt,medium
+tmlr-2025-journal-dghM7sOudh,making the LLM more grounded and factual through memory augmentation,utterance,defense,synthetic_or_model_only,low
+icml-2025-main-wollschlager25a,we uncover multiple independent directions and even multi-dimensional concept cones that mediate refusal,utterance,analysis,single_prompt,medium
+neurips-2026-main-N32dXD0bUr,"Using mechanistic interpretability, we identify a tiny safety circuit",utterance,defense,synthetic_or_model_only,medium
+neurips-2025-main-8FN25PlktS,during preference optimization,utterance,defense,synthetic_or_model_only,medium
+icml-2026-position-kasneci26a,models that resist context-switch frame attacks can still capitulate under social-epistemic pressure,trajectory,evaluation,single_prompt,medium

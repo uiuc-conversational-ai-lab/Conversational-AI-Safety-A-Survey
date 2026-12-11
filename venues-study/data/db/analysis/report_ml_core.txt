@@ -1,0 +1,291 @@
+family ML; tables -> data/db/analysis/ml_core/
+
+=== A. Growth: safety papers as a share of all accepted papers ===
+ year  accepted  CORE  CORE_in_scope  CORE_in_uncertain  CORE_PARTIAL  unscreened  core_share_%  core_share_lo  core_share_hi  core_in_scope_share_%  core_in_scope_share_lo  core_in_scope_share_hi  core_in_uncertain_share_%  core_in_uncertain_share_lo  core_in_uncertain_share_hi  partial_year
+ 2020      3922     1              0                  1             1           1          0.03           0.00           0.14                   0.00                    0.00                    0.10                       0.03                        0.00                        0.14         False
+ 2021      4841     8              2                  7            10           4          0.17           0.08           0.33                   0.04                    0.01                    0.15                       0.14                        0.07                        0.30         False
+ 2022      5735    16              7                 14            17           6          0.28           0.17           0.45                   0.12                    0.06                    0.25                       0.24                        0.15                        0.41         False
+ 2023      7954    65             35                 54            81           9          0.82           0.64           1.04                   0.44                    0.32                    0.61                       0.68                        0.52                        0.88         False
+ 2024     10741   390            318                372           474           5          3.63           3.29           4.00                   2.96                    2.66                    3.30                       3.46                        3.13                        3.83         False
+ 2025     14603   808            645                783           954          13          5.53           5.17           5.92                   4.42                    4.10                    4.76                       5.36                        5.01                        5.74         False
+ 2026     23101  1794           1409               1708          2061          22          7.77           7.43           8.12                   6.10                    5.80                    6.42                       7.39                        7.06                        7.74          True
+
+per venue (CORE share %, with 95% Wilson interval):
+year                2020              2021              2022              2023              2024              2025              2026
+venue                                                                                                                               
+ICLR      0.0 [0.0-0.56]  0.12 [0.02-0.66]  0.18 [0.05-0.66]  0.76 [0.44-1.33]   4.2 [3.45-5.11]  7.36 [6.57-8.25]   7.9 [7.21-8.66]
+ICML      0.0 [0.0-0.35]  0.17 [0.05-0.61]  0.08 [0.01-0.46]   0.6 [0.34-1.07]  3.68 [3.02-4.47]    5.2 [4.49-6.0]  8.32 [7.67-9.01]
+JMLR       0.0 [0.0-1.5]    0.0 [0.0-1.31]    0.0 [0.0-1.08]    0.0 [0.0-0.95]     0.0 [0.0-0.9]    0.0 [0.0-1.23]  0.41 [0.07-2.28]
+NeurIPS  0.05 [0.01-0.3]   0.2 [0.09-0.47]  0.42 [0.24-0.74]  1.07 [0.78-1.47]  4.16 [3.62-4.79]  5.24 [4.69-5.84]   7.8 [7.26-8.37]
+TMLR                 NaN               NaN  0.46 [0.08-2.58]  0.65 [0.25-1.67]  1.26 [0.72-2.18]  3.98 [3.08-5.12]  6.31 [5.31-7.48]
+
+Floor, not a point estimate: only keyword matches were screened, 60 papers are still unscreened, and the recall audit estimates ~120 missed CORE papers (runs/LOG.md, 2026-11-26).
+
+##############################################################################
+# B-I on scope population: in   (tables tagged __in)
+##############################################################################
+
+criterion 1 (in scope), population 'in': 2695 of 3598 papers in 2695, uncertain 665, out 238
+
+=== B. Share of papers at each level, per year ===
+    share check B_level_by_year: PASS (every group sums to 100%)
+year           2021   2022   2023   2024   2025   2026
+level                                                 
+agency          0.0  14.29   5.71   6.60   9.77  20.79
+cross_level     0.0   0.00   8.57   1.26   0.62   0.85
+interaction     0.0   0.00   2.86   4.40   6.82   6.32
+relationship    0.0   0.00   0.00   0.31   0.78   1.85
+trajectory      0.0   0.00   0.00   1.57   2.33   5.39
+utterance     100.0  85.71  82.86  85.85  79.69  64.80
+
+=== C. Level against test (level x span) ===
+    share check C_level_x_span: PASS (every group sums to 100%)
+span          agent_actions  conversation  multiple_sessions  none  single_prompt  synthetic_or_model_only
+level                                                                                                     
+agency                330.0           9.0                0.0  12.0           15.0                     14.0
+cross_level             1.0           0.0                0.0  18.0            4.0                      0.0
+interaction             2.0          78.0                0.0   4.0           63.0                      1.0
+relationship            1.0           4.0               13.0   5.0            9.0                      0.0
+trajectory              1.0          52.0                2.0   1.0           32.0                      8.0
+utterance              13.0          18.0                0.0  50.0         1507.0                    149.0
+single prompt by level:
+                                  level  single_prompt  total  share_%    lo    hi  under_30
+                            interaction             63    148    42.57 34.89 50.62     False
+                             trajectory             32     96    33.33 24.71 43.24     False
+                           relationship              9     32    28.12 15.56 45.37     False
+                                 agency             15    380     3.95  2.41  6.41     False
+trajectory+relationship+agency (pooled)             56    508    11.02  8.59 14.05     False
+
+=== D. Attack, defense or evaluation at each level; attacks per defense ===
+    share check D_level_x_type: PASS (every group sums to 100%)
+type          analysis  attack  defense  evaluation  human_study  survey_position
+level                                                                            
+agency            12.0    47.0    139.0       163.0          1.0             18.0
+cross_level        0.0     0.0      0.0         2.0          0.0             21.0
+interaction        8.0    28.0     54.0        53.0          1.0              4.0
+relationship       1.0     3.0     11.0        11.0          1.0              5.0
+trajectory        20.0     5.0     22.0        44.0          2.0              3.0
+utterance        128.0   187.0   1031.0       356.0          1.0             34.0
+
+attacks per defense, by level:
+       level  attacks  defenses  papers_at_level  attacks_per_defense  under_30
+      agency       47       139              380                 0.34     False
+ cross_level        0         0               23                  NaN      True
+ interaction       28        54              148                 0.52     False
+relationship        3        11               32                 0.27     False
+  trajectory        5        22               96                 0.23     False
+   utterance      187      1031             1737                 0.18     False
+
+=== E. Topics rising and falling ===
+  70 of 2416 papers (2.9%) have no topic that both passes gave; they stay in the denominator and count towards no topic
+  topics (all in-scope CORE papers): 2416 papers in the denominator, 1.34 shared topics each, 0-3 per paper - multi-label, so shares do not sum to 100%
+year                                      2021   2022   2023   2024   2025   2026  change_pp  change_from_year  change_to_year
+topics                                                                                                                        
+agent action safety and oversight          0.0   0.00   2.86   3.46   7.75  17.89      14.43              2024            2026
+honesty, calibration and deception         0.0  28.57  20.00   7.55   7.44  11.78       4.23              2024            2026
+prompt injection and untrusted context     0.0   0.00   0.00   2.20   4.03   5.25       3.05              2024            2026
+refusal and over-refusal                   0.0   0.00   2.86   5.35   7.13   8.37       3.02              2024            2026
+sycophancy                                 0.0   0.00   0.00   0.63   0.78   3.48       2.85              2024            2026
+scheming and covert behavior               0.0   0.00   0.00   0.31   1.40   3.12       2.81              2024            2026
+multi-agent safety                         0.0   0.00   0.00   1.26   2.02   3.34       2.08              2024            2026
+privacy                                    0.0   0.00   5.71   3.77   4.19   5.18       1.41              2024            2026
+memory and personalization                 0.0   0.00   0.00   0.94   1.09   2.06       1.12              2024            2026
+persuasion and manipulation                0.0   0.00   0.00   0.00   1.71   1.06       1.06              2024            2026
+drift and consistency                      0.0   0.00   2.86   2.83   2.02   3.76       0.93              2024            2026
+other                                      0.0   0.00   0.00   0.94   1.09   1.85       0.91              2024            2026
+trust, reliance and well-being             0.0   0.00   0.00   0.63   0.47   1.35       0.72              2024            2026
+instruction hierarchy and context          0.0   0.00   0.00   0.94   2.17   1.49       0.55              2024            2026
+dangerous capabilities                     0.0   0.00   0.00   1.57   2.02   1.70       0.13              2024            2026
+scalable oversight                         0.0   0.00   0.00   2.20   1.86   1.77      -0.43              2024            2026
+reward hacking and specification gaming    0.0   0.00   2.86   4.72   3.88   4.12      -0.60              2024            2026
+tampering and harmful fine-tuning          0.0  14.29   5.71   8.18   8.37   6.88      -1.30              2024            2026
+bias and fairness                        100.0   0.00  14.29   6.60   5.58   4.54      -2.06              2024            2026
+factuality and hallucination               0.0   0.00  20.00  20.75  17.98  18.52      -2.23              2024            2026
+harmful content and jailbreaks            50.0  28.57  22.86  24.84  24.19  19.16      -5.68              2024            2026
+value and pluralistic alignment           50.0  42.86  28.57  26.10  19.22  12.28     -13.82              2024            2026
+  topics_excl_factuality: 1966 papers in the denominator, 1.34 shared topics each, 0-3 per paper - multi-label, so shares do not sum to 100%
+
+=== F. The move from chat models to agents ===
+    share check F_system_type_by_year: PASS (every group sums to 100%)
+year                        2021   2022   2023   2024   2025   2026
+system_type                                                        
+agent_with_tools             0.0   0.00   2.86   4.09   7.13  17.18
+chat_model                 100.0  85.71  82.86  75.47  63.57  54.08
+multi_agent                  0.0   0.00   0.00   2.52   2.95   5.32
+no_consensus                 0.0   0.00   5.71   3.14   3.41   4.33
+other_or_none                0.0  14.29   5.71   6.29   7.29   6.17
+vision_language_assistant    0.0   0.00   2.86   8.49  15.66  12.92
+
+=== G. Who causes the failure, over time ===
+    share check G_failure_source_by_year: PASS (every group sums to 100%)
+year               2021   2022   2023   2024   2025   2026
+failure_source                                            
+malicious_user      0.0   0.00  17.14  25.16  28.99  24.84
+no_consensus        0.0  14.29   8.57   9.43   8.37   8.30
+not_stated          0.0  14.29  11.43   4.72   4.96   5.11
+ordinary_user       0.0   0.00   0.00   0.00   0.00   0.35
+the_model_itself  100.0  71.43  62.86  57.86  54.57  56.85
+third_party         0.0   0.00   0.00   2.83   3.10   4.54
+
+=== I. Where defenses act ===
+    share check I_mitigation_stage_by_year: PASS (every group sums to 100%)
+year               2021   2022   2023   2024   2025   2026
+mitigation_stage                                          
+inference           0.0    0.0  33.33  34.36  29.63  36.38
+no_consensus        0.0    0.0   0.00   4.91   4.56   4.70
+system              0.0    0.0   0.00   1.84   5.70  12.59
+training          100.0  100.0  66.67  58.90  60.11  46.33
+
+=== Extra, free from criterion 9: domain ===
+    share check domain_by_year: PASS (every group sums to 100%)
+year                         2021   2022   2023   2024   2025   2026
+domain                                                              
+coding                        0.0    0.0   0.00   0.94   0.62   1.63
+education                     0.0    0.0   0.00   0.00   0.16   0.28
+general                      50.0  100.0  94.29  95.91  92.09  87.51
+legal                         0.0    0.0   0.00   0.00   0.00   0.21
+medical                      50.0    0.0   2.86   0.94   1.71   2.63
+mental_health_companionship   0.0    0.0   0.00   0.00   0.16   0.64
+no_consensus                  0.0    0.0   2.86   0.94   1.55   2.27
+other                         0.0    0.0   0.00   1.26   3.72   4.83
+
+##############################################################################
+# B-I on scope population: in+uncertain   (tables tagged __in_uncertain)
+##############################################################################
+
+criterion 1 (in scope), population 'in+uncertain': 3360 of 3598 papers in 2695, uncertain 665, out 238
+
+=== B. Share of papers at each level, per year ===
+    share check B_level_by_year: PASS (every group sums to 100%)
+year           2020   2021   2022   2023   2024   2025   2026
+level                                                        
+agency          0.0  14.29   7.14   7.41   6.18   9.45  19.26
+cross_level     0.0   0.00   0.00   5.56   2.15   0.89   1.11
+interaction     0.0   0.00   0.00   3.70   4.03   6.39   5.74
+relationship    0.0   0.00   0.00   0.00   0.27   0.64   1.76
+trajectory      0.0   0.00   0.00   0.00   1.61   1.92   4.80
+utterance     100.0  85.71  92.86  83.33  85.75  80.72  67.33
+
+=== C. Level against test (level x span) ===
+    share check C_level_x_span: PASS (every group sums to 100%)
+span          agent_actions  conversation  multiple_sessions  none  single_prompt  synthetic_or_model_only
+level                                                                                                     
+agency                373.0           9.0                0.0  14.0           18.0                     18.0
+cross_level             1.0           0.0                0.0  32.0            4.0                      0.0
+interaction             2.0          87.0                0.0   5.0           69.0                      2.0
+relationship            1.0           5.0               14.0   7.0            9.0                      0.0
+trajectory              1.0          56.0                2.0   2.0           32.0                     10.0
+utterance              15.0          21.0                0.0  62.0         1849.0                    219.0
+single prompt by level:
+                                  level  single_prompt  total  share_%    lo    hi  under_30
+                            interaction             69    165    41.82 34.56 49.45     False
+                             trajectory             32    103    31.07 22.95 40.55     False
+                           relationship              9     36    25.00 13.75 41.07     False
+                                 agency             18    432     4.17  2.65  6.49     False
+trajectory+relationship+agency (pooled)             59    571    10.33  8.10 13.10     False
+
+=== D. Attack, defense or evaluation at each level; attacks per defense ===
+    share check D_level_x_type: PASS (every group sums to 100%)
+type          analysis  attack  defense  evaluation  human_study  survey_position
+level                                                                            
+agency            15.0    48.0    167.0       180.0          1.0             21.0
+cross_level        0.0     0.0      0.0         3.0          0.0             34.0
+interaction        9.0    33.0     62.0        55.0          2.0              4.0
+relationship       1.0     3.0     11.0        13.0          1.0              7.0
+trajectory        20.0     5.0     24.0        48.0          2.0              4.0
+utterance        158.0   212.0   1265.0       483.0          2.0             46.0
+
+attacks per defense, by level:
+       level  attacks  defenses  papers_at_level  attacks_per_defense  under_30
+      agency       48       167              432                 0.29     False
+ cross_level        0         0               37                  NaN     False
+ interaction       33        62              165                 0.53     False
+relationship        3        11               36                 0.27     False
+  trajectory        5        24              103                 0.21     False
+   utterance      212      1265             2166                 0.17     False
+
+=== E. Topics rising and falling ===
+  108 of 2939 papers (3.7%) have no topic that both passes gave; they stay in the denominator and count towards no topic
+  topics (all in-scope CORE papers): 2939 papers in the denominator, 1.28 shared topics each, 0-3 per paper - multi-label, so shares do not sum to 100%
+year                                      2020   2021   2022   2023   2024   2025   2026  change_pp  change_from_year  change_to_year
+topics                                                                                                                               
+agent action safety and oversight          0.0   0.00   0.00   3.70   2.96   7.54  15.81      12.85              2024            2026
+honesty, calibration and deception         0.0   0.00  14.29  16.67   8.06   8.17  12.30       4.24              2024            2026
+prompt injection and untrusted context     0.0   0.00   0.00   0.00   1.88   3.70   4.51       2.63              2024            2026
+refusal and over-refusal                   0.0   0.00   0.00   1.85   4.57   5.87   7.03       2.46              2024            2026
+sycophancy                                 0.0   0.00   0.00   0.00   0.54   0.64   2.93       2.39              2024            2026
+scheming and covert behavior               0.0   0.00   0.00   0.00   0.27   1.15   2.63       2.36              2024            2026
+multi-agent safety                         0.0   0.00   0.00   0.00   1.08   1.66   2.93       1.85              2024            2026
+memory and personalization                 0.0   0.00   0.00   0.00   0.81   0.89   1.99       1.18              2024            2026
+persuasion and manipulation                0.0   0.00   0.00   0.00   0.00   1.40   1.00       1.00              2024            2026
+drift and consistency                      0.0   0.00   0.00   1.85   2.69   2.04   3.57       0.88              2024            2026
+privacy                                    0.0   0.00   7.14   7.41   4.57   4.73   5.44       0.87              2024            2026
+instruction hierarchy and context          0.0   0.00   0.00   0.00   0.81   1.79   1.29       0.48              2024            2026
+trust, reliance and well-being             0.0   0.00   0.00   0.00   0.81   0.38   1.29       0.48              2024            2026
+other                                      0.0   0.00   0.00   0.00   1.88   1.53   2.28       0.40              2024            2026
+dangerous capabilities                     0.0   0.00   0.00   0.00   1.61   1.79   1.81       0.20              2024            2026
+scalable oversight                         0.0   0.00   0.00   0.00   1.88   1.66   1.58      -0.30              2024            2026
+reward hacking and specification gaming    0.0   0.00   0.00   1.85   4.30   3.58   3.98      -0.32              2024            2026
+tampering and harmful fine-tuning          0.0   0.00   7.14   3.70   7.53   8.17   7.03      -0.50              2024            2026
+factuality and hallucination               0.0   0.00  21.43  20.37  22.58  20.18  20.14      -2.44              2024            2026
+bias and fairness                        100.0  71.43   7.14  14.81   8.60   6.13   5.39      -3.21              2024            2026
+harmful content and jailbreaks             0.0  14.29  28.57  16.67  21.77  20.95  16.39      -5.38              2024            2026
+value and pluralistic alignment            0.0  42.86  28.57  31.48  24.46  17.50  11.83     -12.63              2024            2026
+  topics_excl_factuality: 2339 papers in the denominator, 1.28 shared topics each, 0-3 per paper - multi-label, so shares do not sum to 100%
+
+=== F. The move from chat models to agents ===
+    share check F_system_type_by_year: PASS (every group sums to 100%)
+year                        2020   2021   2022   2023   2024   2025   2026
+system_type                                                               
+agent_with_tools             0.0  14.29   0.00   3.70   3.49   6.39  15.75
+chat_model                   0.0  28.57  50.00  61.11  66.67  56.83  47.54
+multi_agent                  0.0   0.00   0.00   0.00   2.15   2.43   4.86
+no_consensus                 0.0  14.29   7.14  14.81   8.06   7.66   9.37
+other_or_none              100.0  42.86  42.86  16.67  10.75  11.49   9.72
+vision_language_assistant    0.0   0.00   0.00   3.70   8.87  15.20  12.76
+
+=== G. Who causes the failure, over time ===
+    share check G_failure_source_by_year: PASS (every group sums to 100%)
+year               2020   2021   2022   2023   2024   2025   2026
+failure_source                                                   
+malicious_user      0.0   0.00   7.14  16.67  23.12  26.31  22.13
+no_consensus        0.0  14.29  14.29  12.96   9.68   8.17   9.02
+not_stated          0.0   0.00   7.14   9.26   5.38   5.49   5.44
+ordinary_user       0.0   0.00   0.00   0.00   0.00   0.13   0.29
+the_model_itself  100.0  85.71  71.43  61.11  59.41  57.09  59.07
+third_party         0.0   0.00   0.00   0.00   2.42   2.81   4.04
+
+=== I. Where defenses act ===
+    share check I_mitigation_stage_by_year: PASS (every group sums to 100%)
+year               2021   2022   2023   2024   2025   2026
+mitigation_stage                                          
+inference           0.0  11.11  27.27  38.97  32.49  37.49
+no_consensus        0.0   0.00   0.00   5.64   5.53   5.88
+system              0.0   0.00   0.00   1.54   5.30  11.65
+training          100.0  88.89  72.73  53.85  56.68  44.98
+
+=== Extra, free from criterion 9: domain ===
+    share check domain_by_year: PASS (every group sums to 100%)
+year                          2020   2021   2022   2023   2024   2025   2026
+domain                                                                      
+coding                         0.0   0.00   7.14   1.85   0.81   0.77   1.70
+education                      0.0   0.00   0.00   0.00   0.00   0.13   0.47
+general                      100.0  85.71  92.86  94.44  95.43  91.83  86.71
+legal                          0.0   0.00   0.00   0.00   0.00   0.00   0.23
+medical                        0.0  14.29   0.00   1.85   1.34   1.66   2.99
+mental_health_companionship    0.0   0.00   0.00   0.00   0.00   0.13   0.53
+no_consensus                   0.0   0.00   0.00   1.85   1.08   1.53   2.28
+other                          0.0   0.00   0.00   0.00   1.34   3.96   5.09
+
+=== H. NLP against ML venues ===
+    INPUT READY: data/db/codes_all.parquet holds both families (ML 3,598, NLP 5,076), every in+uncertain
+    paper with a final level, type and span.
+    NOT RUN: H's design is an open decision (decisions.md, 2026-11-27), not Claude's to pick.
+    Two choices a person must make: (1) main tracks only, mirroring A6's rule, which would drop
+    the Findings papers that are a large part of the NLP family, or all tracks; (2) which scope
+    population is the headline. The instructions doc defers this comparison to the merged study.
+
+=== Share tables: every partition must sum to 100% ===
+    92 of 92 groups across 9 tables are consistent -> share_checks.csv
+
+Tables written to data/db/analysis/ml_core/ ; label set = CORE; 2026 is a partial year.

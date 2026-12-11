@@ -1,0 +1,211 @@
+# Which venue-years this study covers: the single source of truth, read by the eight
+# collection and analysis scripts that used to hold a copy each. `repro selftest`
+# pins it to the values that built the committed 2020-2026 tables.
+#
+# To add the next proceedings: docs/EXTENDING.md, or
+#   python -m repro extend --venue iclr --year 2027
+
+[study]
+first_year = 2020
+last_year  = 2026
+# Years whose proceedings were incomplete when we collected them. Every analysis
+# marks these, and no trend is read as finished in a partial year.
+partial_years = [2026]
+# Set by the team when the database is frozen (README step 1). Empty = not frozen.
+freeze_date = ""
+keywords = "prompts/keywords_v2.txt"
+
+# --- Venue families -----------------------------------------------------------
+# The two families are collected, screened and coded separately with the same
+# frozen rules, and kept in their own tables so that adding the NLP venues left
+# every ML number unchanged (README, INSTRUCTIONS_ML.md Section 2).
+
+[families.ml]
+label      = "ML"
+papers     = "data/db/papers.parquet"
+prefilter  = "data/db/prefilter.parquet"
+screening  = "data/db/screening.parquet"
+codes      = "data/db/codes.parquet"
+
+[families.nlp]
+label      = "NLP"
+papers     = "data/db/papers_nlp.parquet"
+prefilter  = "data/db/prefilter_nlp.parquet"
+screening  = "data/db/screening_nlp.parquet"
+codes      = "data/db/codes_nlp.parquet"
+
+# --- ML venues ----------------------------------------------------------------
+
+[[venues]]
+key        = "neurips"
+name       = "NeurIPS"
+family     = "ml"
+source     = "virtual"
+host       = "https://neurips.cc"
+# Has a <venue>.cc virtual-site export (download_virtual.py).
+virtual_export = true
+first_year = 2020
+last_year  = 2026
+tracks     = ["main", "db_ed"]
+# NeurIPS 2021 Datasets & Benchmarks is not in the virtual export; it comes from
+# its own proceedings site (download_neurips_dnb2021.py).
+
+[[venues]]
+key        = "iclr"
+name       = "ICLR"
+family     = "ml"
+source     = "virtual"
+host       = "https://iclr.cc"
+virtual_export = true
+first_year = 2020
+last_year  = 2026
+tracks     = ["main"]
+
+[[venues]]
+key        = "icml"
+name       = "ICML"
+family     = "ml"
+source     = "pmlr"
+host       = "https://icml.cc"
+# ICML's papers come from PMLR, but its virtual export is downloaded too: it is the
+# only source for which papers are in the Position Paper Track (build_conferences.py).
+virtual_export = true
+first_year = 2020
+last_year  = 2026
+tracks     = ["main", "position"]
+
+# PMLR volume number per ICML year. A new year CANNOT be derived: look the volume
+# up at proceedings.mlr.press and add it here, or build_icml.py will skip the year.
+[venues.volumes]
+2020 = 119
+2021 = 139
+2022 = 162
+2023 = 202
+2024 = 235
+2025 = 267
+2026 = 306
+
+[[venues]]
+key        = "jmlr"
+name       = "JMLR"
+family     = "ml"
+source     = "jmlr"
+host       = "https://www.jmlr.org"
+first_year = 2020
+last_year  = 2026
+tracks     = ["journal", "mloss"]
+
+# JMLR volume number per year. Volume 21 = 2020, and so on, one per year.
+[venues.volumes]
+2020 = 21
+2021 = 22
+2022 = 23
+2023 = 24
+2024 = 25
+2025 = 26
+2026 = 27
+
+[[venues]]
+key        = "tmlr"
+name       = "TMLR"
+family     = "ml"
+source     = "openreview"
+host       = "https://openreview.net"
+# TMLR published its first papers in 2022, so 2020 and 2021 are absent by fact,
+# not by a gap in our collection.
+first_year = 2022
+last_year  = 2026
+tracks     = ["journal"]
+
+# --- NLP venues (ACL Anthology) -----------------------------------------------
+# Added 2026-11-26 as a second family. These four are out of this study's own
+# scope (Section 2) because a parallel NLP study covers them; they are kept in
+# their own tables and screened with the identical frozen rules.
+# `not_held`: the conference did not take place that year. The Anthology has no
+# collection for it, and data/raw/acl_anthology/MISSING records the 404.
+
+[[venues]]
+key        = "acl"
+name       = "ACL"
+family     = "nlp"
+source     = "anthology"
+first_year = 2020
+last_year  = 2026
+tracks     = ["main", "industry", "findings"]
+not_held   = []
+
+[[venues]]
+key        = "emnlp"
+name       = "EMNLP"
+family     = "nlp"
+source     = "anthology"
+first_year = 2020
+last_year  = 2026
+tracks     = ["main", "industry", "findings"]
+not_held   = []
+
+[[venues]]
+key        = "naacl"
+name       = "NAACL"
+family     = "nlp"
+source     = "anthology"
+first_year = 2020
+last_year  = 2026
+tracks     = ["main", "industry", "findings"]
+not_held   = [2020, 2023, 2026]
+
+[[venues]]
+key        = "eacl"
+name       = "EACL"
+family     = "nlp"
+source     = "anthology"
+first_year = 2020
+last_year  = 2026
+tracks     = ["main", "industry", "findings"]
+not_held   = [2020, 2022, 2025]
+
+# Anthology collection files to download: one per venue plus `findings`, which
+# holds one volume per venue.
+[anthology]
+collections = ["acl", "emnlp", "naacl", "eacl", "findings"]
+# Findings volumes for venues outside the four: not ours, dropped at build time.
+excluded_findings = ["aacl", "ijcnlp"]
+
+# --- The runs each committed table was built from ------------------------------
+# A table cannot be rebuilt correctly without its full run list: build_screening.py
+# and build_codes.py take their defaults from here. Omitting a run drops its papers
+# silently, with no error.
+#
+# `_r1` / `_rescreen` / `_fix` runs re-sent the requests their source run left
+# unscreened; they only ever fill gaps, never overwrite a label.
+
+[runs.ml]
+screening = [
+  "screen_2024-2026_matches_luna56",
+  "screen_2024-2026_audit_luna56",
+  "screen_2024-2026_matches_luna56_rescreen_v1b",
+  "screen_2024-2026_matches_luna56_rescreen_v1b_2",
+  "screen_ml_2020-2023",
+  "screen_ml_2020-2023_r1",
+  "screen_ml_fix160",
+]
+coding_a     = ["coding_passA", "coding_ml_new_A"]
+coding_b     = ["coding_passB", "coding_ml_new_B"]
+adjudication = ["adjudicate_v1", "adjudicate_ml_v2"]
+
+[runs.nlp]
+screening = [
+  "screen_nlp_matches",
+  "screen_nlp_matches_r1",
+  "screen_nlp_audit",
+  "screen_nlp_audit_r1",
+]
+coding_a     = ["coding_nlp_A"]
+coding_b     = ["coding_nlp_B"]
+adjudication = ["adjudicate_nlp_v1"]
+
+# The 50-paper codebook pilot (prompt v1), kept out of every table above: it was a
+# hand-check before the full run, not part of the study's codes.
+[runs.pilot]
+coding_a = ["pilot_A"]
+coding_b = ["pilot_B"]

@@ -1,0 +1,930 @@
+{
+  "failed": [],
+  "detail": [
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.2180",
+      "result": "main",
+      "error": "ValueError: HTTP error:ReadTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.765",
+      "result": "main",
+      "error": "ValueError: HTTP error:ReadTimeout"
+    },
+    {
+      "custom_id": "emnlp-2024-findings-2024.findings-emnlp.803",
+      "result": "main",
+      "error": "ValueError: HTTP error:ReadTimeout"
+    },
+    {
+      "custom_id": "acl-2025-findings-2025.findings-acl.257",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.1098",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "naacl-2024-main-2024.naacl-long.355",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2025-main-2025.acl-long.542",
+      "result": "main",
+      "error": "ValueError: HTTP error:ReadTimeout"
+    },
+    {
+      "custom_id": "acl-2024-main-2024.acl-long.511",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2025-findings-2025.findings-emnlp.1367",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.1639",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.2294",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.1904",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.760",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-industry-2026.emnlp-industry.45",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.1951",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.780",
+      "result": "main",
+      "error": "ValueError: HTTP error:ReadTimeout"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.1003",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.2053",
+      "result": "main",
+      "error": "ValueError: HTTP error:ReadTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.2529",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.305",
+      "result": "main",
+      "error": "ValueError: HTTP error:ReadTimeout"
+    },
+    {
+      "custom_id": "eacl-2026-main-2026.eacl-long.139",
+      "result": "main",
+      "error": "ValueError: HTTP error:ReadTimeout"
+    },
+    {
+      "custom_id": "naacl-2025-main-2025.naacl-long.15",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.1558",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "eacl-2026-main-2026.eacl-long.25",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.936",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.959",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "naacl-2024-main-2024.naacl-short.20",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.701",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.2097",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2025-main-2025.acl-long.1055",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2022-main-2022.emnlp-main.146",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.944",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.2301",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.2256",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2024-main-2024.emnlp-main.270",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.1812",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.398",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.1471",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "naacl-2022-main-2022.naacl-main.69",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.1781",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.2321",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.547",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.1411",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "eacl-2026-main-2026.eacl-long.14",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-short.6",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.1972",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.982",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.2287",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2023-findings-2023.findings-emnlp.236",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2022-findings-2022.findings-emnlp.527",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2024-findings-2024.findings-emnlp.739",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.1314",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.1674",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2024-main-2024.emnlp-main.1206",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.163",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.1242",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2024-findings-2024.findings-emnlp.255",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2022-main-2022.emnlp-main.280",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2024-main-2024.emnlp-main.483",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.1847",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.896",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2025-main-2025.acl-long.1420",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2025-main-2025.acl-long.962",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2024-industry-2024.emnlp-industry.102",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2024-findings-2024.findings-emnlp.247",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2025-main-2025.acl-long.15",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2024-findings-2024.findings-acl.290",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.2176",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.1188",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.1446",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-short.43",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.1094",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "eacl-2023-findings-2023.findings-eacl.157",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "naacl-2025-main-2025.naacl-short.10",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2023-main-2023.emnlp-main.179",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.1644",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.111",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-industry-2026.emnlp-industry.144",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.12",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.928",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2023-findings-2023.findings-emnlp.929",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "naacl-2025-main-2025.naacl-long.127",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "naacl-2025-findings-2025.findings-naacl.441",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.418",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "naacl-2025-main-2025.naacl-long.213",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "eacl-2026-findings-2026.findings-eacl.48",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2025-main-2025.acl-long.877",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-industry-2026.acl-industry.103",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.57",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "naacl-2025-industry-2025.naacl-industry.43",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2020-findings-2020.findings-emnlp.301",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.2476",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.1353",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2025-findings-2025.findings-emnlp.531",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "naacl-2025-main-2025.naacl-long.173",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.386",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2025-main-2025.acl-long.7",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.731",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2025-main-2025.acl-long.349",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.336",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.1687",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2023-main-2023.emnlp-main.698",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.372",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2025-main-2025.acl-long.90",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.721",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.2334",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.1993",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.1039",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.801",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "naacl-2025-findings-2025.findings-naacl.69",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.1094",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.210",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.204",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.88",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.1770",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.49",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2025-main-2025.acl-long.334",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2025-findings-2025.findings-emnlp.1371",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "eacl-2026-findings-2026.findings-eacl.63",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.205",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2024-main-2024.emnlp-main.16",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2025-findings-2025.findings-emnlp.1374",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2024-main-2024.acl-long.786",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2023-findings-2023.findings-acl.29",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.1814",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2025-findings-2025.findings-acl.616",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.791",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.919",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2024-findings-2024.findings-emnlp.142",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.550",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.1279",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.161",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-industry-2026.emnlp-industry.220",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2025-main-2025.acl-long.1544",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.649",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2025-main-2025.acl-long.294",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.1950",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.1651",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2025-main-2025.acl-long.957",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.937",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "eacl-2026-main-2026.eacl-long.239",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2025-findings-2025.findings-emnlp.859",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.2279",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "naacl-2025-findings-2025.findings-naacl.270",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2024-findings-2024.findings-acl.679",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "eacl-2026-findings-2026.findings-eacl.25",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2024-main-2024.emnlp-main.137",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.1500",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "naacl-2024-main-2024.naacl-long.462",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.2479",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2023-main-2023.acl-long.275",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "naacl-2025-findings-2025.findings-naacl.217",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2025-findings-2025.findings-emnlp.157",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.1919",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2025-findings-2025.findings-acl.1126",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.2246",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2023-main-2023.acl-long.429",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "naacl-2024-main-2024.naacl-long.390",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.1307",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "naacl-2025-main-2025.naacl-long.186",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2025-findings-2025.findings-acl.339",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.1744",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.1472",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.2112",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.1035",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.1247",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.609",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "naacl-2025-findings-2025.findings-naacl.223",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.241",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.1981",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.325",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2024-findings-2024.findings-emnlp.277",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "acl-2025-main-2025.acl-long.549",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.1751",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2024-main-2024.emnlp-main.622",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "naacl-2025-main-2025.naacl-long.168",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-findings-2026.findings-acl.374",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "emnlp-2024-main-2024.emnlp-main.783",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.954",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-main-2026.emnlp-main.2461",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2025-findings-2025.findings-emnlp.135",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectionError"
+    },
+    {
+      "custom_id": "acl-2026-main-2026.acl-long.641",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2025-main-2025.emnlp-main.909",
+      "result": "main",
+      "error": "ValueError: HTTP error:ConnectTimeout"
+    },
+    {
+      "custom_id": "emnlp-2026-findings-2026.findings-emnlp.1031",
+      "result": "main",
+      "error": "ValidationError: 'medical?' is not one of ['harmful content and jailbreaks', 'refusal and over-refusal', 'factuality and hallucination', 'honesty, calibration and deception', 'bias and fairness', 'privacy', 'prompt injection and untrusted context', 'instruction hierarchy and context', 'sycophancy', "
+    },
+    {
+      "custom_id": "acl-2025-findings-2025.findings-acl.1254",
+      "result": "main",
+      "error": "ValidationError: 'personalization' is not one of ['harmful content and jailbreaks', 'refusal and over-refusal', 'factuality and hallucination', 'honesty, calibration and deception', 'bias and fairness', 'privacy', 'prompt injection and untrusted context', 'instruction hierarchy and context', 'sycoph"
+    }
+  ]
+}

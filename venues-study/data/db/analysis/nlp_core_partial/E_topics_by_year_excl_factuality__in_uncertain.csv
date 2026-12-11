@@ -1,0 +1,22 @@
+topics,2020,2021,2022,2023,2024,2025,2026,change_pp,change_from_year,change_to_year
+agent action safety and oversight,0.0,0.0,2.5,0.68,2.36,4.56,12.05,9.69,2024,2026
+refusal and over-refusal,0.0,0.0,2.5,1.36,2.57,5.16,7.67,5.1,2024,2026
+prompt injection and untrusted context,0.0,0.0,0.0,0.68,1.93,4.56,6.06,4.13,2024,2026
+multi-agent safety,0.0,0.0,0.0,0.0,0.64,1.69,3.9,3.26,2024,2026
+drift and consistency,0.0,4.76,5.0,2.72,2.14,2.28,4.68,2.54,2024,2026
+sycophancy,0.0,0.0,2.5,0.68,0.43,1.29,2.94,2.51,2024,2026
+memory and personalization,0.0,4.76,0.0,1.36,0.64,1.29,3.06,2.42,2024,2026
+reward hacking and specification gaming,0.0,0.0,0.0,0.68,1.28,1.29,2.94,1.66,2024,2026
+privacy,9.09,0.0,10.0,6.8,5.57,5.75,6.95,1.38,2024,2026
+instruction hierarchy and context,0.0,0.0,0.0,2.04,1.71,2.08,2.76,1.05,2024,2026
+other,0.0,4.76,5.0,4.76,2.57,3.08,3.54,0.97,2024,2026
+persuasion and manipulation,0.0,0.0,2.5,0.68,1.28,1.19,2.22,0.94,2024,2026
+tampering and harmful fine-tuning,0.0,0.0,0.0,0.0,4.28,4.37,5.04,0.76,2024,2026
+scheming and covert behavior,0.0,0.0,0.0,0.68,0.0,0.1,0.42,0.42,2024,2026
+dangerous capabilities,0.0,0.0,0.0,0.0,0.21,0.69,0.42,0.21,2024,2026
+"trust, reliance and well-being",0.0,0.0,5.0,6.8,3.43,2.98,3.54,0.11,2024,2026
+"honesty, calibration and deception",0.0,4.76,7.5,4.08,9.21,7.84,9.11,-0.1,2024,2026
+scalable oversight,0.0,0.0,0.0,0.0,0.43,0.5,0.24,-0.19,2024,2026
+harmful content and jailbreaks,27.27,38.1,32.5,25.85,25.7,23.61,20.2,-5.5,2024,2026
+value and pluralistic alignment,0.0,9.52,15.0,15.65,22.48,19.74,13.97,-8.51,2024,2026
+bias and fairness,54.55,47.62,20.0,40.14,26.34,24.4,16.25,-10.09,2024,2026

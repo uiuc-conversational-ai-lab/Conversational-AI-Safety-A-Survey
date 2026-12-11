@@ -1,0 +1,161 @@
+{
+  "checks": [
+    {
+      "check": "ML 1 coverage: coded == CORE+PARTIAL matches (3,598)",
+      "ok": true,
+      "detail": "coded 3,598"
+    },
+    {
+      "check": "ML 2 pass A: one valid code per paper",
+      "ok": true,
+      "detail": "3,598 codes, 3,598 distinct"
+    },
+    {
+      "check": "ML 2 pass B: one valid code per paper",
+      "ok": true,
+      "detail": "3,598 codes, 3,598 distinct"
+    },
+    {
+      "check": "ML 2 third pass covers every disputed in+uncertain paper (464)",
+      "ok": true,
+      "detail": "464 adjudicated; missing 0"
+    },
+    {
+      "check": "ML 3 finality: final_* filled for all 3,360 in+uncertain papers",
+      "ok": true,
+      "detail": "final_level null 0, final_type null 0, final_span null 0"
+    },
+    {
+      "check": "ML 3 the `out` group is not adjudicated (238 papers)",
+      "ok": true,
+      "detail": "0 adjudicated"
+    },
+    {
+      "check": "ML 3 `adjudicated` marks exactly the disputed in+uncertain papers",
+      "ok": true,
+      "detail": "464 marked, 464 disputed"
+    },
+    {
+      "check": "ML 4 every coded paper_id is in papers.parquet",
+      "ok": true,
+      "detail": "0 unknown"
+    },
+    {
+      "check": "ML 4 no duplicate paper_id in the codes table",
+      "ok": true,
+      "detail": "0 duplicated"
+    },
+    {
+      "check": "ML 7 runs/coding_passA: every request has an HTTP 200 response",
+      "ok": true,
+      "detail": "3,464 requested, 3,464 answered"
+    },
+    {
+      "check": "ML 7 runs/coding_ml_new_A: every request has an HTTP 200 response",
+      "ok": true,
+      "detail": "134 requested, 134 answered"
+    },
+    {
+      "check": "ML 7 runs/coding_passB: every request has an HTTP 200 response",
+      "ok": true,
+      "detail": "3,464 requested, 3,464 answered"
+    },
+    {
+      "check": "ML 7 runs/coding_ml_new_B: every request has an HTTP 200 response",
+      "ok": true,
+      "detail": "134 requested, 134 answered"
+    },
+    {
+      "check": "ML 7 runs/adjudicate_v1: every request has an HTTP 200 response",
+      "ok": true,
+      "detail": "442 requested, 442 answered"
+    },
+    {
+      "check": "ML 7 runs/adjudicate_ml_v2: every request has an HTTP 200 response",
+      "ok": true,
+      "detail": "22 requested, 22 answered"
+    },
+    {
+      "check": "NLP 1 coverage: coded == CORE+PARTIAL matches (5,076)",
+      "ok": true,
+      "detail": "coded 5,076"
+    },
+    {
+      "check": "NLP 2 pass A: one valid code per paper",
+      "ok": true,
+      "detail": "5,076 codes, 5,076 distinct"
+    },
+    {
+      "check": "NLP 2 pass B: one valid code per paper",
+      "ok": true,
+      "detail": "5,076 codes, 5,076 distinct"
+    },
+    {
+      "check": "NLP 2 third pass covers every disputed in+uncertain paper (645)",
+      "ok": true,
+      "detail": "645 adjudicated; missing 0"
+    },
+    {
+      "check": "NLP 3 finality: final_* filled for all 4,692 in+uncertain papers",
+      "ok": true,
+      "detail": "final_level null 0, final_type null 0, final_span null 0"
+    },
+    {
+      "check": "NLP 3 the `out` group is not adjudicated (384 papers)",
+      "ok": true,
+      "detail": "0 adjudicated"
+    },
+    {
+      "check": "NLP 3 `adjudicated` marks exactly the disputed in+uncertain papers",
+      "ok": true,
+      "detail": "645 marked, 645 disputed"
+    },
+    {
+      "check": "NLP 4 every coded paper_id is in papers_nlp.parquet",
+      "ok": true,
+      "detail": "0 unknown"
+    },
+    {
+      "check": "NLP 4 no duplicate paper_id in the codes table",
+      "ok": true,
+      "detail": "0 duplicated"
+    },
+    {
+      "check": "NLP 7 runs/coding_nlp_A: every request has an HTTP 200 response",
+      "ok": true,
+      "detail": "5,076 requested, 5,076 answered"
+    },
+    {
+      "check": "NLP 7 runs/coding_nlp_B: every request has an HTTP 200 response",
+      "ok": true,
+      "detail": "5,076 requested, 5,076 answered"
+    },
+    {
+      "check": "NLP 7 runs/adjudicate_nlp_v1: every request has an HTTP 200 response",
+      "ok": true,
+      "detail": "645 requested, 645 answered"
+    },
+    {
+      "check": "5 the two families do not overlap",
+      "ok": true,
+      "detail": "0 shared"
+    },
+    {
+      "check": "5 codes_all.parquet is exactly the two tables concatenated",
+      "ok": true,
+      "detail": "8,674 rows = 3,598 ML + 5,076 NLP"
+    },
+    {
+      "check": "6 one coding prompt across both families",
+      "ok": true,
+      "detail": "code_ml_v2.txt 4c2bb4a47823  (6 runs)"
+    },
+    {
+      "check": "6 one third prompt across both families",
+      "ok": true,
+      "detail": "adjudicate_ml_v1.txt b56f937c73f1  (3 runs)"
+    }
+  ],
+  "passed": 31,
+  "failed": 0
+}

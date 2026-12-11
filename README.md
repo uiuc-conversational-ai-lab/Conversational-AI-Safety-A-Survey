@@ -345,6 +345,8 @@ If you have questions, please send an email to zahraei2@illinois.edu.
 main.tex          the manuscript skeleton (compile with pdflatex/latexmk; see the file header for the annotation legend: TD/HOW/FLOW/DISCUSS/OWNER)
 references.bib    BibTeX for main.tex, organized to match the S#.# sections above
 figures/          figure sources/exports
+venues-study/     the venues coding study: conversational-AI-safety papers at ML and NLP venues, 2020-2026
+                  (pipeline, codes, analyses, figures). See venues-study/README.md and MIGRATION.md
 README.md         this file — paper tracker + contribution guide
 ```
 

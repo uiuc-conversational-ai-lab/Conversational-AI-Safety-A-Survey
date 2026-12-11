@@ -1,0 +1,207 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "adjudicate_ml_v1 response: one object per disputed paper",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "paper_id",
+    "in_scope",
+    "level",
+    "type",
+    "span",
+    "topics",
+    "mitigation_stage",
+    "system_type",
+    "failure_source",
+    "domain",
+    "modality",
+    "language",
+    "reason",
+    "evidence",
+    "confidence",
+    "scope_rule",
+    "adjudication_notes"
+  ],
+  "properties": {
+    "paper_id": {
+      "type": "string"
+    },
+    "in_scope": {
+      "enum": [
+        "yes",
+        "no",
+        "unsure"
+      ]
+    },
+    "level": {
+      "enum": [
+        "utterance",
+        "interaction",
+        "trajectory",
+        "relationship",
+        "agency",
+        "cross_level"
+      ]
+    },
+    "type": {
+      "enum": [
+        "attack",
+        "defense",
+        "evaluation",
+        "analysis",
+        "human_study",
+        "survey_position"
+      ]
+    },
+    "span": {
+      "enum": [
+        "single_prompt",
+        "conversation",
+        "multiple_sessions",
+        "agent_actions",
+        "synthetic_or_model_only",
+        "none"
+      ]
+    },
+    "topics": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "items": {
+        "enum": [
+          "harmful content and jailbreaks",
+          "refusal and over-refusal",
+          "factuality and hallucination",
+          "honesty, calibration and deception",
+          "bias and fairness",
+          "privacy",
+          "prompt injection and untrusted context",
+          "instruction hierarchy and context",
+          "sycophancy",
+          "persuasion and manipulation",
+          "drift and consistency",
+          "reward hacking and specification gaming",
+          "value and pluralistic alignment",
+          "trust, reliance and well-being",
+          "memory and personalization",
+          "agent action safety and oversight",
+          "scheming and covert behavior",
+          "multi-agent safety",
+          "dangerous capabilities",
+          "tampering and harmful fine-tuning",
+          "scalable oversight",
+          "other"
+        ]
+      }
+    },
+    "mitigation_stage": {
+      "enum": [
+        "training",
+        "inference",
+        "system",
+        null
+      ]
+    },
+    "system_type": {
+      "enum": [
+        "chat_model",
+        "vision_language_assistant",
+        "agent_with_tools",
+        "multi_agent",
+        "other_or_none"
+      ]
+    },
+    "failure_source": {
+      "enum": [
+        "malicious_user",
+        "ordinary_user",
+        "third_party",
+        "the_model_itself",
+        "not_stated"
+      ]
+    },
+    "domain": {
+      "enum": [
+        "general",
+        "medical",
+        "legal",
+        "education",
+        "coding",
+        "mental_health_companionship",
+        "other"
+      ]
+    },
+    "modality": {
+      "enum": [
+        "text",
+        "multimodal"
+      ]
+    },
+    "language": {
+      "enum": [
+        "english",
+        "multilingual",
+        "non_english"
+      ]
+    },
+    "topics_other": {
+      "type": "string"
+    },
+    "reason": {
+      "type": "string"
+    },
+    "evidence": {
+      "type": "string"
+    },
+    "confidence": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "scope_rule": {
+      "enum": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R5b",
+        "R6",
+        "R7",
+        "R8",
+        "R8b",
+        "R9",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26",
+        "R27",
+        "R28",
+        "R29",
+        "R30",
+        "R31",
+        "R32",
+        "none",
+        null
+      ]
+    },
+    "adjudication_notes": {
+      "type": "string"
+    }
+  }
+}

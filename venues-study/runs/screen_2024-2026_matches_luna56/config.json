@@ -1,0 +1,15 @@
+{
+ "run": "screen_2024-2026_matches_luna56",
+ "set": "matches",
+ "years": "2024-2026",
+ "backend": "openai",
+ "model": "gpt-5.6-luna",
+ "effort": "medium",
+ "papers_per_request": 20,
+ "prompt": "screen_ml_v1.txt",
+ "prompt_sha256": "9b3ed434728f07d114b22a2c5f30aacb525e966c837ffbfe7424f92c5674a573",
+ "schema": "screen.json",
+ "papers": 20787,
+ "requests": 1040,
+ "prepared_at": "2026-11-25T06:45:03.717077+00:00"
+}
