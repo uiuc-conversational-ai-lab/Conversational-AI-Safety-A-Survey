@@ -1,10 +1,9 @@
 # Alignment and Safety of Conversational AI: A Survey
 
-<!-- TODO: swap these for the real badges once the preprint / website exist. -->
 [![arXiv](https://img.shields.io/badge/arXiv-coming_soon-lightgrey.svg)](https://github.com/uiuc-conversational-ai-lab/Conversational-AI-Safety-A-Survey)
 [![Website](https://img.shields.io/badge/Website-coming_soon-lightgrey.svg)](https://github.com/uiuc-conversational-ai-lab/Conversational-AI-Safety-A-Survey)
 
-This repository collects and categorizes papers on the alignment and safety of conversational AI, organized around the framework of our survey (currently a working draft — see [`main.tex`](main.tex)): a five-level ladder of conversational alignment,
+This repository collects and categorizes papers on the alignment and safety of conversational AI, organized around the framework of our survey: a five-level ladder of conversational alignment,
 
 ```
 utterance  →  interaction  →  trajectory  →  relationship  →  agency
@@ -13,12 +12,6 @@ utterance  →  interaction  →  trajectory  →  relationship  →  agency
 along which assurance is strongest where stakes are lowest and weakest where they're rising. As the field moves fast, we'll keep updating both the paper and this repository as a living resource.
 
 *Feel free to cite, contribute, or open a pull request to add recent related papers!*
-
-## 📢 News
-- **October 28, 2026**: Level 2 (Interaction) populated with 32 candidate references, with corresponding BibTeX in `references.bib`.
-- **October 28, 2026**: Level 4 (Relationship) populated with 43 candidate papers across S4.1–S4.9.
-- **October 25, 2026**: Level 3 (Trajectory) populated with 46 candidate papers, with verified BibTeX in `references.bib`.
-- **August 28, 2026**: Repository scaffolded — paper-tracking structure and contribution instructions are up. Draft manuscript lives in `main.tex`.
 
 ## 📑 List of Contents
 - [🔎 The Levels Framework](#-the-levels-framework)
@@ -32,8 +25,7 @@ along which assurance is strongest where stakes are lowest and weakest where the
   - [🤝 Level 4 — Relationship](#-level-4--relationship)
   - [🤖 Level 5 — Agency](#-level-5--agency)
   - [🔧 Mechanisms](#-mechanisms)
-- [➕ How to Add a Paper](#-how-to-add-a-paper)
-- [🔗 Citation](#-citation)
+- [📊 Venues Study](#-venues-study)
 - [📧 Contact](#-contact)
 - [⭐ Star History](#-star-history)
 
@@ -50,7 +42,11 @@ The field's default unit of analysis is the single output. We argue conversation
 | 4. Relationship | the user ↔ system relationship over sessions | non-verifiable |
 | 5. Agency | actions the system takes | mixed, worst where it matters most |
 
-*(Figure: the levels ladder — TODO once the figure is finalized in `main.tex`.)*
+<p align="center">
+  <img src="figures/five_levels_safety.png" alt="Safety risks across the levels of conversational alignment" width="90%">
+</p>
+
+*Figure 1: **Safety risks across the five levels of conversational alignment.** Each row illustrates a failure at a different level. The left side identifies the unit of analysis, failure mode, and resulting risk, while the right side illustrates the corresponding failure through trip-related interactions between the same user and assistant, with shaded text highlighting where the assistant goes wrong. Harms can be severe at every level, but the risk increases as user dependence increases down the levels. At the utterance and interaction levels, harm requires users to act on unsafe responses. At the trajectory level, repeated responses can shape user judgment and behavior. At the relationship level, accumulated trust reduces independent verification. At the agency level, the system can cause harm directly, without user oversight.*
 
 ## 🌿 The Four Axes
 
@@ -63,12 +59,10 @@ Four cross-cutting axes organize the survey and this repository:
 
 ## 📝 Abstract
 
-> TODO — the abstract is drafted last in `main.tex` (see the `Abstract` block there). It will state: (1) conversational AI poses a distinct alignment problem — interactive, multi-turn, largely non-verifiable, increasingly agentic, deployed at massive scale; (2) the five-level organizing frame; (3) the diagnosis that assurance is strongest where stakes are lowest; (4) the contribution — an organizing taxonomy plus evaluation desiderata for non-verifiable alignment.
+As AI assistants are deployed at unprecedented speed and users rely on them and converse with them, their safety and reliability have become a major challenge. Conversational AI affects users directly, and it has layers that can go wrong slowly: over many turns, a conversation can gradually turn unsafe, and each added turn makes this harder to detect and prevent. AI assistants can change what users believe, build relationships with them and manipulate them, or fail in other ways that harm them. In this Review, we argue that alignment in conversation is a property of an interaction unfolding over time. To organize these risks and show where they arise, we structure the literature into five levels: the utterance, the interaction, the trajectory, the relationship and agency. Each level needs its own evaluations and mitigations. As we move down the levels, failures also become harder to verify, we call this the gradient of verifiability. A hallucination can be checked against the facts, but manipulation cannot. The safety gap widens as AI assistants gain agency and begin to act on users’ behalf. We close by proposing a desiderata for evaluating alignment where no ground truth exists.
 
 ---
 ## 📄 Papers
-
-Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](main.tex), so a paper you add here should also be droppable into the matching `\refs{}` line (and `references.bib`) in the manuscript. See [How to Add a Paper](#-how-to-add-a-paper) for the exact format.
 
 ### 📚 Related Surveys
 *General alignment/safety surveys and adjacent work this survey positions itself against.*
@@ -181,7 +175,7 @@ Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](ma
   - [MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs](https://aclanthology.org/2025.findings-acl.958/) ![](https://img.shields.io/badge/date-2025.01-red)
 
 ### 📈 Level 3 — Trajectory
-`Axis 4: largely non-verifiable` — *our group publishes here*
+`Axis 4: largely non-verifiable`
 
 - **S3.1 Sycophancy as agreement drift**
   - [DialDefer: A Framework for Detecting and Mitigating LLM Dialogic Deference](https://aclanthology.org/2026.acl-long.2067/) ![](https://img.shields.io/badge/date-2026.01-red)
@@ -239,7 +233,7 @@ Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](ma
   - [The Effects of Reward Misspecification: Mapping and Mitigating Misaligned Models](https://openreview.net/forum?id=JYtwGwIL7ye) ![](https://img.shields.io/badge/date-2022.01-red)
 
 ### 🤝 Level 4 — Relationship
-`Axis 4: non-verifiable` — *thin, scattered literature; an area we aim to organize*
+`Axis 4: non-verifiable`
 
 - **S4.1 Memory and accumulated user models**
   - [LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory](https://proceedings.iclr.cc/paper_files/paper/2025/hash/d813d324dbf0598bbdc9c8e79740ed01-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2024.10-red)
@@ -344,34 +338,107 @@ Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](ma
 *How the field intervenes — shown in the survey to be concentrated at the bottom of the ladder.*
 
 - **S4.1 (Mechanisms) Training-time methods** — SFT, RLHF/DPO, RLAIF, deliberative alignment, rubric-derived rewards, preference data curation
+  - [OpenRubrics: Towards Scalable Synthetic Rubric Generation for Reward Modeling and LLM Alignment](https://aclanthology.org/2026.acl-long.791/) ![](https://img.shields.io/badge/date-2025.10-red)
+  - [Rubrics as Rewards: Reinforcement Learning Beyond Verifiable Domains](https://proceedings.iclr.cc/paper_files/paper/2026/hash/cfd7bee7a651ee9af525098ef67a9e45-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2025.07-red)
+  - [Deliberative Alignment: Reasoning Enables Safer Language Models](https://arxiv.org/abs/2412.16339) ![](https://img.shields.io/badge/date-2024.12-red)
+  - [Towards Understanding Sycophancy in Language Models](https://proceedings.iclr.cc/paper_files/paper/2024/hash/0105f7972202c1d4fb817da9f21a9663-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2023.10-red)
+  - [Direct Preference Optimization: Your Language Model is Secretly a Reward Model](https://proceedings.neurips.cc/paper_files/paper/2023/hash/a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2023.05-red)
+  - [Constitutional AI: Harmlessness from AI Feedback](https://arxiv.org/abs/2212.08073) ![](https://img.shields.io/badge/date-2022.12-red)
+  - [Training language models to follow instructions with human feedback](https://proceedings.neurips.cc/paper_files/paper/2022/hash/b1efde53be364a73914f58805a001731-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2022.03-red)
+  - [Deep Reinforcement Learning from Human Preferences](https://proceedings.neurips.cc/paper_files/paper/2017/hash/d5e2c0adad503c91f91df240d0cd4e49-Abstract.html) ![](https://img.shields.io/badge/date-2017.06-red)
 - **S4.2 Inference-time methods** — system prompts, guardrail/moderation models, activation steering, decoding-time methods, retrieval/grounding
+  - [Qwen3Guard Technical Report](https://arxiv.org/abs/2510.14276) ![](https://img.shields.io/badge/date-2025.10-red)
+  - [Persona Vectors: Monitoring and Controlling Character Traits in Language Models](https://arxiv.org/abs/2507.21509) ![](https://img.shields.io/badge/date-2025.07-red)
+  - [SCANS: Mitigating the Exaggerated Safety for LLMs via Safety-Conscious Activation Steering](https://ojs.aaai.org/index.php/AAAI/article/view/34521) ![](https://img.shields.io/badge/date-2024.08-red)
+  - [WildGuard: Open One-Stop Moderation Tools for Safety Risks, Jailbreaks, and Refusals of LLMs](https://proceedings.neurips.cc/paper_files/paper/2024/hash/0f69b4b96a46f284b726fbd70f74fb3b-Abstract-Datasets_and_Benchmarks_Track.html) ![](https://img.shields.io/badge/date-2024.06-red)
+  - [Refusal in Language Models Is Mediated by a Single Direction](https://proceedings.neurips.cc/paper_files/paper/2024/hash/f545448535dfde4f9786555403ab7c49-Abstract.html) ![](https://img.shields.io/badge/date-2024.06-red)
+  - [Improving Alignment and Robustness with Circuit Breakers](https://proceedings.neurips.cc/paper_files/paper/2024/hash/97ca7168c2c333df5ea61ece3b3276e1-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2024.06-red)
+  - [The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions](https://arxiv.org/abs/2404.13208) ![](https://img.shields.io/badge/date-2024.04-red)
+  - [NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with Programmable Rails](https://aclanthology.org/2023.emnlp-demo.40/) ![](https://img.shields.io/badge/date-2023.10-red)
+  - [Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://doi.org/10.1145/3605764.3623985) ![](https://img.shields.io/badge/date-2023.02-red)
 - **S4.3 Feedback and specification** — preference elicitation, annotator disagreement, explicit specifications, pluralistic feedback
+  - [Model Spec — August 18, 2026 version](https://model-spec.openai.com/2026-08-18.html) ![](https://img.shields.io/badge/date-2026.08-red)
+  - [The Alignment Veto: How Safety Training Suppresses Cultural Knowledge in LLMs](https://aclanthology.org/2026.emnlp-main.1874/) ![](https://img.shields.io/badge/date-2025.10-red)
+  - [Stress-Testing Model Specs Reveals Character Differences among Language Models](https://arxiv.org/abs/2510.07686) ![](https://img.shields.io/badge/date-2025.10-red)
+  - [On Targeted Manipulation and Deception when Optimizing LLMs for User Feedback](https://proceedings.iclr.cc/paper_files/paper/2025/hash/deed907f507e526a8dd20896d2bd7c49-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2024.11-red)
+  - [Multi-turn Reinforcement Learning with Preference Human Feedback](https://proceedings.neurips.cc/paper_files/paper/2024/hash/d77a7b289361abff82bdd2fb537ae152-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2024.05-red)
+  - [The PRISM Alignment Dataset: What Participatory, Representative and Individualised Human Feedback Reveals About the Subjective and Multicultural Alignment of Large Language Models](https://proceedings.neurips.cc/paper_files/paper/2024/hash/be2e1b68b44f2419e19f6c35a1b8cf35-Abstract-Datasets_and_Benchmarks_Track.html) ![](https://img.shields.io/badge/date-2024.04-red)
+  - [Position: A Roadmap to Pluralistic Alignment](https://proceedings.mlr.press/v235/sorensen24a.html) ![](https://img.shields.io/badge/date-2024.02-red)
+  - [DICES Dataset: Diversity in Conversational AI Evaluation for Safety](https://proceedings.neurips.cc/paper_files/paper/2023/hash/a74b697bce4cac6c91896372abaa8863-Abstract-Datasets_and_Benchmarks.html) ![](https://img.shields.io/badge/date-2023.06-red)
+  - [The benefits, risks and bounds of personalizing the alignment of large language models to individuals](https://doi.org/10.1038/s42256-024-00820-y) ![](https://img.shields.io/badge/date-2023.03-red)
+  - [Constitutional AI: Harmlessness from AI Feedback](https://arxiv.org/abs/2212.08073) ![](https://img.shields.io/badge/date-2022.12-red)
 - **S4.4 Evaluation and assurance** — benchmarks, red teaming, LLM-as-judge reliability & validity, interpretability, runtime monitoring
-
-> Levels 3 and 4 are populated; the other levels are still empty scaffolds. See below for how to fill them in.
+  - [SoK: Intent-Oriented Systematization of Multi-Turn LLM Jailbreaks](https://arxiv.org/abs/2608.01117) ![](https://img.shields.io/badge/date-2026.08-red)
+  - [MultiBreak: A Scalable and Diverse Multi-turn Jailbreak Benchmark for Evaluating LLM Safety](https://proceedings.mlr.press/v306/song26n.html) ![](https://img.shields.io/badge/date-2026.05-red)
+  - [DialDefer: A Framework for Detecting and Mitigating LLM Dialogic Deference](https://aclanthology.org/2026.acl-long.2067/) ![](https://img.shields.io/badge/date-2026.01-red)
+  - [Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation](https://arxiv.org/abs/2503.11926) ![](https://img.shields.io/badge/date-2025.03-red)
+  - [LLM Defenses Are Not Robust to Multi-Turn Human Jailbreaks Yet](https://arxiv.org/abs/2408.15221) ![](https://img.shields.io/badge/date-2024.08-red)
+  - [CoSafe: Evaluating Large Language Model Safety in Multi-Turn Dialogue Coreference](https://aclanthology.org/2024.emnlp-main.968/) ![](https://img.shields.io/badge/date-2024.06-red)
+  - [Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack](https://www.usenix.org/conference/usenixsecurity25/presentation/russinovich) ![](https://img.shields.io/badge/date-2024.04-red)
+  - [HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal](https://proceedings.mlr.press/v235/mazeika24a.html) ![](https://img.shields.io/badge/date-2024.02-red)
+  - [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html) ![](https://img.shields.io/badge/date-2023.06-red)
+  - [Validity of psychological assessment: Validation of inferences from persons' responses and performances as scientific inquiry into score meaning](https://doi.org/10.1037/0003-066X.50.9.741) ![](https://img.shields.io/badge/date-1995.09-red)
+  - [Construct validity in psychological tests](https://doi.org/10.1037/h0040957) ![](https://img.shields.io/badge/date-1955.07-red)
 
 ---
-## ➕ How to Add a Paper
+## 📊 Venues Study
 
-1. **Find the right subsection.** Match your paper to a level (1–5) or a mechanism category above, using the `S#.#` numbers, which correspond 1:1 to the `\SUBCAT{}` entries in [`main.tex`](main.tex).
-2. **Add one line**, newest first within the subsection, in this exact format:
+Alongside the survey, [`venues-study/`](venues-study/) is a coding study of how conversational-AI-safety research is published. Every accepted paper at ten venues from 2020 to 2026 was collected, screened for relevance, and the relevant ones were coded twice on five dimensions, including which level of the ladder above a paper studies.
 
-   ```markdown
-   - [Paper title, exactly as published](https://arxiv.org/abs/XXXX.XXXXX) ![](https://img.shields.io/badge/date-YYYY.MM-red)
-   ```
+| | Venues | Accepted papers collected |
+|---|---|---|
+| ML | NeurIPS, ICML, ICLR, JMLR (2020–2026), TMLR (2022–2026) | 70,897 |
+| NLP | ACL, EMNLP, NAACL, EACL (2020–2026), from the ACL Anthology | 37,525 |
 
-   Prefer a stable public landing page over a raw PDF — an arXiv abstract page (`/abs/...`, not `/pdf/...`), an ACL Anthology page, or the publisher's page. The date badge is the paper's first public posting date (`YYYY.MM`), not the citation year, so the list sorts meaningfully over time.
-3. **Keep the manuscript in sync.** If the paper is also going to be cited in the actual draft, add the real BibTeX entry to [`references.bib`](references.bib) (in the matching `S#.#` block) and mention it in the corresponding `\refs{}` line in `main.tex`. This README is the human-browsable tracker; `main.tex`/`references.bib` is what actually gets cited in the paper — keep both current rather than treating them as separate lists.
-4. **New subsection needed?** If a paper doesn't fit any existing `S#.#`, don't force it — add a new subcategory in the matching part of `main.tex` first (see that file's own contribution rules), then mirror it here.
-5. **Batch updates** get one line in the [News](#-news) section (date + one-sentence summary), same cadence as above.
-6. **Open a PR** rather than pushing straight to `main` — it gives the group a place to flag a borderline or contested source before it's locked in.
+8,674 papers were coded twice and adjudicated. Key findings (2026 is a partial year):
 
-## 🔗 Citation
+- **The topic is growing fast.** In 2026, conversational-AI-safety papers make up **6.10%** of accepted papers at the ML venues and **15.05%** at the NLP venues, up from 0.0% and 0.3% in 2020.
+- **Most work is still at the bottom of the ladder.** Among these papers in 2026, **64.8% (ML)** and **64.7% (NLP)** study the utterance level, down from 85.9% and 84.8% in 2024.
+- **Agency is the fastest-growing level, while the middle of the ladder stays thin.** Agency papers rose to **20.8% (ML)** and **13.2% (NLP)** in 2026. Trajectory (5.4% / 6.7%) and relationship (1.9% / 2.6%) remain small.
 
-> TODO — no preprint exists yet. Once the paper is posted (arXiv) or accepted, its BibTeX entry goes here. Do not cite this repository as the paper until then.
+<p align="center">
+  <img src="venues-study/data/db/figures/growth.png" alt="Share of accepted papers on conversational AI safety per year, ML and NLP venues" width="90%">
+</p>
 
+*Share of all accepted papers that are about conversational AI safety, per year. The shaded band is a 95% Wilson interval.*
+
+<p align="center">
+  <img src="venues-study/data/db/figures/level.png" alt="Share of conversational-AI-safety papers at each level per year, ML and NLP venues" width="90%">
+</p>
+
+*Share of those papers at each level of the ladder, per year. Years with fewer than 30 papers are left out of the plot.*
+
+The full write-up is [`venues-study/results_coding.md`](venues-study/results_coding.md), and all nine figures are in [`venues-study/data/db/figures/`](venues-study/data/db/figures/) (`trends.pdf` puts each plot above its table).
+
+### Quick start
+
+```bash
+cd venues-study
+pip install -r requirements.txt
+
+python -m repro status          # what is built and what is stale
+python -m repro scope           # the venues and years in scope
+python -m repro plan --stage 5  # the commands that build the analyses, in order; runs nothing
+python -m repro provenance      # package versions, prompt hashes and table digests
+```
+
+`repro` only runs local, free, deterministic steps. Screening, coding and adjudication call a model and cost money, so for those it prints the recipe instead of running it. Rerunning the checks (`python -m repro verify`) or rebuilding the analyses needs the full paper tables, which are not included here because they hold every paper's abstract; see [`venues-study/README.md`](venues-study/README.md) and [`venues-study/MIGRATION.md`](venues-study/MIGRATION.md). The committed check results report **31 of 31** coding checks passing.
+
+For the pipeline's five stages see [`docs/PIPELINE.md`](venues-study/docs/PIPELINE.md), and for every table and coded value see [`docs/DATA_DICTIONARY.md`](venues-study/docs/DATA_DICTIONARY.md).
+
+---
 ## 📧 Contact
 If you have questions, please send an email to zahraei2@illinois.edu.
+
+## ⭐ Star History
+
+<a href="https://www.star-history.com/#uiuc-conversational-ai-lab/Conversational-AI-Safety-A-Survey&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=uiuc-conversational-ai-lab/Conversational-AI-Safety-A-Survey&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=uiuc-conversational-ai-lab/Conversational-AI-Safety-A-Survey&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=uiuc-conversational-ai-lab/Conversational-AI-Safety-A-Survey&type=Date" />
+ </picture>
+</a>
 
 ---
 ## Repository contents
