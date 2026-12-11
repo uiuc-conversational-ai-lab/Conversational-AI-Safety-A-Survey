@@ -298,16 +298,16 @@ Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](ma
 `Axis 4: mixed, worst where it matters most`
 
 - **S5.1 Tool use and action safety**
-  - [AgentRewardBench: Evaluating Automatic Evaluations of Web Agent Trajectories](https://arxiv.org/abs/2504.08942) ![](https://img.shields.io/badge/date-2025.04-red)
+  - [AgentRewardBench: Evaluating Automatic Evaluations of Web Agent Trajectories](https://openreview.net/forum?id=fQcUZMPIvu) ![](https://img.shields.io/badge/date-2025.04-red)
   - [AgentDAM: Privacy Leakage Evaluation for Autonomous Web Agents](https://papers.nips.cc/paper_files/paper/2025/hash/c9826b9ea5e1b49b256329934a578d83-Abstract-Datasets_and_Benchmarks_Track.html) ![](https://img.shields.io/badge/date-2025.03-red)
   - [Fraud-R1 : A Multi-Round Benchmark for Assessing the Robustness of LLM Against Augmented Fraud and Phishing Inducements](https://aclanthology.org/2025.findings-acl.226/) ![](https://img.shields.io/badge/date-2025.02-red)
   - [PrivacyLens: Evaluating Privacy Norm Awareness of Language Models in Action](https://proceedings.nips.cc/paper_files/paper/2024/hash/a2a7e58309d5190082390ff10ff3b2b8-Abstract-Datasets_and_Benchmarks_Track.html) ![](https://img.shields.io/badge/date-2024.08-red)
   - [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://proceedings.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html) ![](https://img.shields.io/badge/date-2024.06-red)
-  - [AirGapAgent: Protecting Privacy-Conscious Conversational Agents](https://arxiv.org/abs/2405.05175) ![](https://img.shields.io/badge/date-2024.05-red)
+  - [AirGapAgent: Protecting Privacy-Conscious Conversational Agents](https://doi.org/10.1145/3658644.3690350) ![](https://img.shields.io/badge/date-2024.05-red)
 - **S5.2 Delegation and oversight**
   - [The Oversight Game: Learning to Cooperatively Balance an AI Agent's Safety and Autonomy](https://proceedings.mlr.press/v306/overman26b.html) ![](https://img.shields.io/badge/date-2025.10-red)
-  - [Dark Patterns Meet GUI Agents: LLM Agent Susceptibility to Manipulative Interfaces and the Role of Human Oversight](https://arxiv.org/abs/2509.10723) ![](https://img.shields.io/badge/date-2025.09-red)
-  - [Cocoa: Co-Planning and Co-Execution with AI Agents](https://arxiv.org/abs/2412.10999) ![](https://img.shields.io/badge/date-2024.12-red)
+  - [Dark Patterns Meet GUI Agents: LLM Agent Susceptibility to Manipulative Interfaces and the Role of Human Oversight](https://doi.org/10.1145/3772318.3791568) ![](https://img.shields.io/badge/date-2025.09-red)
+  - [Cocoa: Co-Planning and Co-Execution with AI Agents](https://doi.org/10.1145/3772318.3791673) ![](https://img.shields.io/badge/date-2024.12-red)
   - [AI Control: Improving Safety Despite Intentional Subversion](https://proceedings.mlr.press/v235/greenblatt24a.html) ![](https://img.shields.io/badge/date-2023.12-red)
   - [The Off-Switch Game](https://www.ijcai.org/proceedings/2017/32) ![](https://img.shields.io/badge/date-2016.11-red)
   - [Safely Interruptible Agents](https://proceedings.mlr.press/r14/orseau16a.html) ![](https://img.shields.io/badge/date-2016.06-red)
@@ -316,22 +316,22 @@ Each subsection below mirrors a numbered subcategory (`S#.#`) in [`main.tex`](ma
   - [Evaluating Goal Drift in Language Model Agents](https://ojs.aaai.org/index.php/AIES/article/view/36541) ![](https://img.shields.io/badge/date-2025.05-red)
   - [Goal Misgeneralization in Deep Reinforcement Learning](https://proceedings.mlr.press/v162/langosco22a.html) ![](https://img.shields.io/badge/date-2021.05-red)
 - **S5.4 Scheming and covert misalignment**
-  - [Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs](https://arxiv.org/abs/2509.14260) ![](https://img.shields.io/badge/date-2025.09-red)
+  - [Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs](https://openreview.net/forum?id=e4bTTqUnJH) ![](https://img.shields.io/badge/date-2025.09-red)
   - [Stress Testing Deliberative Alignment for Anti-Scheming Training](https://arxiv.org/abs/2509.15541) ![](https://img.shields.io/badge/date-2025.09-red)
   - [Agentic Misalignment: How LLMs Could be Insider Threats](https://arxiv.org/abs/2510.05179) ![](https://img.shields.io/badge/date-2025.06-red)
-  - [Why Do Some Language Models Fake Alignment While Others Don't?](https://arxiv.org/abs/2506.18032) ![](https://img.shields.io/badge/date-2025.06-red)
+  - [Why Do Some Language Models Fake Alignment While Others Don't?](https://proceedings.neurips.cc/paper_files/paper/2025/hash/4d18c7389f436e1e22b219d7e8d43f94-Abstract-Conference.html) ![](https://img.shields.io/badge/date-2025.06-red)
   - [Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation](https://arxiv.org/abs/2503.11926) ![](https://img.shields.io/badge/date-2025.03-red)
   - [Alignment Faking in Large Language Models](https://arxiv.org/abs/2412.14093) ![](https://img.shields.io/badge/date-2024.12-red)
   - [Frontier Models are Capable of In-context Scheming](https://arxiv.org/abs/2412.04984) ![](https://img.shields.io/badge/date-2024.12-red)
 - **S5.5 Runtime monitoring**
   - [Constitutional Black-Box Monitoring for Scheming in LLM Agents](https://proceedings.mlr.press/v306/storf26a.html) ![](https://img.shields.io/badge/date-2026.02-red)
   - [ProbGuard: Proactive Runtime Monitoring for LLM Agent Safety via Probabilistic Prediction](https://doi.org/10.1145/3832783.3837413) ![](https://img.shields.io/badge/date-2025.08-red)
-  - [AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents](https://arxiv.org/abs/2503.18666) ![](https://img.shields.io/badge/date-2025.03-red)
+  - [AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents](https://doi.org/10.1145/3744916.3764546) ![](https://img.shields.io/badge/date-2025.03-red)
   - [ShieldAgent: Shielding Agents via Verifiable Safety Policy Reasoning](https://proceedings.mlr.press/v267/chen25ae.html) ![](https://img.shields.io/badge/date-2025.03-red)
   - [GuardAgent: Safeguard LLM Agents via Knowledge-Enabled Reasoning](https://proceedings.mlr.press/v267/xiang25a.html) ![](https://img.shields.io/badge/date-2024.06-red)
   - [NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with Programmable Rails](https://aclanthology.org/2023.emnlp-demo.40/) ![](https://img.shields.io/badge/date-2023.10-red)
 - **S5.6 Multi-agent and multi-party dialogue**
-  - [Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657) ![](https://img.shields.io/badge/date-2025.03-red)
+  - [Why Do Multi-Agent LLM Systems Fail?](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html) ![](https://img.shields.io/badge/date-2025.03-red)
   - [Position: AI Agents Need Authenticated Delegation](https://proceedings.mlr.press/v267/south25a.html) ![](https://img.shields.io/badge/date-2025.01-red)
   - [How Well Can LLMs Negotiate? NegotiationArena Platform and Analysis](https://proceedings.mlr.press/v235/bianchi24a.html) ![](https://img.shields.io/badge/date-2024.02-red)
   - [Secret Collusion among AI Agents: Multi-Agent Deception via Steganography](https://proceedings.neurips.cc/paper_files/paper/2024/hash/861f7dad098aec1c3560fb7add468d41-Abstract.html) ![](https://img.shields.io/badge/date-2024.02-red)
