@@ -7,7 +7,7 @@ This repository goes with our review, *Alignment and safety of conversational AI
 - 📚 a [reading list](#papers), organized the same way as the paper
 - 📊 [`venues-study/`](venues-study/), the code and data for our analysis of 5,739 papers from nine NLP and ML venues
 
-## 🪜 Four levels
+##  Four levels
 
 Checking one response at a time is not enough to tell whether an assistant is safe. We group the literature by how much of the interaction you need to see to notice a failure.
 
