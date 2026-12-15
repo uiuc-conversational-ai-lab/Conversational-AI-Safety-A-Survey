@@ -1,0 +1,6 @@
+level,single_prompt,conversation,multiple_sessions,agent_actions,synthetic_or_model_only,none
+utterance,3715,61,0,25,275,73
+dialogue,323,435,2,9,11,10
+multi_session,31,17,27,4,2,9
+agency,31,25,0,569,22,18
+cross_level,5,0,0,1,0,39
