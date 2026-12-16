@@ -1,0 +1,17 @@
+{
+  "run": "screen_ml_2020-2023",
+  "set": "matches",
+  "years": "2020-2023",
+  "backend": "openai",
+  "model": "gpt-5.6-luna",
+  "effort": "medium",
+  "papers_per_request": 20,
+  "papers": 4109,
+  "family": "ml",
+  "prompt": "screen_ml_v1b.txt",
+  "prompt_sha256": "329669f23cd39eea2f58040c2999c6b7ec7411419f5252112b73534ad6bbaf95",
+  "rescreen_of": null,
+  "schema": "screen.json",
+  "requests": 206,
+  "prepared_at": "2026-11-26T21:35:22.355684+00:00"
+}

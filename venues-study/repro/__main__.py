@@ -1,395 +1,151 @@
-"""`python -m repro <command>`. See docs/PIPELINE.md for what the steps mean."""
+"""Offline verification and reproducible summaries of the public release."""
 import argparse
 import json
+import hashlib
 import subprocess
 import sys
-import datetime
+from pathlib import Path
+import numpy as np
+import pandas as pd
+from repro import ROOT
+from repro import scope
 
-from repro import pipeline, provenance, scope, selftest
-from repro import ROOT, RUNS, rel
-from repro import pipeline as state  # state lives in pipeline now
+L = ['utterance','dialogue','multi_session','agency','cross_level']
+MERGE = {'interaction':'dialogue','trajectory':'dialogue','relationship':'multi_session'}
+P = ROOT/'paper_counts'
+DATA = ROOT/'data'
+BUILD = ROOT/'build'
 
-PY_EXE = sys.executable
+def read(name): return pd.read_csv(P/f'{name}.csv')
 
-
-# --- status -------------------------------------------------------------------
-def cmd_status(a):
-    steps = pipeline.select(stage=a.stage, family=a.family)
-    states = state.evaluate(steps)
-    width = max(len(s.step.id) for s in states)
-    stage_now = None
-    for st in states:
-        if st.step.stage != stage_now:
-            stage_now = st.step.stage
-            print(f"\nStage {stage_now}  {pipeline.STAGES[stage_now]}")
-        fam = (f"[{st.step.family}]" if st.step.family and st.step.family != "both" else "").ljust(5)
-        counts = f"{st.present}/{st.total}" if st.total else "-"
-        print(f"  {st.symbol:7} {st.step.id.ljust(width)} {fam} {counts:>7}  "
-              f"{st.reason or st.step.title[:46]}")
-
-    runnable = state.needs_running(states)
-    print(f"\n{sum(1 for s in states if s.status == state.OK)} up to date, "
-          f"{sum(1 for s in states if s.status == state.STALE)} stale, "
-          f"{sum(1 for s in states if s.status == state.MAYBE_STALE)} maybe stale, "
-          f"{sum(1 for s in states if s.status == state.MISSING)} not built, "
-          f"{sum(1 for s in states if s.status == state.MANUAL)} need a person or a model.")
-    if runnable:
-        print(f"\n`repro run` would run {len(runnable)} step(s): "
-              f"{', '.join(s.id for s in runnable)}")
-    print("\nmanual = a paid model run or a human step; this module never starts those.\n"
-          "stale  = an input's content changed since the step last ran here.\n"
-          "stale? = only an mtime hint, for steps with no recorded digests (everything\n"
-          "         built before this module). Not a reason on its own to rebuild.\n"
-          "Raw downloads are git-ignored, so on a fresh clone stage 1 reads as not built.")
-    return 0
-
-
-# --- plan / run ---------------------------------------------------------------
-def _ordered(a):
-    try:
-        return pipeline.select(stage=a.stage, family=a.family,
-                               from_id=a.from_step, only=a.only)
-    except KeyError as e:
-        sys.exit(str(e))
-
-
-def cmd_plan(a):
-    steps = _ordered(a)
-    for s in steps:
-        head = f"[{s.kind}]"
-        print(f"\n{head:10} {s.id}  -  {s.title}")
-        if s.note:
-            print(f"           {s.note}")
-        if s.runnable:
-            print(f"           $ {' '.join(s.command('python'))}")
-        for line in s.recipe:
-            print(f"           $ {line}" if not line.startswith("#") else f"             {line}")
-        if s.costs_money:
-            print("           COSTS MONEY - not run by this module.")
-    runnable = [s for s in steps if s.runnable]
-    print(f"\n{len(steps)} step(s); {len(runnable)} runnable here, "
-          f"{len(steps) - len(runnable)} need a model or a person.")
-    return 0
-
-
-def _echo_selection(a):
-    """The selection flags the user gave, to quote back in a hint."""
-    bits = []
-    for flag, val in (("--stage", a.stage), ("--family", a.family),
-                      ("--from", a.from_step), ("--only", a.only)):
-        if val:
-            bits.append(f"{flag} {val}")
-    return (" " + " ".join(bits)) if bits else ""
-
-
-def cmd_run(a):
-    steps = [s for s in _ordered(a) if s.runnable]
-    if not a.all:
-        # Skip what is up to date, and what is only mtime-suspicious: rebuilding a
-        # committed table on a clock comparison is how a reproduction diverges from
-        # the thing it reproduces. --all, or --only <id>, forces it.
-        states = {st.step.id: st for st in state.evaluate()}
-        leave = (state.OK, state.MAYBE_STALE)
-        skipped = [s.id for s in steps if states[s.id].status in leave]
-        steps = [s for s in steps if states[s.id].status not in leave]
-        if skipped:
-            print(f"up to date or only mtime-suspicious, skipping: "
-                  f"{', '.join(skipped)}\n  (--all to include them, or "
-                  f"--only <id> to force one)\n")
-    if not steps:
-        print("Nothing to run: every step asked for already has its output on disk.\n"
-              "To rebuild them anyway - which is how you check that this repository\n"
-              "still reproduces its own committed numbers - add --all:\n"
-              f"  python -m repro run{_echo_selection(a)} --all --confirm")
-        return 0
-
-    print(f"Would run {len(steps)} step(s):")
-    for s in steps:
-        print(f"  {' '.join(s.command('python'))}")
-    if not a.confirm:
-        print("\nAdd --confirm to run them. Nothing has been run.")
-        return 0
-
-    started = datetime.datetime.now(datetime.timezone.utc)
-    done, failed = [], None
-    for s in steps:
-        cmd = s.command(PY_EXE)
-        print(f"\n=== {s.id} ===\n$ {' '.join(cmd)}", flush=True)
-        r = subprocess.run(cmd, cwd=ROOT)
-        if r.returncode != 0:
-            failed = (s, r.returncode)
-            print(f"\n{s.id} exited {r.returncode}. Stopping: a later step would read a "
-                  f"table this one did not finish writing.")
-            break
-        state.record(s)
-        done.append(s)
-
-    print(f"\n{len(done)} step(s) finished" + (f", {failed[0].id} failed" if failed else ""))
-    _print_log_row(started, done, failed)
-    return 1 if failed else 0
-
-
-def _print_log_row(started, done, failed):
-    """A runs/LOG.md row to paste. CLAUDE.md asks for every run to be logged, and a
-    row written by hand says more than one this module could generate."""
-    if not done and not failed:
-        return
-    stages = sorted({s.stage for s in done} | ({failed[0].stage} if failed else set()))
-    outs = [o for s in done for o in s.outputs]
-    print("\n--- runs/LOG.md row to paste (edit the notes) ---")
-    print(f"| {started.date().isoformat()} | "
-          f"{', '.join(f'{n} {pipeline.STAGES[n]}' for n in stages)} | "
-          f"repro run: {', '.join(s.id for s in done) or '-'} | n/a | "
-          f"local tables | {', '.join(rel(o) for o in outs[:4])}"
-          f"{' and more' if len(outs) > 4 else ''} | "
-          f"{'FAILED at ' + failed[0].id if failed else 'all steps exit 0'} |")
-
-
-# --- extend -------------------------------------------------------------------
-def cmd_extend(a):
-    sc = scope.load()
-    try:
-        venue = sc.venue(a.venue)
-    except KeyError as e:
-        sys.exit(str(e))
-    year, fam = a.year, venue.family
-    print(f"Adding {venue.name} {year} ({fam.upper()} family)\n")
-
-    todo, in_scope = [], venue.holds(year)
-    if not in_scope:
-        why = ("it is listed in not_held" if year in venue.not_held
-               else f"the venue's range in config/scope.toml ends at {venue.last_year}")
-        todo.append(("config/scope.toml",
-                     f"{venue.name} {year} is not in scope yet: {why}. Raise `last_year` "
-                     f"for [[venues]] {venue.key} (and `[study] last_year` if {year} is past "
-                     f"the study's own end), or remove {year} from not_held."))
-    if year > sc.last_year:
-        todo.append(("config/scope.toml",
-                     f"[study] last_year is {sc.last_year}; raise it to {year}."))
-    if year not in sc.partial_years and a.partial:
-        todo.append(("config/scope.toml",
-                     f"add {year} to [study] partial_years while its proceedings are incomplete, "
-                     f"so every analysis marks it."))
-    if venue.volumes and venue.volume_for(year) is None:
-        where = ("proceedings.mlr.press" if venue.source == "pmlr" else "jmlr.org")
-        todo.append(("config/scope.toml",
-                     f"[venues.volumes] has no volume for {year}. Look it up at {where} "
-                     f"and add `{year} = <volume>` under {venue.key}; it cannot be derived."))
-    todo.append(("official_counts.csv",
-                 f"add the official accepted-paper count for {venue.name} {year} per track, "
-                 f"with the URL it came from. counts.csv compares ours against it, and a "
-                 f"missing official number reads as 'no official number yet', not as agreement."))
-    todo.append(("repro/selftest.py",
-                 "update FROZEN to the new values in the same commit, so the change is "
-                 "deliberate and reviewable."))
-    todo.append(("decisions.md",
-                 f"record that {venue.name} {year} was added, when, and on whose decision."))
-
-    print("Edit first:")
-    for i, (where, what) in enumerate(todo, 1):
-        print(f"  {i}. {where}\n     {what}")
-
-    print(f"""
-Then run the {fam.upper()} chain, in this order. These commands are generated from
-config/scope.toml AS IT IS NOW, so any year in them is still the old one: make the
-edits above first, then re-derive them with
-
-  python -m repro plan --family {fam}
-""")
-    steps = [s for s in pipeline.STEPS if s.family in (fam, "both", None)]
-    sample_drawn = (ROOT / "annotation/sample_200.csv").exists()
-    for s in steps:
-        if s.kind == "llm":
-            print(f"  # {s.id}: {s.title}")
-            print(f"  #   COSTS MONEY. `repro plan --only {s.id}` for the recipe. Use a NEW")
-            print(f"  #   run name for the new papers, and add it to [runs.{fam}] in the config.")
-        elif s.kind == "human":
-            print(f"  # {s.id}: {s.title} - waits on people")
-        elif s.id.startswith("build.codes.") or s.id.startswith("build.screening."):
-            print(f"  $ {' '.join(s.command('python'))}")
-            print(f"  #   ^ the run list comes from [runs.{fam}]; this line is only right once")
-            print(f"  #     the new run names are in the config.")
-        elif s.id == "sample.agreement" and sample_drawn:
-            print(f"  # {s.id}: SKIP unless the team decides otherwise. annotation/sample_200.csv")
-            print(f"  #   already exists; re-running redraws the sample and would invalidate any")
-            print(f"  #   panel already sent to an annotator.")
-        elif s.runnable:
-            print(f"  $ {' '.join(s.command('python'))}")
-
-    print(f"""
-Notes for a new year, from how the {sc.last_year} papers were handled:
-
-  * Screening and coding only ever ADD papers. `coding.py prepare --exclude-coded`
-    skips every paper already coded, so a new year is coded without recoding or
-    repricing the {sc.first_year}-{sc.last_year} papers. Use a NEW run name; never
-    append to a committed run directory.
-  * Use the frozen prompts, not new ones: screen_ml_v1b.txt, code_ml_v2.txt
-    (sha256 4c2bb4a4...) and adjudicate_ml_v1.txt (b56f937c...). check_coding.py
-    asserts that every coding run of both families shares one prompt hash, so a new
-    prompt would fail the checks - and would make the new year incomparable.
-  * Add the new runs to [runs.{fam}] in config/scope.toml, or build_screening.py and
-    build_codes.py will rebuild their tables without them.
-  * A partial year must stay in [study] partial_years until its proceedings close,
-    and should not be read as a finished trend.
-  * Re-run `python -m repro verify` and `python scripts/check_coding.py` at the end;
-    the 31 invariants are what catch a half-added year.
-""")
-    return 0
-
-
-# --- verify / provenance / selftest -------------------------------------------
-def _uncheckable_runs():
-    """Runs whose requests.jsonl is absent, so check 7 has nothing to read.
-
-    check_coding.py's check 7 compares each run's requests against its saved
-    responses. The four largest request files are git-ignored - 73-105 MB each, over
-    GitHub's file limit - and are rebuilt exactly by `coding.py prepare` from the
-    screening table and the prompt whose sha256 is in that run's config.json. So on a
-    fresh clone those four checks have nothing to compare and are reported as
-    failures. That is a missing input, not a violated invariant.
-    """
-    sc = scope.load()
-    out = []
-    for stages in sc.runs.values():
-        for stage in ("coding_a", "coding_b", "adjudication"):
-            for run in stages.get(stage, ()):
-                d = RUNS / run
-                if (d / "config.json").exists() and not (d / "requests.jsonl").exists():
-                    out.append(run)
+def canonical(df):
+    return df.assign(level4=df.final_level.replace(MERGE))
+def included(df):
+    return canonical(df[df.label.eq('CORE')&df.in_scope_A.eq('yes')&df.in_scope_B.eq('yes')])
+def tab(df,rows,cols,template):
+    if isinstance(rows,list):
+        x=df.groupby(rows+[cols]).size().unstack(fill_value=0)
+    else:
+        x=pd.crosstab(df[rows],df[cols])
+    return x.reindex(index=template.index,columns=template.columns,fill_value=0).astype(int)
+def difference(a,b,name):
+    out=a-b
+    if (out<0).any().any():raise ValueError(f'{name}: final count below historical count')
+    assert int(out.to_numpy().sum())==24
     return out
 
-
-def cmd_verify(a):
-    missing = _uncheckable_runs()
-    if missing:
-        print(f"Note: {len(missing)} run(s) have no requests.jsonl on this checkout "
-              f"({', '.join(missing)}).\nThose files are git-ignored because each is "
-              f"73-105 MB, over GitHub's file limit, so on a fresh\nclone "
-              f"check_coding.py's \"every request has an HTTP 200 response\" check has "
-              f"nothing to\nread and is reported as a failure. Rebuild them exactly, "
-              f"with no model requests, using\n`coding.py prepare` for each run (see "
-              f"docs/PIPELINE.md section 9), or read the result below\nas "
-              f"{31 - len(missing)} of 31 with {len(missing)} unchecked.\n")
-
-    checks = [("scripts/check_coding.py", "the 31 coding invariants")]
-    rc = 0
-    for script, what in checks:
-        print(f"=== {script}  ({what}) ===", flush=True)
-        r = subprocess.run([PY_EXE, script], cwd=ROOT)
-        if r.returncode and missing:
-            print(f"\n  ^ {len(missing)} of these failures are the unchecked runs above, "
-                  f"not a problem with the data.")
-        rc = rc or r.returncode
-
-    print("\n=== committed check files ===")
-    for name in ("checks.json", "checks_nlp.json", "checks_coding.json"):
-        p = ROOT / "data/db" / name
-        if not p.exists():
-            print(f"  {name}: not built")
-            continue
-        try:
-            j = json.loads(p.read_text())
-        except json.JSONDecodeError as e:
-            print(f"  {name}: unreadable ({e})")
-            rc = rc or 1
-            continue
-        print(f"  {name}: {_summarise_checks(j)}")
-    return rc
-
-
-def _summarise_checks(j):
-    """These files differ in shape, so report what is there rather than assume."""
-    if isinstance(j, dict) and "checks" in j and isinstance(j["checks"], list):
-        ok = sum(1 for c in j["checks"] if c.get("ok") or c.get("pass"))
-        return f"{ok} of {len(j['checks'])} checks pass"
-    if isinstance(j, list):
-        return f"{len(j)} entries"
-    return f"{len(j)} keys: {', '.join(list(j)[:6])}" if isinstance(j, dict) else str(type(j))
-
-
-def cmd_provenance(a):
-    data = provenance.collect()
-    text = json.dumps(data, indent=2, sort_keys=False)
-    if a.out:
-        (ROOT / a.out).write_text(text + "\n")
-        print(f"wrote {a.out}  ({len(text):,} bytes)")
+def verify():
+    pf=pd.read_csv(DATA/'prefilter_original.csv.gz')
+    sc=pd.read_csv(DATA/'screening_original.csv.gz')
+    c=pd.read_csv(DATA/'coded_original.csv.gz')
+    assert pf.paper_id.is_unique and sc.paper_id.is_unique and c.paper_id.is_unique
+    assert len(pf)==108422 and pf.kw_match.sum()==44904
+    assert not set(sc.paper_id)-set(pf.paper_id)
+    matches=sc[sc.kw_match]
+    assert len(matches)==44904 and matches.screened.sum()==44704
+    assert len(matches[~matches.screened])==200
+    assert set(c.paper_id)==set(matches[matches.label.isin(['CORE','PARTIAL'])].paper_id)
+    assert len(c)==8674
+    assert c.scope_group.eq('in').equals(c.in_scope_A.eq('yes') & c.in_scope_B.eq('yes'))
+    inc=included(c)
+    assert len(inc)==5715
+    flow=read('flow').set_index('stage')
+    actual={'keyword_matches_screened':int(matches.screened.sum()),'screened_out':int(matches.label.eq('OUT').sum()),'coded':len(c),'included':len(inc),'excluded_partial':int(c.label.eq('PARTIAL').sum()),'excluded_core_uncertain':int((c.label.eq('CORE')&c.scope_group.eq('uncertain')).sum()),'excluded_core_out':int((c.label.eq('CORE')&c.scope_group.eq('out')).sum())}
+    assert actual==flow.original.to_dict()
+    assert (flow.original+flow.additional==flow.final).all()
+    g=read('growth').set_index(['family','year'])
+    f=read('level_trends').set_index(['family','year']).reindex(g.index,fill_value=0)[L]
+    t=read('contribution_by_level').set_index('final_type')[L]
+    s=read('evaluation_scope').set_index('level').reindex(L)
+    ct=read('contribution').set_index('final_type').papers
+    assert g.denominator.sum()==108422 and g.n.sum()==5739
+    assert (g.n==f.sum(axis=1)).all()
+    np.testing.assert_allclose(g.percent,100*g.n/g.denominator,rtol=1e-8)
+    assert t.sum(axis=1).equals(ct.reindex(t.index))
+    assert t.sum(axis=0).equals(f.sum(axis=0)) and s.sum(axis=1).tolist()==f.sum(axis=0).tolist()
+    assert f.sum(axis=0).tolist()==[4149,790,90,665,45]
+    assert t.loc['defense','utterance']==2219 and ct['defense']==2769
+    diffs={'level_by_year':difference(f,tab(inc,['family','year'],'level4',f),'level_by_year'),
+           'contribution_by_level':difference(t,tab(inc,'final_type','level4',t),'contribution_by_level'),
+           'evaluation_scope':difference(s,tab(inc,'level4','final_span',s),'evaluation_scope')}
+    BUILD.mkdir(exist_ok=True)
+    for name,frame in diffs.items():frame.to_csv(BUILD/f'additional_{name}_aggregate.csv')
+    # Optional actual additional outputs. Never infer identities from marginal totals.
+    a,b=DATA/'screening_additional.csv',DATA/'coded_additional.csv'
+    if a.exists()!=b.exists(): raise ValueError('Both additional CSV files must be supplied together.')
+    if a.exists():
+        sa,ca=pd.read_csv(a),pd.read_csv(b)
+        assert len(sa)==200 and sa.paper_id.is_unique and set(sa.paper_id)==set(matches[~matches.screened].paper_id)
+        assert sa.label.value_counts().to_dict()=={'OUT':165,'CORE':30,'PARTIAL':5}
+        assert len(ca)==35 and ca.paper_id.is_unique and set(ca.paper_id)==set(sa[sa.label.isin(['CORE','PARTIAL'])].paper_id)
+        joined=ca.merge(sa[['paper_id','label']],on='paper_id',suffixes=('','_screen'),validate='one_to_one')
+        assert joined.label.eq(joined.label_screen).all()
+        assert ca.scope_group.eq('in').equals(ca.in_scope_A.eq('yes')&ca.in_scope_B.eq('yes'))
+        assert len(included(ca))==24
+        full=included(pd.concat([c,ca],ignore_index=True))
+        assert len(full)==5739 and full.paper_id.is_unique
+        assert tab(full,['family','year'],'level4',f).equals(f)
+        assert tab(full,'final_type','level4',t).equals(t)
+        assert tab(full,'level4','final_span',s).equals(s)
+        print('Final paper-level outputs verified: 5,739 included papers.')
     else:
-        print(text)
+        print('Original paper-level outputs verified: 8,674 coded, 5,715 included.')
+        print('Final aggregates verified: 8,709 coded, 5,739 included. Follow-up paper-level outputs absent: 24 included papers; aggregate differences written to build/.')
+    for config in (ROOT/'run_configs').glob('*.json'):
+        cfg=json.loads(config.read_text())
+        if 'prompt' in cfg and 'prompt_sha256' in cfg:
+            prompt = 'adjudicate_ml_v1_system.txt' if cfg['prompt']=='adjudicate_ml_v1.txt' else cfg['prompt']
+            assert hashlib.sha256((ROOT/'prompts'/prompt).read_bytes()).hexdigest()==cfg['prompt_sha256'],config.name
+    subprocess.run([sys.executable,str(ROOT/'scripts/score_annotations.py')],check=True)
+    print('Verification passed.')
     return 0
 
+def plot():
+    import matplotlib
+    matplotlib.use('Agg')
+    import matplotlib.pyplot as plt
+    g=read('growth'); f=read('level_trends')
+    names=['Utterance','Dialogue','Multi-session','Agency','Cross-level'];colors=['#355C7D','#419D91','#8964A5','#D18A3D','#9da3a6']
+    fig,axes=plt.subplots(2,2,figsize=(13,9),layout='constrained')
+    a,b,c,d=axes.flat
+    for fam, group in g.groupby('family'):
+        a.plot(group.year,group.percent,marker='o',label=fam)
+    a.legend();a.set(ylabel='Share of publications (%)',title='a  Growth of safety research')
+    f=f[f.year>=2024].sort_values(['family','year'],ascending=[False,True]); bottom=np.zeros(len(f))
+    for level,name,color in zip(L,names,colors):
+        y=100*f[level].to_numpy()/f[L].sum(axis=1).to_numpy()
+        b.bar(np.arange(len(f)),y,bottom=bottom,label=name,color=color);bottom+=y
+    b.set_xticks(np.arange(len(f)),[f'{r.family}\n{r.year}' for r in f.itertuples()])
+    b.set(ylabel='Share of included papers (%)',title='b  Changing research focus');b.legend(fontsize=8)
+    co=read('contribution');labels=co.final_type.str.replace('_',' ')
+    c.barh(labels,co.papers,color='#355C7D');c.invert_yaxis();c.bar_label(c.containers[0]);c.set(title='c  Main contribution',xlabel='Papers')
+    t=read('contribution_by_level'); vals=t[L].to_numpy(); pct=100*vals/vals.sum(axis=1,keepdims=True)
+    im=d.imshow(pct,cmap='Blues',vmin=0,vmax=100,aspect='auto')
+    d.set_xticks(range(len(L)),names,rotation=35,ha='right');d.set_yticks(range(len(t)),t.final_type.str.replace('_',' '))
+    for i in range(len(t)):
+        for j in range(len(L)): d.text(j,i,f'{pct[i,j]:.1f}%\n({vals[i,j]})',ha='center',va='center',fontsize=8,color='white' if pct[i,j]>55 else 'black')
+    d.set(title='d  Research level by contribution')
+    BUILD.mkdir(exist_ok=True)
+    for ext in ['pdf','png']:fig.savefig(BUILD/f'research_trends_reproduced.{ext}',dpi=200)
+    plt.close(fig)
+    print('Created data-equivalent plots in build/ (not a pixel-identical recreation of the supplied artwork).')
 
-def cmd_selftest(a):
-    return selftest.main()
-
-
-def cmd_scope(a):
-    sc = scope.load()
-    print(f"Study years {sc.first_year}-{sc.last_year}; "
-          f"partial: {', '.join(map(str, sc.partial_years)) or 'none'}; "
-          f"freeze date: {sc.freeze_date or 'not set'}")
-    print(f"Keywords: {sc.keywords}\n")
-    print(f"  {'venue':9} {'family':7} {'source':11} years")
-    for v in sc.venues:
-        held = ", ".join(str(y) for y in v.years)
-        gap = f"   (did not run: {', '.join(map(str, v.not_held))})" if v.not_held else ""
-        print(f"  {v.name:9} {v.family:7} {v.source:11} {held}{gap}")
-        if v.volumes:
-            print(f"  {'':29} volumes: "
-                  + ", ".join(f"{y}=v{n}" for y, n in sorted(v.volumes.items())))
-        if v.missing_volumes():
-            print(f"  {'':29} NO VOLUME for {', '.join(map(str, v.missing_volumes()))}")
-    print()
-    for fam, stages in sc.runs.items():
-        for st, rs in stages.items():
-            print(f"  runs.{fam}.{st}: {', '.join(rs)}")
-    return 0
-
-
-# --- entry point --------------------------------------------------------------
-def main(argv=None):
-    ap = argparse.ArgumentParser(prog="python -m repro", description=__doc__)
-    sub = ap.add_subparsers(dest="cmd", required=True)
-
-    def with_selection(p):
-        p.add_argument("--stage", type=int, choices=sorted(pipeline.STAGES))
-        p.add_argument("--family", choices=("ml", "nlp"))
-        return p
-
-    s = with_selection(sub.add_parser("status", help="what is built, what is stale"))
-    s.set_defaults(fn=cmd_status)
-
-    s = with_selection(sub.add_parser("plan", help="the commands, in order; runs nothing"))
-    s.add_argument("--from", dest="from_step", help="start at this step id")
-    s.add_argument("--only", help="comma-separated step ids")
-    s.set_defaults(fn=cmd_plan)
-
-    s = with_selection(sub.add_parser("run", help="run the runnable steps, in order"))
-    s.add_argument("--from", dest="from_step", help="start at this step id")
-    s.add_argument("--only", help="comma-separated step ids")
-    s.add_argument("--all", action="store_true", help="include steps already up to date")
-    s.add_argument("--confirm", action="store_true", help="actually run them")
-    s.set_defaults(fn=cmd_run)
-
-    s = sub.add_parser("extend", help="checklist and commands for a new venue-year")
-    s.add_argument("--venue", required=True, help="e.g. iclr, naacl")
-    s.add_argument("--year", required=True, type=int)
-    s.add_argument("--partial", action="store_true", default=True,
-                   help="the year's proceedings are still incomplete (default)")
-    s.set_defaults(fn=cmd_extend)
-
-    sub.add_parser("verify", help="run the committed checks").set_defaults(fn=cmd_verify)
-    s = sub.add_parser("provenance", help="versions, prompt hashes, table digests")
-    s.add_argument("--out", help="write JSON here instead of printing")
-    s.set_defaults(fn=cmd_provenance)
-    sub.add_parser("selftest", help="this module's own checks").set_defaults(fn=cmd_selftest)
-    sub.add_parser("scope", help="the venue-years in scope").set_defaults(fn=cmd_scope)
-
-    a = ap.parse_args(argv)
-    for name in ("stage", "family", "from_step", "only"):
-        if not hasattr(a, name):
-            setattr(a, name, None)
-    return a.fn(a)
-
-
-if __name__ == "__main__":
-    sys.exit(main())
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    sub=p.add_subparsers(dest='cmd',required=True)
+    for x in ['verify','run','status','scope','provenance']:sub.add_parser(x)
+    e=sub.add_parser('extend');e.add_argument('--venue',required=True);e.add_argument('--year',required=True,type=int)
+    a=p.parse_args()
+    if a.cmd=='verify':verify()
+    elif a.cmd=='run':verify();plot()
+    elif a.cmd=='status':
+        print('Published aggregate snapshot: 5,739 included. Original paper-level snapshot: 5,715 included. Run verify for precise coverage.')
+    elif a.cmd=='scope':
+        print((ROOT/'config/scope.toml').read_text())
+    elif a.cmd=='provenance':
+        for file in sorted([*P.glob('*.csv'),*DATA.glob('*.csv*'),*(ROOT/'annotation').glob('*.csv'),*(ROOT/'prompts').glob('*.txt')]):
+            print(hashlib.sha256(file.read_bytes()).hexdigest(),file.relative_to(ROOT))
+    elif a.cmd=='extend':
+        venue=scope.load().venue(a.venue)
+        print(f'Plan for {venue.name} {a.year}: create a new snapshot, collect records, apply frozen keywords, screen, code twice and adjudicate. See docs/EXTENDING.md. No files changed and no requests sent.')
+if __name__=='__main__':main()

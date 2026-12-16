@@ -1,4 +1,4 @@
-"""Step 2 screening through the Claude Message Batches API (INSTRUCTIONS_ML.md Sections 4, 5 and 7).
+"""Step 2 screening through the Claude Message Batches API.
 
 Prompt prompts/screen_ml_v1.txt (title + abstract, 20 papers per request), responses validated against
 schemas/screen.json. Every raw response is saved untouched under runs/<run>/.
@@ -23,7 +23,7 @@ Subcommands (run in order):
 Notes
 - Sampling parameters (temperature) are rejected by current models (Claude, and gpt-5.6-luna on the openai backend,
   which accepts only the default 1), so the instruction "temperature 0" cannot be applied; the model ID, effort
-  (openai backend: reasoning_effort) and prompt version are recorded instead (decisions.md).
+  (openai backend: reasoning_effort) and prompt version are recorded instead.
 - Papers with no abstract are sent with an empty abstract (2 papers); the label is then from the title alone.
 - Stop rule: if more than 2% of requests still fail after the retry, validate exits with an error.
 """

@@ -6,7 +6,7 @@ copy drifting would change a number rather than just style:
   norm_title  the title-matching key: build_conferences.py, build_database.py and
               build_icml.py use it to decide whether two rows are the same paper
               (the journal-presentation dedup, the cross-venue duplicate check)
-  wilson      the 95% Wilson interval of INSTRUCTIONS_ML.md Section 9, shared by
+  wilson      the 95% Wilson interval, shared by
               analyze.py and analyze_nlp_study.py, which differed only in rounding
   now         a UTC timestamp
 

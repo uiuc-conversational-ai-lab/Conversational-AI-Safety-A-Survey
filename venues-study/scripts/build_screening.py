@@ -1,4 +1,4 @@
-"""Step 2 screening table (INSTRUCTIONS_ML.md Sections 5 and 11), rebuilt from validated screening runs.
+"""Step 2 screening table, rebuilt from validated screening runs.
 
     python scripts/build_screening.py [--runs RUN[,RUN...]]
 

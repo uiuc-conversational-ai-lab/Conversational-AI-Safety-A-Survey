@@ -1,21 +1,14 @@
-# LaTeX build artifacts
-*.aux
-*.bbl
-*.bcf
-*.blg
-*.fdb_latexmk
-*.fls
-*.lof
-*.log
-*.lot
-*.out
-*.run.xml
-*.synctex.gz
-*.toc
-*.nav
-*.snm
-*.vrb
-
-# editor / OS
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
 .DS_Store
+venues-study/build/
+venues-study/data/raw/
+venues-study/data/interim/
+venues-study/data/db/
+venues-study/runs/
+*.log
+*.aux
 *.swp

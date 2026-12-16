@@ -1,0 +1,16 @@
+{
+  "run": "screen_2024-2026_matches_luna56_rescreen_v1b",
+  "set": "rescreen of matches",
+  "years": "2024-2026",
+  "backend": "openai",
+  "model": "gpt-5.6-luna",
+  "effort": "medium",
+  "papers_per_request": 20,
+  "prompt": "screen_ml_v1b.txt",
+  "prompt_sha256": "329669f23cd39eea2f58040c2999c6b7ec7411419f5252112b73534ad6bbaf95",
+  "rescreen_of": "screen_2024-2026_matches_luna56",
+  "schema": "screen.json",
+  "papers": 560,
+  "requests": 28,
+  "prepared_at": "2026-11-25T11:33:18.300291+00:00"
+}

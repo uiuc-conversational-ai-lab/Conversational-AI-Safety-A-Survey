@@ -1,4 +1,4 @@
-"""Step 2b keyword prefilter (INSTRUCTIONS_ML.md Section 5) over a paper table.
+"""Step 2b keyword prefilter over a paper table.
 
 Terms: prompts/keywords_v2.txt. Title + abstract, case-insensitive, stems matched inside words; inside a term a
 space or hyphen matches any run of spaces/hyphens or nothing. kw_match = strong OR (system AND safety).

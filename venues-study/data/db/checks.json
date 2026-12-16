@@ -1,8 +1,0 @@
-{
- "rows": 70897,
- "missing_abstracts": 2,
- "missing_abstract_share": 0.0,
- "duplicate_titles_within_venue_year": 2,
- "same_title_at_two_venues": 46,
- "journal_presentations_without_journal_row": 5
-}

@@ -1,4 +1,4 @@
-"""Step 3 coding (INSTRUCTIONS_ML.md Sections 6 and 7), one paper per request, two independent passes.
+"""Step 3 coding, one paper per request, two independent passes.
 
 Named coding.py, not code.py: scripts/ lands on sys.path when a script here is run, and a module named
 `code` shadows Python's built-in `code` module for everything imported afterwards.

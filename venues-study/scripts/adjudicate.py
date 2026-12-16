@@ -1,4 +1,4 @@
-"""Step 3 third pass: adjudicate the A/B disagreements (INSTRUCTIONS_ML.md Section 7, Prompt 4).
+"""Step 3 third pass: adjudicate the A/B disagreements.
 
 Only papers in scope_group "in" or "uncertain" whose two passes differ on level, type or span. The "out"
 group is not adjudicated: both passes called those papers out of scope, so their codes are never analysed.
@@ -39,23 +39,8 @@ def arg(name, default=None):
 
 
 def build_prompt():
-    """Prompt 4: the frozen SYSTEM text from Section 7, then Section 6 word for word, then T5."""
-    import make_code_prompt as mk
-    doc = (ROOT / "INSTRUCTIONS_ML.md").read_text()
-    tmpl = doc.split("### Prompt 4: adjudication (only for A/B disagreements)")[1].split("```")[1].strip("\n")
-    head = tmpl.split("<paste Section 6>")[0].replace("SYSTEM\n", "").strip()
-    codebook = "### D1. Level" + doc.split("### D1. Level")[1].split("## 7.")[0].rstrip()
-    codebook = codebook.replace("**", "").replace("\\[ML\\]", "[ML]")
-    extra = """
-Only level, type and span are in dispute. For every other field, copy the value the two passes agree on; where
-they differ, copy pass A's. Do not re-decide in_scope or scope_rule: copy them the same way.
-adjudication_notes: one line per disputed field, "field: reason", 20 words or fewer each.
-The evidence must be a verbatim quote of 25 words or fewer from the text provided.
-"""
-    text = "\n\n".join([head, codebook, mk.NEW_TYPE_RULE.strip(), mk.NEW_FIELDS.strip(),
-                        extra.strip(), mk.OUT_JSON_V2.strip().replace(
-                            '"confidence": "high|medium|low"}',
-                            '"confidence": "high|medium|low",\n "adjudication_notes": "field: reason"}')])
+    """Read the archived prompt verbatim; no internal drafting document required."""
+    text = (ROOT / "prompts" / "adjudicate_ml_v1_system.txt").read_text()
     return text, hashlib.sha256(text.encode()).hexdigest()
 
 

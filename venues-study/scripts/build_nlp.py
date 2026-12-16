@@ -3,7 +3,7 @@
 Input : data/raw/acl_anthology/<year>.<venue>.xml   (download_acl_anthology.py)
 Output: data/db/papers_nlp.parquet, data/db/papers_nlp_<venue>.csv, data/db/checks_nlp.json, counts_nlp.csv
 
-Scope follows INSTRUCTIONS_ML.md Section 2's logic for the ML venues, applied to the Anthology's volumes:
+Scope follows the scope configuration for the ML venues, applied to the Anthology's volumes:
   long / short / main -> track `main`      (the main conference)
   industry            -> track `industry`  (archival, peer-reviewed; "tag, don't drop")
   findings volumes    -> track `findings`  (archival but not presented; tagged so analyses can drop it)

@@ -1,0 +1,7 @@
+model_label,agent_actions,conversation,multiple_sessions,no majority,none,single_prompt,synthetic_or_model_only,unclear
+agent_actions,14,0,0,0,0,0,0,0
+conversation,0,20,4,2,0,0,0,1
+multiple_sessions,1,0,4,0,0,0,0,0
+none,0,0,0,4,4,0,0,0
+single_prompt,1,2,3,8,0,29,0,1
+synthetic_or_model_only,0,0,0,1,0,0,1,0

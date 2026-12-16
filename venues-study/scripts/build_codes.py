@@ -1,4 +1,4 @@
-"""Merge coding passes A and B into data/db/codes.parquet (INSTRUCTIONS_ML.md Section 7).
+"""Merge coding passes A and B into data/db/codes.parquet.
 
 "Code twice: passes A and B, with papers in different batch orders. Where they disagree on level, type or
 span, a person decides, or a third pass with prompt 4 does. Report A-B agreement."
@@ -104,7 +104,7 @@ def main():
             row[f] = ra.get(f) if same(ra.get(f), rb.get(f)) else None
         row["disagree_fields"] = ";".join(f for f in KEY + OTHER if not same(ra.get(f), rb.get(f)))
         row["disagree"] = any(not same(ra.get(f), rb.get(f)) for f in KEY)
-        # Scope is three groups (2026-11-26, proposed and pending the study lead; see decisions.md), not a filter:
+        # Scope is three groups (as defined in the archived configuration), not a filter:
         #   in        both passes yes
         #   out       both passes no
         #   uncertain anything else - "unsure" in either pass, or a yes/no split

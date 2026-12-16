@@ -1,0 +1,7 @@
+model_label,agency,interaction,no majority,relationship,trajectory,unclear,utterance
+agency,15,0,0,0,0,0,0
+cross_level,0,0,2,0,0,0,3
+interaction,0,7,4,0,2,1,1
+relationship,1,1,2,15,0,1,0
+trajectory,0,4,3,0,6,0,2
+utterance,0,0,1,0,0,0,29

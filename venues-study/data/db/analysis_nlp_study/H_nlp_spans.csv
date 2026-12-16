@@ -1,6 +1,0 @@
-span,n,of,share_pct,lo,hi,family
-agent_actions,108,977,11.1,9.2,13.2,nlp
-conversation,92,977,9.4,7.7,11.4,nlp
-multiple_sessions,10,977,1.0,0.6,1.9,nlp
-single_prompt,763,977,78.1,75.4,80.6,nlp
-unclear,4,977,0.4,0.2,1.0,nlp

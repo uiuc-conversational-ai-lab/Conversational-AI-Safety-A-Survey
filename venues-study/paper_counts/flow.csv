@@ -1,0 +1,8 @@
+stage,original,additional,final
+keyword_matches_screened,44704,200,44904
+screened_out,36030,165,36195
+coded,8674,35,8709
+included,5715,24,5739
+excluded_partial,1168,5,1173
+excluded_core_uncertain,1404,5,1409
+excluded_core_out,387,1,388

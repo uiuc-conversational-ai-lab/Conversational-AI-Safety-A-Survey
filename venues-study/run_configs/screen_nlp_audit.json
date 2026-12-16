@@ -1,0 +1,17 @@
+{
+  "run": "screen_nlp_audit",
+  "set": "audit",
+  "years": "2020-2026",
+  "backend": "openai",
+  "model": "gpt-5.6-luna",
+  "effort": "medium",
+  "papers_per_request": 20,
+  "family": "nlp",
+  "prompt": "screen_ml_v1b.txt",
+  "prompt_sha256": "329669f23cd39eea2f58040c2999c6b7ec7411419f5252112b73534ad6bbaf95",
+  "rescreen_of": null,
+  "schema": "screen.json",
+  "papers": 1000,
+  "requests": 50,
+  "prepared_at": "2026-11-26T21:42:46.726565+00:00"
+}

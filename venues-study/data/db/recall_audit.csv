@@ -1,3 +1,0 @@
-family,audited_years,non_matches_audited_years,non_matches_never_audited,years_never_audited,non_matches_all_years,audit_screened,audit_CORE,audit_CORE_PARTIAL,audit_rate_%,audit_rate_lo_%,audit_rate_hi_%,missed_CORE,missed_CORE_lo,missed_CORE_hi,CORE_found_in_matches,recall_%,recall_lo_%,recall_hi_%,note
-ML,2024-2026,27658,18343,"2020,2021,2022,2023",46001,1000,4,4,0.4,0.11,1.02,111,30,282,2992,96.4,91.4,99.0,2024-2026 only; sampling error only
-NLP,2020-2026,17517,0,,17517,1000,15,17,1.5,0.84,2.46,263,147,431,4424,94.4,91.1,96.8,all years; sampling error only

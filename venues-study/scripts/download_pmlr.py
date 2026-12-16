@@ -136,7 +136,7 @@ def main(a):
     if changed:
         print(f"\n{len(changed)} volume(s) no longer match the hash this study used: "
               f"{', '.join(changed)}.\nNothing was overwritten. Decide deliberately "
-              f"(decisions.md) before replacing a volume the published counts rest on.")
+              f"before replacing a volume the published counts rest on.")
         return 1
     print(f"\n{len(manifest)} file(s) downloaded.")
     return 0

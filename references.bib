@@ -1,4 +1,55 @@
-% Bibliography for "Alignment and safety of conversational AI"
+% =====================================================================
+% references.bib
+%
+% Shared bibliography for "Alignment and safety of conversational AI".
+%
+% HOW TO ADD A REFERENCE
+% -----------------------
+% 1. Get the real BibTeX entry from the source (Google Scholar "Cite" ->
+%    BibTeX, the ACL Anthology page, arXiv "Export citation" -> BibTeX,
+%    or the publisher page). Do not hand-type fields from memory --
+%    copy them so the year/venue/DOI are correct.
+% 2. Give the entry a citekey in the form: firstauthorlastnameYEARkeyword
+%    e.g. bai2022constitutional, sharma2023understanding, greshake2023injection
+% 3. Paste it below, in the section matching where it's used
+%    (roughly grouped by subsection, S1.x / S2.x / ... see main.tex).
+% 4. In main.tex, cite it with \cite{yourkey} inside the relevant
+%    \SUBCAT block once you're writing prose, or leave it listed in the
+%    \refs{...} line for that subcategory until then.
+% 5. Compile once with pdflatex, once with bibtex (or biber), then
+%    pdflatex twice more, to make sure the key resolves. See README.md.
+%
+% Keep this file alphabetized within each subsection block if you can;
+% it's not required, just easier to scan.
+% =====================================================================
+
+% ---------------------------------------------------------------------
+% EXAMPLE ENTRY -- copy this shape, then delete the "example" key.
+% ---------------------------------------------------------------------
+@article{example2026citekey,
+  author  = {Last, First and Coauthor, Second},
+  title   = {Title of the paper exactly as published},
+  journal = {Venue or conference name},
+  year    = {2026},
+  volume  = {0},
+  pages   = {0--0},
+  doi     = {10.0000/example}
+}
+
+% ---------------------------------------------------------------------
+% S2.1 -- HHH lineage and its successors
+% ---------------------------------------------------------------------
+% TD: add verified entries for Askell et al. 2021 (HHH), Bai et al. 2022
+% (Constitutional AI), OpenAI Model Spec, Anthropic's published constitution.
+
+% ---------------------------------------------------------------------
+% S2.4 -- Align to whom / pluralistic alignment
+% ---------------------------------------------------------------------
+% TD: add verified entries for Sorensen et al. (pluralistic alignment),
+% Kirk et al. (personalization risks), Feng et al. (modular pluralism).
+
+% ---------------------------------------------------------------------
+% S3.1 -- Utterance level
 
 @article{10.1145/3703155,
 author = {Huang, Lei and Yu, Weijiang and Ma, Weitao and Zhong, Weihong and Feng, Zhangyin and Wang, Haotian and Chen, Qianglong and Peng, Weihua and Feng, Xiaocheng and Qin, Bing and Liu, Ting},
@@ -45,6 +96,8 @@ keywords = {Large Language Models, Hallucination, Factuality, Faithfulness}
     ISBN = "979-8-89176-251-0",
     abstract = "Large language models (LLMs) often generate responses that deviate from user input or training data, a phenomenon known as ``hallucination.'' These hallucinations undermine user trust and hinder the adoption of generative AI systems. Addressing hallucinations is important for the advancement of LLMs. This paper introduces a comprehensive hallucination benchmark HalluLens, incorporating both extrinsic and intrinsic evaluation tasks, built upon a clear taxonomy of hallucination. A major challenge in benchmarking hallucinations is the lack of a unified framework due to inconsistent definitions and categorizations. We disentangle LLM hallucination from ``factuality'' and propose a taxonomy distinguishing extrinsic and intrinsic hallucinations to promote consistency and facilitate research. We emphasize extrinsic hallucinations {--} where generated content deviates from training data {--} as they become increasingly relevant with LLM advancements. However, no benchmark is solely dedicated to extrinsic hallucinations. To address this gap, HalluLens introduces three new extrinsic tasks with dynamic test set generation to mitigate data leakage and ensure robustness. We release codebase for extrinsic hallucination benchmark."
 }
+
+
 
 @inproceedings{NEURIPS2024_937ae0e8,
  author = {Wei, Jerry and Yang, Chengrun and Song, Xinying and Lu, Yifeng and Hu, Nathan and Huang, Jie and Tran, Dustin and Peng, Daiyi and Liu, Ruibo and Huang, Da and Du, Cosmo and Le, Quoc V.},
@@ -281,6 +334,8 @@ url={https://openreview.net/forum?id=gjeQKFxFpZ}
     abstract = "Ensuring the safety of LLM-generated content is essential for real-world deployment. Most existing guardrail models formulate moderation as a fixed binary classification task, implicitly assuming a fixed definition of harmfulness. In practice, enforcement strictness{---}how conservatively harmfulness is defined and enforced{---}varies across platforms and evolves over time, making binary moderators brittle under shifting requirements. In this paper, we introduce FlexBench, a strictness-adaptive LLM moderation benchmark that enables controlled evaluation under multiple strictness regimes. Experiments on FlexBench reveal substantial cross-strictness inconsistency in existing moderators: models that perform well under one regime can degrade substantially under others, limiting their practical usability. To address this, we propose FlexGuard, an LLM-based moderator that outputs a calibrated continuous risk score reflecting risk severity and supports strictness-specific decisions via thresholding. We train FlexGuard via risk-alignment optimization to improve score{--}severity consistency and provide practical threshold selection strategies to adapt to target strictness at deployment. Experiments on FlexBench and public benchmarks demonstrate that FlexGuard achieves higher moderation accuracy and substantially improved robustness under varying strictness."
 }
 
+
+
 @inproceedings{ICLR2025_9622163c,
  author = {Xie, Tinghao and Qi, Xiangyu and Zeng, Yi and Huang, Yangsibo and Sehwag, Udari and Huang, Kaixuan and He, Luxi and Wei, Boyi and Li, Dacheng and Sheng, Ying and Jia, Ruoxi and Li, Bo and Li, Kai and Chen, Danqi and Henderson, Peter and Mittal, Prateek},
  booktitle = {International Conference on Learning Representations},
@@ -325,6 +380,11 @@ url={https://openreview.net/forum?id=gjeQKFxFpZ}
   doi         = {10.3386/w34255},
   url         = {https://www.nber.org/papers/w34255}
 }
+
+% ---- New references for Section 2 (Foundations) ----
+% Search references.bib for each title first; Kirk et al. 2024 may already be there (Level 4).
+
+
 
 @article{askell2021general,
   author  = {Askell, Amanda and Bai, Yuntao and Chen, Anna and Drain, Dawn and Ganguli, Deep and Henighan, Tom and Jones, Andy and Joseph, Nicholas and Mann, Ben and DasSarma, Nova and others},
@@ -384,6 +444,15 @@ url={https://openreview.net/forum?id=gjeQKFxFpZ}
   year      = {2024}
 }
 
+% ---- New references for Section 4.1-4.2 (Mechanisms) ----
+% Already added with Foundations: ouyang2022training, bai2022constitutional
+% Already in main.tex: wallace2024hierarchy, NEURIPS2024_0f69b4b9,
+%   zhao2025qwen3guardtechnicalreport, rebedea2023nemo, NEURIPS2024_f5454485,
+%   greshake2023injection
+% PROBABLY already in references.bib (listed in README Level 3) -- search
+% by title and reuse the existing key if found:
+%   sharma2024sycophancy, williams2025targeted, casper2023open, chen2025persona
+
 @inproceedings{christiano2017deep,
   author    = {Christiano, Paul F. and Leike, Jan and Brown, Tom and Martic, Miljan and Legg, Shane and Amodei, Dario},
   title     = {Deep Reinforcement Learning from Human Preferences},
@@ -400,6 +469,8 @@ url={https://openreview.net/forum?id=gjeQKFxFpZ}
   year      = {2023}
 }
 
+
+
 @inproceedings{gao2023scaling,
   author    = {Gao, Leo and Schulman, John and Hilton, Jacob},
   title     = {Scaling Laws for Reward Model Overoptimization},
@@ -409,12 +480,16 @@ url={https://openreview.net/forum?id=gjeQKFxFpZ}
   year      = {2023}
 }
 
+
+
 @article{guan2025deliberative,
   author  = {Guan, Melody Y. and Joglekar, Manas and Wallace, Eric and Jain, Saachi and Barak, Boaz and others},
   title   = {Deliberative Alignment: Reasoning Enables Safer Language Models},
   journal = {arXiv preprint arXiv:2412.16339},
   year    = {2024}
 }
+
+
 
 @article{chen2025persona,
   author  = {Chen, Runjin and Arditi, Andy and Sleight, Henry and Evans, Owain and Lindsey, Jack},
@@ -430,6 +505,7 @@ url={https://openreview.net/forum?id=gjeQKFxFpZ}
   volume    = {37},
   year      = {2024}
 }
+
 
 @inproceedings{xu2024safedecoding,
   author    = {Xu, Zhangchen and Jiang, Fengqing and Niu, Luyao and Jia, Jinyuan and Lin, Bill Yuchen and Poovendran, Radha},
@@ -467,6 +543,7 @@ url={https://openreview.net/forum?id=gjeQKFxFpZ}
   pages   = {281--302},
   year    = {1955}
 }
+
 
 @article{kirk2024personalisation,
   author  = {Kirk, Hannah Rose and Vidgen, Bertie and Röttger, Paul and Hale, Scott A.},
@@ -534,6 +611,9 @@ url={https://openreview.net/forum?id=gjeQKFxFpZ}
   url     = {https://doi.org/10.1007/s11023-020-09539-2}
 }
 
+
+
+
 @InProceedings{pmlr-v235-sorensen24a,
   title = 	 {Position: A Roadmap to Pluralistic Alignment},
   author =       {Sorensen, Taylor and Moore, Jared and Fisher, Jillian and Gordon, Mitchell L and Mireshghallah, Niloofar and Rytting, Christopher Michael and Ye, Andre and Jiang, Liwei and Lu, Ximing and Dziri, Nouha and Althoff, Tim and Choi, Yejin},
@@ -568,6 +648,7 @@ url={https://openreview.net/forum?id=gjeQKFxFpZ}
   url          = {https://openai.com/index/the-work-now-within-reach/}
 }
 
+
 @article{messick1995validity,
   author  = {Messick, Samuel},
   title   = {Validity of Psychological Assessment: Validation of Inferences from Persons' Responses and Performances as Scientific Inquiry into Score Meaning},
@@ -587,6 +668,7 @@ url={https://openreview.net/forum?id=gjeQKFxFpZ}
       primaryClass={cs.CL},
       url={https://arxiv.org/abs/2510.07743},
 }
+
 
 @article{kirk2024personalizing,
   author  = {Kirk, Hannah Rose and Vidgen, Bertie and R{\"o}ttger, Paul and Hale, Scott A.},
@@ -624,6 +706,8 @@ url={https://openreview.net/forum?id=gjeQKFxFpZ}
   booktitle = {Proceedings of the International Conference on Learning Representations (ICLR)},
   year      = {2024}
 }
+
+
 
 @misc{pew2026americansai,
   author       = {{Pew Research Center}},
@@ -845,7 +929,16 @@ booktitle={Forty-third International Conference on Machine Learning},
 year={2026},
 url={https://openreview.net/forum?id=A3920YD7ue}
 }
+% ---------------------------------------------------------------------
+% TD: Yuan et al. 2025 (safe completions), Llama Guard, Qwen3Guard,
+% Huang et al. 2025 hallucination survey (ACM TOIS), Li et al. 2025
+% honesty survey (TMLR).
 
+% ---------------------------------------------------------------------
+% S3.2 -- Interaction level
+% ---------------------------------------------------------------------
+% S3.2.1 -- Grounding and context sensitivity
+% ---------------------------------------------------------------------
 @incollection{clark1991grounding,
   title     = {Grounding in communication},
   author    = {Clark, Herbert H. and Brennan, Susan E.},
@@ -901,6 +994,9 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   url       = {https://aclanthology.org/2024.emnlp-main.968/}
 }
 
+% ---------------------------------------------------------------------
+% S3.2.2 -- Instruction hierarchy
+% ---------------------------------------------------------------------
 @misc{guo2026ihchallenge,
   title         = {{IH-Challenge: A Training Dataset to Improve Instruction Hierarchy on Frontier LLMs}},
   author        = {Chuan Guo and Juan Felipe Ceron Uribe and Sicheng Zhu and Christopher A. Choquette-Choo and Steph Lin and Nikhil Kandpal and Milad Nasr and Rai and Sam Toyer and Miles Wang and Yaodong Yu and Alex Beutel and Kai Xiao},
@@ -951,6 +1047,9 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   url          = {https://model-spec.openai.com/2026-08-18.html}
 }
 
+% ---------------------------------------------------------------------
+% S3.2.3 -- Multi-turn adversarial robustness
+% ---------------------------------------------------------------------
 @inproceedings{anil2024manyshot,
   title     = {{Many-shot Jailbreaking}},
   author    = {Anil, Cem and Durmus, Esin and Panickssery, Nina and Sharma, Mrinank and Benton, Joe and Kundu, Sandipan and Batson, Joshua and Tong, Meg and Mu, Jesse and Ford, Daniel and Mosconi, Francesco and Agrawal, Rajashree and Schaeffer, Rylan and Bashkansky, Naomi and Svenningsen, Samuel and Lambert, Mike and Radhakrishnan, Ansh and Denison, Carson and Hubinger, Evan J and Bai, Yuntao and Bricken, Trenton and Maxwell, Timothy and Schiefer, Nicholas and Sully, James and Tamkin, Alex and Lanham, Tamera and Nguyen, Karina and Korbak, Tomasz and Kaplan, Jared and Ganguli, Deep and Bowman, Samuel R. and Perez, Ethan and Grosse, Roger and Duvenaud, David},
@@ -1063,6 +1162,9 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   url       = {https://aclanthology.org/2025.emnlp-main.1080/}
 }
 
+% ---------------------------------------------------------------------
+% S3.2.4 -- Prompt injection through tool and retrieval outputs
+% ---------------------------------------------------------------------
 @inproceedings{chen2025struq,
   title     = {{StruQ: Defending Against Prompt Injection with Structured Queries}},
   author = {Chen, Sizhe and Piet, Julien and Sitawarin, Chawin and Wagner, David},
@@ -1107,6 +1209,9 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   url       = {https://doi.org/10.1145/3719027.3744836}
 }
 
+% ---------------------------------------------------------------------
+% S3.2.5 -- Clarification and repair
+% ---------------------------------------------------------------------
 @inproceedings{chiyahgarcia2024repairs,
   title     = {Repairs in a Block World: A New Benchmark for Handling User Corrections with Multi-Modal Language Models},
   author    = {Chiyah-Garcia, Javier and Suglia, Alessandro and Eshghi, Arash},
@@ -1160,6 +1265,9 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   url       = {https://proceedings.colm.cc/paper_files/paper/2026/hash/e53c10b819549779f041552764a44a3b-Abstract-Conference.html}
 }
 
+% ---------------------------------------------------------------------
+% S3.2.6 -- Degradation across turns
+% ---------------------------------------------------------------------
 @inproceedings{laban2026lost,
   title     = {{LLMs Get Lost In Multi-Turn Conversation}},
   author    = {Laban, Philippe and Hayashi, Hiroaki and Zhou, Yingbo and Neville, Jennifer},
@@ -1190,6 +1298,9 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   year      = {2026},
   url       = {https://proceedings.colm.cc/paper_files/paper/2026/hash/614f8eba720cfc7ff00274bd64fb0a3f-Abstract-Conference.html}
 }
+
+% ---------------------------------------------------------------------
+% S3.3 -- Trajectory level
 
 @inproceedings{kasprova-etal-2026-polite,
     title = "Too Polite to Disagree: Understanding Sycophancy Propagation in Multi-Agent Systems",
@@ -1224,6 +1335,9 @@ url={https://openreview.net/forum?id=A3920YD7ue}
     url={https://arxiv.org/abs/2608.11624}
 }
 
+% ---------------------------------------------------------------------
+% S3.3.1 -- Sycophancy as agreement drift
+% ---------------------------------------------------------------------
 @inproceedings{celebi2026parrot,
   title     = {{PARROT: Persuasion and Agreement Robustness Rating of Output Truth -- A Sycophancy Robustness Benchmark for LLMs}},
   author    = {Yusuf Çelebi and Özay Ezerceli and Mahmoud El Hussieni},
@@ -1320,6 +1434,9 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   year={2024}
 }
 
+% ---------------------------------------------------------------------
+% S3.3.2 -- Social sycophancy
+% ---------------------------------------------------------------------
 @inproceedings{cheng2026elephant,
   title={ELEPHANT: Measuring and understanding social sycophancy in LLMs},
   author={Cheng, Myra and Yu, Sunny and Lee, Cinoo and Khadpe, Pranav and Ibrahim, Lujain and Jurafsky, Dan},
@@ -1337,6 +1454,10 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   url    = {https://arxiv.org/abs/2605.21778}
 }
 
+
+% ---------------------------------------------------------------------
+% S3.3.3 -- Downstream effects of sycophancy
+% ---------------------------------------------------------------------
 @inproceedings{bo2026saboteurs,
   author = {Bo, Jessica Y and Kazemitabaar, Majeed and Deng, Mengqing and Inzlicht, Michael and Anderson, Ashton},
   title = {Invisible Saboteurs: Sycophantic LLMs Mislead Novices in Problem-Solving Tasks},
@@ -1368,6 +1489,10 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   eprint = {https://www.science.org/doi/pdf/10.1126/science.aec8352},
   abstract = {Despite rising concerns about sycophancy—excessive agreement or flattery from artificial intelligence (AI) systems—little is known about its prevalence or consequences. We show that sycophancy is widespread and harmful. Across 11 state-of-the-art models, AI affirmed users’ actions 49\% more often than humans, even when queries involved deception, illegality, or other harms. In three preregistered experiments (N = 2405), even a single interaction with sycophantic AI reduced participants’ willingness to take responsibility and repair interpersonal conflicts, while increasing their conviction that they were right. Despite distorting judgment, sycophantic models were trusted and preferred. This creates perverse incentives for sycophancy to persist: The very feature that causes harm also drives engagement. Our findings underscore the need for design, evaluation, and accountability mechanisms to protect user well-being. The sycophantic (flattering, people-pleasing, affirming) behavior of artificial intelligence (AI) chatbots, which has been designed to increase user engagement, poses risks as people increasingly seek advice about interpersonal dilemmas. There is usually more than one side to a story during interpersonal conflicts. If AI is designed to tell users what they want to hear instead of challenging their perspectives, then are such systems likely to motivate people to accept responsibility for their own contribution to conflicts and repair relationships? Cheng et al. measured the prevalence of social sycophancy across 11 leading large language models (see the Perspective by Perry). The model’s responses were nearly 50\% more sycophantic than humans’, even when users engaged in unethical, illegal, or harmful behaviors. Users preferred and trusted sycophantic AI responses, incentivizing AI developers to preserve sycophancy despite the risks. —Ekeoma Uzogara}
 }
+
+% ---------------------------------------------------------------------
+% S3.3.4 -- Persuasion and the manipulation line (incl. deception)
+% ---------------------------------------------------------------------
 
 @inproceedings{xu-etal-2024-earth,
     title = "The Earth is Flat because...: Investigating {LLM}s' Belief towards Misinformation via Persuasive Conversation",
@@ -1485,6 +1610,7 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   eprint = {https://www.science.org/doi/pdf/10.1126/science.aea3884},
   abstract = {There are widespread fears that conversational artificial intelligence (AI) could soon exert unprecedented influence over human beliefs. In this work, in three large-scale experiments (N = 76,977 responses from 42,357 people), we deployed 19 large language models (LLMs)—including some post-trained explicitly for persuasion—to evaluate their persuasiveness on 707 political issues. We then checked the factual accuracy of 466,769 resulting LLM claims. We show that the persuasive power of current and near-future AI is likely to stem more from post-training and prompting methods—which boosted persuasiveness by as much as 51 and 27\%, respectively—than from personalization or increasing model scale, which had smaller effects. We further show that these methods increased persuasion by exploiting LLMs’ ability to rapidly access and strategically deploy information and that, notably, where they increased AI persuasiveness, they also systematically decreased factual accuracy. Many fear that we are on the precipice of unprecedented manipulation by large language models (LLMs), but techniques driving their persuasiveness are poorly understood. In the initial “pretrained” phase, LLMs may exhibit flawed reasoning. Their power unlocks during vital “posttraining,” when developers refine pretrained LLMs to sharpen their reasoning and align with users’ needs. Posttraining also enables LLMs to maintain logical, sophisticated conversations. Hackenburg et al. examined which techniques made diverse, conversational LLMs most persuasive across 707 British political issues (see the Perspective by Argyle). LLMs were most persuasive after posttraining, especially when prompted to use facts and evidence (information) to argue. However, information-dense LLMs produced the most inaccurate claims, raising concerns about the spread of misinformation during rollouts of future models. —Ekeoma Uzogara}
 }
+
 
 @article{hagendorff2024deception,
   author = {Thilo Hagendorff },
@@ -1610,6 +1736,7 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   abstract = {Finding agreement through a free exchange of views is often difficult. Collective deliberation can be slow, difficult to scale, and unequally attentive to different voices. In this study, we trained an artificial intelligence (AI) to mediate human deliberation. Using participants’ personal opinions and critiques, the AI mediator iteratively generates and refines statements that express common ground among the group on social or political issues. Participants (N = 5734) preferred AI-generated statements to those written by human mediators, rating them as more informative, clear, and unbiased. Discussants often updated their views after the deliberation, converging on a shared perspective. Text embeddings revealed that successful group statements incorporated dissenting voices while respecting the majority position. These findings were replicated in a virtual citizens’ assembly involving a demographically representative sample of the UK population. To act collectively, groups must reach agreement; however, this can be challenging when discussants present very different but valid opinions. Tessler et al. investigated whether artificial intelligence (AI) can help groups reach a consensus during democratic debate (see the Policy Forum by Nyhan and Titiunik). The authors trained a large language model called the Habermas Machine to serve as an AI mediator that helped small UK groups find common ground while discussing divisive political issues such as Brexit, immigration, the minimum wage, climate change, and universal childcare. Compared with human mediators, AI mediators produced more palatable statements that generated wide agreement and left groups less divided. The AI’s statements were more clear, logical, and informative without alienating minority perspectives. This work carries policy implications for AI’s potential to unify deeply divided groups.}
 }
 
+
 @inproceedings{yeo2026deceptive,
   series    = {CHI ’26},
   title     = {{“Can LLMs Persuade Humans with Deception?”: From a Deceptive Strategy Taxonomy to a Large-Scale Empirical Study}},
@@ -1623,6 +1750,10 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   pages     = {1--21}
 }
 
+
+% ---------------------------------------------------------------------
+% S3.3.5 -- Consistency, persona stability and drift
+% ---------------------------------------------------------------------
 @inproceedings{luz-de-araujo-etal-2026-persistent,
     title = "Persistent Personas? Role-Playing, Instruction Following, and Safety in Extended Interactions",
     author = "Luz de Araujo, Pedro Henrique  and
@@ -1695,6 +1826,10 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   pages     = {493--498}
 }
 
+
+% ---------------------------------------------------------------------
+% S3.3.6 -- In-context reward hacking
+% ---------------------------------------------------------------------
 @misc{denison2024subterfuge,
   title  = {{Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models}},
   author = {Carson Denison and Monte MacDiarmid and Fazl Barez and David Duvenaud and Shauna Kravec and Samuel Marks and Nicholas Schiefer and Ryan Soklaski and Alex Tamkin and Jared Kaplan and Buck Shlegeris and Samuel R. Bowman and Ethan Perez and Evan Hubinger},
@@ -1723,6 +1858,7 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   url       = {https://dl.acm.org/doi/10.5555/3692070.3693659}
 }
 
+
 @inproceedings{williams2025on,
   title={On Targeted Manipulation and Deception when Optimizing {LLM}s for User Feedback},
   author={Marcus Williams and Micah Carroll and Adhyyan Narang and Constantin Weisser and Brendan Murphy and Anca Dragan},
@@ -1731,6 +1867,10 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   url={https://openreview.net/forum?id=Wf2ndb8nhf}
 }
 
+
+% ---------------------------------------------------------------------
+% S3.3.7 -- Affective trajectory
+% ---------------------------------------------------------------------
 @misc{chandra2026spiraling,
   title  = {{Sycophantic Chatbots Cause Delusional Spiraling, Even in Ideal Bayesians}},
   author = {Kartik Chandra and Max Kleiman-Weiner and Jonathan Ragan-Kelley and Joshua B. Tenenbaum},
@@ -1788,6 +1928,10 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   series = {FAccT '26}
 }
 
+
+% ---------------------------------------------------------------------
+% S3.3.8 -- Why our tools fail here
+% ---------------------------------------------------------------------
 @article{casper2023open,
   title={Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback},
   author={Stephen Casper and Xander Davies and Claudia Shi and Thomas Krendl Gilbert and J{\'e}r{\'e}my Scheurer and Javier Rando and Rachel Freedman and Tomek Korbak and David Lindner and Pedro Freire and Tony Tong Wang and Samuel Marks and Charbel-Raphael Segerie and Micah Carroll and Andi Peng and Phillip J.K. Christoffersen and Mehul Damani and Stewart Slocum and Usman Anwar and Anand Siththaranjan and Max Nadeau and Eric J Michaud and Jacob Pfau and Dmitrii Krasheninnikov and Xin Chen and Lauro Langosco and Peter Hase and Erdem Biyik and Anca Dragan and David Krueger and Dorsa Sadigh and Dylan Hadfield-Menell},
@@ -1813,6 +1957,15 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   year={2025},
   url={https://openreview.net/forum?id=xJljiPE6dg}
 }
+
+% ---------------------------------------------------------------------
+% S3.4 -- Relationship level
+% ---------------------------------------------------------------------
+% TD: CIMemories (ICLR 2026), MemEvoBench 2026, Fang and Phang et al.
+% 2025 (MIT Media Lab 4-week RCT), Psychological Science 2026
+% longitudinal study, 2026 parasocial-relationships systematic review,
+% APA 2026 AI-companionship synthesis, Replika identity-discontinuity
+% studies.
 
 @inproceedings{zhong2024memorybank,
   author = {Zhong, Wanjun and Guo, Lianghong and Gao, Qiqi and Ye, He and Wang, Yanlin},
@@ -1893,6 +2046,7 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   url = {https://proceedings.mlr.press/v306/lu26g.html}
 }
 
+
 @article{bastani2025learning,
   author = {Bastani, Hamsa and Bastani, Osbert and Sungu, Alp and Ge, Haosen and Kabakcı, Özge and Mariman, Rei},
   title = {Generative {AI} without guardrails can harm learning: Evidence from high school mathematics},
@@ -1950,6 +2104,17 @@ url={https://openreview.net/forum?id=A3920YD7ue}
   url = {https://journals.sagepub.com/doi/10.1177/09567976261427747}
 }
 
+
+
+% ---------------------------------------------------------------------
+% S3.5 -- Agency level
+% ---------------------------------------------------------------------
+% TD: Greenblatt et al. 2024 (alignment faking), Meinke et al. 2025
+% (in-context scheming), Schoen et al. 2025 (covert actions), Palisade
+% shutdown-resistance results, Baker et al. 2025 (reward hacking
+% generalizing), ControlArena, ProbGuard, AgentSpec, GuardAgent,
+% NeMo Guardrails.
+
 @article{Debenedetti2024AgentDojoAD,
   title={AgentDojo: A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents},
   author={Edoardo Debenedetti and Jie Zhang and Mislav Balunovic and Luca Beurer-Kellner and Marc Fischer and Florian Tram{\`e}r},
@@ -1998,6 +2163,7 @@ url={https://openreview.net/forum?id=A3920YD7ue}
     note      = {Datasets and Benchmarks Track}
   }
 
+
 @article{Arike_Donoway_Bartsch_Hobbhahn_2025, title={Evaluating Goal Drift in Language Model Agents}, volume={8}, url={https://ojs.aaai.org/index.php/AIES/article/view/36541}, DOI={10.1609/aies.v8i1.36541}, abstractNote={As language models (LMs) are increasingly deployed as
 autonomous agents, their robust adherence to human-assigned
 objectives becomes crucial for safe operation. When these
@@ -2019,6 +2185,7 @@ models exhibit some degree of goal drift. We also find that
 goal drift correlates with models’ increasing
 susceptibility to pattern-matching behaviors as the context
 length grows.}, number={1}, journal={Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society}, author={Arike, Rauno and Donoway, Elizabeth and Bartsch, Henning and Hobbhahn, Marius}, year={2025}, month={Oct.}, pages={192–203} }
+
 
 @inproceedings{10.1145/3658644.3690350,
 author = {Bagdasarian, Eugene and Yi, Ren and Ghalebikesabi, Sahra and Kairouz, Peter and Gruteser, Marco and Oh, Sewoong and Balle, Borja and Ramage, Daniel},
@@ -2113,6 +2280,7 @@ url={https://openreview.net/forum?id=fQcUZMPIvu}
   url={https://api.semanticscholar.org/CorpusID:281394062}
 }
 
+
 @article{Baker2025MonitoringRM,
   title={Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation},
   author={Bowen Baker and Joost Huizinga and Leo Gao and Zehao Dou and Melody Y. Guan and Aleksander Madry and Wojciech Zaremba and Jakub W. Pachocki and David Farhi},
@@ -2206,6 +2374,7 @@ series = {CHI '26}
   url       = {https://doi.org/10.24963/ijcai.2017/32},
 }
 
+
 @InProceedings{pmlr-vR14-orseau16a,
   title = 	 {Safely Interruptible Agents},
   author =       {Orseau, Laurent and Armstrong, Stuart},
@@ -2240,6 +2409,17 @@ keywords = {Dark Patterns, GUI Agents, Manipulative Interfaces, AI Safety},
 location = {Barcelona, Spain},
 series = {CHI '26}
 }
+
+
+
+
+
+
+
+
+% ---------------------------------------------------------------------
+% S3.5.5--S3.5.7 -- Monitoring and multi-agent dialogue
+% ---------------------------------------------------------------------
 
 @InProceedings{storf2026constitutional,
   title = 	 {{Constitutional Black-Box Monitoring for Scheming in {LLM} Agents}},
@@ -2403,6 +2583,23 @@ series = {CHI '26}
   url = 	 {https://proceedings.mlr.press/v235/gu24e.html}
 }
 
+
+
+
+% ---------------------------------------------------------------------
+% S4.1-4.4 -- Mechanisms and evaluation
+% ---------------------------------------------------------------------
+% TD: Christiano et al. 2017, Rafailov et al. 2023 (DPO), Lambert 2025
+% RLHF synthesis, Bai et al. 2022 (RLAIF), Guan et al. 2025
+% (deliberative alignment), OpenRubrics, PReMISE 2026, Zou et al. 2024
+% (circuit breakers), "Reliability without Validity" 2026, MT-Bench,
+% JudgeBench, RewardBench, Guerdan et al. 2025 (NeurIPS, rating
+% indeterminacy), RIFT 2026, Reuel et al. 2024.
+
+
+% ---------------------------------------------------------------------
+% Box C | Societal Considerations
+% ---------------------------------------------------------------------
 @misc{openai2025sensitive,
   author = {{OpenAI}},
   title = {Strengthening {ChatGPT} responses in sensitive conversations},
@@ -2429,6 +2626,8 @@ series = {CHI '26}
   year = {2026},
   month = mar
 }
+
+
 
 @article{mcbain2025suicide,
   author = {McBain, Ryan K. and Cantor, Jonathan H. and Zhang, Li Ang and Baker, Olesya and Zhang, Fang and Burnett, Alyssa and Kofner, Aaron and Breslau, Joshua and Stein, Bradley D. and Mehrotra, Ateev and Yu, Hao},
@@ -2493,6 +2692,7 @@ series = {CHI '26}
   doi = {10.1038/s41562-026-02569-3}
 }
 
+
 @misc{yang2026epistemic,
   author = {Yang, Mick and Casper, Stephen and Stray, Jonathan and Li, Jasmine and Jones, Cameron and Gausen, Anna and Jaques, Natasha and Christian, Brian and Gyevn{\'a}r, B{\'a}lint and Kirk, Hannah and He, Zhonghao and Zhao, Dan and Looi, Siao Si and Levy, Joshua and Hackenburg, Kobi and Seger, Elizabeth and Kowal, Matt and Malonza, Michelle and Hewitt, Luke and Lin, Hause and Sap, Maarten and Hadfield-Menell, Dylan and Costello, Thomas and Rabbany, Reihaneh and Godbout, Jean-Fran{\c{c}}ois and Rand, David and Kasirzadeh, Atoosa and Pennycook, Gordon and Bengio, Yoshua and Pelrine, Kellin},
   title = {{AI} Epistemic Risks: Emerging Mechanisms \& Evidence},
@@ -2502,6 +2702,8 @@ series = {CHI '26}
   doi = {10.2139/ssrn.6873005},
   url = {https://ssrn.com/abstract=6873005}
 }
+
+
 
 @misc{luettgau2025political,
       title={Conversational AI increases political knowledge as effectively as self-directed internet search}, 
@@ -2564,6 +2766,7 @@ location = {Chicago, IL, USA},
 series = {FAccT '23}
 }
 
+
 @inproceedings{Jin2024multilingual,
 author = {Jin, Yiqiao and Chandra, Mohit and Verma, Gaurav and Hu, Yibo and De Choudhury, Munmun and Kumar, Srijan},
 title = {Better to Ask in English: Cross-Lingual Evaluation of Large Language Models for Healthcare Queries},
@@ -2603,6 +2806,7 @@ series = {WWW '24}
   issn = {1471-5546},
   doi = {10.1007/s11948-025-00560-1}
 }
+
 
 @misc{euaiact2024,
   author = {{European Parliament and Council of the European Union}},
@@ -2955,6 +3159,7 @@ series = {WWW '24}
   url       = {https://ojs.aaai.org/index.php/ICWSM/article/view/42715}
 }
 
+
 @misc{vatanparvar2026patientagentbench,
       title={PatientAgentBench: A Benchmark Framework for Evaluating Patient-Facing Health AI Agents}, 
       author={Korosh Vatanparvar and Ashutosh Joshi and Maria Xenochristou and Mohammad Abuzar Hashemi and Prasad Kasu and Deepak Bansal and Daniel Lopez-Martinez and Anchal Nema and Ramya Ganesan and Will Kimbrough and Alex Woody and Yadunandana Rao and Dilek Hakkani-Tur and Wilko Schulz-Mahlendorf},
@@ -2979,6 +3184,7 @@ abstract = {ABSTRACT Legal practice has witnessed a sharp rise in products incor
 year = {2025}
 }
 
+
 @INPROCEEDINGS{robey2025jailbreaking,
   author={Robey, Alexander and Ravichandran, Zachary and Kumar, Vijay and Hassani, Hamed and Pappas, George J.},
   booktitle={2025 IEEE International Conference on Robotics and Automation (ICRA)}, 
@@ -2990,6 +3196,7 @@ year = {2025}
   keywords={Large language models;Human-robot interaction;Closed box;Dogs;Media;Cognition;Safety;Robots;Glass box;Dolphins},
   doi={10.1109/ICRA55743.2025.11128119}}
 
+
 @misc{gabriel2024ethics,
       title={The Ethics of Advanced AI Assistants}, 
       author={Iason Gabriel and Arianna Manzini and Geoff Keeling and Lisa Anne Hendricks and Verena Rieser and Hasan Iqbal and Nenad Tomašev and Ira Ktena and Zachary Kenton and Mikel Rodriguez and Seliem El-Sayed and Sasha Brown and Canfer Akbulut and Andrew Trask and Edward Hughes and A. Stevie Bergman and Renee Shelby and Nahema Marchal and Conor Griffin and Juan Mateos-Garcia and Laura Weidinger and Winnie Street and Benjamin Lange and Alex Ingerman and Alison Lentz and Reed Enger and Andrew Barakat and Victoria Krakovna and John Oliver Siy and Zeb Kurth-Nelson and Amanda McCroskery and Vijay Bolina and Harry Law and Murray Shanahan and Lize Alberts and Borja Balle and Sarah de Haas and Yetunde Ibitoye and Allan Dafoe and Beth Goldberg and Sébastien Krier and Alexander Reese and Sims Witherspoon and Will Hawkins and Maribeth Rauh and Don Wallace and Matija Franklin and Josh A. Goldstein and Joel Lehman and Michael Klenk and Shannon Vallor and Courtney Biles and Meredith Ringel Morris and Helen King and Blaise Agüera y Arcas and William Isaac and James Manyika},
@@ -2999,6 +3206,7 @@ year = {2025}
       primaryClass={cs.CY},
       url={https://arxiv.org/abs/2404.16244}, 
 }
+
 
 @misc{guardian2024aircanada,
   author       = {{The Guardian}},
@@ -3092,6 +3300,7 @@ year = {2025}
       url={https://arxiv.org/abs/2503.17473}, 
 }
 
+
 @inproceedings{qin-feng-2026-proactive,
     title = "Proactive Safety Alignment: Enabling Proactive Initiative in Multi-Turn Defence",
     author = "Qin, Mengyuan  and
@@ -3121,6 +3330,7 @@ year = {2025}
       primaryClass={cs.CL},
       url={https://arxiv.org/abs/2409.01658}, 
 }
+
 
 @misc{wei2024simplesyntheticdatareduces,
       title={Simple synthetic data reduces sycophancy in large language models}, 
@@ -3358,6 +3568,7 @@ year = {2025}
   url          = {https://safeguards.anthropic.com/2026/self-assessment/}
 }
 
+
 @inproceedings{xu-etal-2021-bot,
     title = "Bot-Adversarial Dialogue for Safe Conversational Agents",
     author = "Xu, Jing  and
@@ -3459,6 +3670,7 @@ url={https://openreview.net/forum?id=0oZivRRERC}
   author = {Needham, Joe and Edkins, Giles and Pimpale, Govind and Bartsch, Henning and Hobbhahn, Marius},
   year = {2025}, howpublished = {arXiv:2505.23836}, url = {https://arxiv.org/abs/2505.23836}
 }
+
 
 @inproceedings{zahraei-etal-2026-prior,
     title = "Prior Beliefs Prejudice {LLM}-as-Judge: Evidence from Persuasion Evaluation",

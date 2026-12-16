@@ -1,7 +1,0 @@
-level,attacks,defenses,papers_at_level,attacks_per_defense,under_30
-agency,56,119,304,0.47,False
-cross_level,0,0,32,,False
-interaction,75,150,402,0.5,False
-relationship,3,26,61,0.12,False
-trajectory,3,52,185,0.06,False
-utterance,232,1533,3196,0.15,False

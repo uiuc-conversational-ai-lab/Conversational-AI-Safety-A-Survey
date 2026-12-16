@@ -34,7 +34,7 @@ The second figure covers the background: who can cause harm, whose goals the ass
 
 ## 📈 What the field studies
 
-We collected 108,422 publication records from ACL, EMNLP, NAACL, EACL, NeurIPS, ICML, ICLR, JMLR and TMLR for 2020 to 2026. Keyword filtering left 44,904 papers. An LLM (`gpt-5.6-luna`) screened their titles and abstracts and kept 8,709, and 5,739 of those met the inclusion criteria. The same model classified each paper twice, with a third pass where the two disagreed.
+We collected 108,422 publication records from ACL, EMNLP, NAACL, EACL, NeurIPS, ICML, ICLR, JMLR and TMLR between 2020 and 2026 (24–26 November 2026 snapshot). Of these, 44,904 matched the keyword filter. Screening identified 8,709 papers with alignment or safety as a primary or secondary focus; 5,739 met our final inclusion criteria. The original run configurations identify `gpt-5.6-luna` for screening, coding and adjudication; see the [pipeline documentation](venues-study/docs/PIPELINE.md) for provenance and release coverage.
 
 <p align="center">
   <img src="figures/research_trends.png" alt="Growth of safety research, levels studied, main contributions, and levels within each contribution type" width="95%">
@@ -52,13 +52,29 @@ We collected 108,422 publication records from ACL, EMNLP, NAACL, EACL, NeurIPS, 
 - The utterance share fell from around 85% in 2024 to around 65% in 2026. Agency grew from 2.8% to 13.3% at NLP venues and from 6.6% to 20.8% at ML venues.
 - Of the 2,769 papers that propose a defense, 2,219 (80.1%) work at the utterance level and 35 at the multi-session level.
 
-Three annotators labeled 100 of the included papers without seeing the model's labels. Where at least two of them agreed, the model matched them on 80 of 92 papers for level and 90 of 96 for contribution type.
+Three annotators independently coded titles and abstracts of a stratified sample of 100 included papers. Fleiss' κ was 0.551 for the four-level coding and 0.702 for contribution type. The LLM matched the human majority on 80/92 and 90/96 papers, respectively. See [annotation](venues-study/annotation/README.md).
 
-The records were collected on 24-26 November 2026, so 2026 is incomplete. Work published in HCI, psychology and security venues is not counted. The counts are in [`venues-study/paper_counts/`](venues-study/paper_counts/) and the pipeline is described in [`venues-study/README.md`](venues-study/README.md).
+The 2026 records are incomplete; the study does not represent all disciplines. Agency can overlap the three conversational-context levels. Cross-level is a coding category, not an additional level.
+
+## Reproduce the results
+
+```bash
+cd venues-study
+python -m pip install -r requirements.txt
+python -m repro verify
+python -m repro run
+```
+
+These commands run locally without contacting any LLM. [Final reported counts](venues-study/paper_counts/) include all 5,739 papers. The released original paper-level codes cover 5,715 included papers; the final 24 included papers from the follow-up batch are not available as individual records in this snapshot. The verification reports the difference explicitly.
+
+- [Pipeline](venues-study/docs/PIPELINE.md)
+- [Data dictionary](venues-study/docs/DATA_DICTIONARY.md)
+- [Extending the study](venues-study/docs/EXTENDING.md)
+- [Human validation](venues-study/annotation/README.md)
 
 ## 📄 Papers
 
-Section names follow the paper, and a paper can appear in more than one section. Dates are when the work first appeared where we know that, otherwise the publication date. An asterisk marks related work that the paper does not cite.
+This curated reading list follows the topics of the Review and includes related work. Some papers appear in more than one section. Dates refer to first appearance where known; an asterisk marks related work in the original list.
 
 - [Background](#background)
 - [Utterance level](#utterance-level)
@@ -485,14 +501,10 @@ Open a pull request that adds one line to the section where the paper fits:
 
 Link to the published version if there is one, and to arXiv otherwise.
 
-## 🗂️ Files
+## Repository contents
 
-| | |
-|---|---|
-| `figures/` | figures from the paper, as PNG and PDF |
-| `references.bib` | the paper's bibliography |
-| `venues-study/` | pipeline, coded data and counts for the literature analysis |
+- `figures/`: existing figures associated with the Review.
+- `references.bib`: bibliography accompanying the Review.
+- `venues-study/`: public reproducibility package, archived instructions, code and data.
 
-## 📧 Contact
-
-Questions and corrections: zahraei2@illinois.edu, or open an issue.
+Questions and corrections: open a GitHub issue.

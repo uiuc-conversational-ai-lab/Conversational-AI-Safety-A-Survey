@@ -1,6 +1,0 @@
-level,single_prompt,total,share_%,lo,hi,under_30
-interaction,75,180,41.67,34.71,48.97,False
-trajectory,33,113,29.2,21.61,38.16,False
-relationship,11,43,25.58,14.93,40.24,False
-agency,24,486,4.94,3.34,7.24,False
-trajectory+relationship+agency (pooled),68,642,10.59,8.44,13.21,False
